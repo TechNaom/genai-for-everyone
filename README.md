@@ -9,6 +9,8 @@ Free, job-ready GenAI program for everyone — beginners to working professional
 
 🔗 **Live site:** <https://technaom.github.io/genai-for-everyone/>
 
+⭐ If this course helps you, star the repo so other learners can find it.
+
 ---
 
 ## What this is
@@ -110,4 +112,4 @@ Every push/PR runs automated checks (`.github/workflows/ci.yml`):
 
 ## License
 
-Content is free to use for running your own cohort. (Add your preferred license here — e.g. MIT for code, CC-BY for course content.)
+Code is under the [MIT License](LICENSE). Lessons, slides and other course content are under [CC BY 4.0](LICENSE-CONTENT): free to use for running your own cohort, with credit.

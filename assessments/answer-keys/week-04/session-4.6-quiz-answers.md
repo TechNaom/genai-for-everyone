@@ -67,7 +67,7 @@
 
 ## Question 5: Fact-Checking
 
-**Answer:** C) Flag the claim as [⚠️ UNVERIFIED] and note the concern
+**Answer:** C) Flag the claim as [<img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/triangle-alert.svg" width="16" height="16" align="center" alt=""> UNVERIFIED] and note the concern
 
 **Grading:**
 - **Full credit (1 pt):** Answer is C

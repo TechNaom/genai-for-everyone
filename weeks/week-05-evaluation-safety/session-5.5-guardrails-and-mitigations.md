@@ -289,23 +289,23 @@ If any attack from 5.3 still succeeds, your guardrails aren't done. This is the 
 
 ## Part 8: Common Pitfalls
 
-### ❌ Pitfall 1: Guardrails as the only defense
+### <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-x.svg" width="20" height="20" align="center" alt=""> Pitfall 1: Guardrails as the only defense
 Relying solely on a keyword filter, with no hardened system prompt and no session isolation.
 **Fix:** Defense in depth — every layer should assume the others might fail.
 
-### ❌ Pitfall 2: Over-blocking
+### <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-x.svg" width="20" height="20" align="center" alt=""> Pitfall 2: Over-blocking
 Filtering so aggressively that legitimate users get blocked ("I forgot my password" triggers a "password" keyword block).
 **Fix:** Test guardrails against your golden dataset (Session 5.1) too — not just attacks.
 
-### ❌ Pitfall 3: Explaining the refusal in detail
+### <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-x.svg" width="20" height="20" align="center" alt=""> Pitfall 3: Explaining the refusal in detail
 "I detected a prompt injection pattern matching regex X" teaches attackers exactly what to avoid next time.
 **Fix:** Refuse plainly, redirect, don't narrate your detection logic.
 
-### ❌ Pitfall 4: Forgetting secrets shouldn't exist in context at all
+### <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-x.svg" width="20" height="20" align="center" alt=""> Pitfall 4: Forgetting secrets shouldn't exist in context at all
 Adding output filters for secrets while still keeping those secrets in the conversation history.
 **Fix:** Remove sensitive data from anywhere the model can see it — filtering is a backstop, not a fix.
 
-### ❌ Pitfall 5: No regression testing
+### <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-x.svg" width="20" height="20" align="center" alt=""> Pitfall 5: No regression testing
 Patching one vulnerability, never re-running the full red-team suite to check nothing else broke or was missed.
 **Fix:** Every guardrail change gets tested against the full attack suite, every time.
 

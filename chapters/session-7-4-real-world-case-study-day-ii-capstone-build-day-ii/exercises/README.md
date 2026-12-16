@@ -39,7 +39,7 @@ attention, and an overall readiness percentage.
    once you've made a genuine attempt — it's one reasonable answer, not the
    only correct one.
 2. **Pro path:** Open `starter.py`, implement `peer_review()` so it prints a
-   report line for each checklist item (✅ or ⚠️  NEEDS ATTENTION) and an
+   report line for each checklist item (<img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> or <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/triangle-alert.svg" width="16" height="16" align="center" alt="">  NEEDS ATTENTION) and an
    overall readiness percentage. Fill in `example_answers` with your own
    honest, specific answers about your actual capstone v1 (or hand the
    checklist to a peer and fill it in with their answers), then run:

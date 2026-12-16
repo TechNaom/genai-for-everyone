@@ -12,10 +12,10 @@
 "Walk me through a GenAI project you built."
 
 **What a strong answer includes:**
-- ✅ Leads with the problem and specific user, not a list of technologies
-- ✅ Explains the approach and *why* that approach was chosen over alternatives
-- ✅ Names one specific hard trade-off or decision made during building
-- ✅ States actual success criteria and whether they were met, with real numbers
+- <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> Leads with the problem and specific user, not a list of technologies
+- <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> Explains the approach and *why* that approach was chosen over alternatives
+- <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> Names one specific hard trade-off or decision made during building
+- <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> States actual success criteria and whether they were met, with real numbers
 
 **Red flags in weak answers:**
 - "I used LangChain, a vector database, and Claude" with no problem statement or reasoning
@@ -33,9 +33,9 @@
 "Your manager says, 'Build us an AI feature for the customer portal,' with no further detail. What's your first move?"
 
 **What a strong answer includes:**
-- ✅ Doesn't start building — scopes the request first
-- ✅ Asks clarifying questions targeting: specific user/problem, end-to-end description, why AI (and which kind) is actually needed, and how success will be measured
-- ✅ Mentions writing this down (a short proposal) before committing engineering time
+- <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> Doesn't start building — scopes the request first
+- <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> Asks clarifying questions targeting: specific user/problem, end-to-end description, why AI (and which kind) is actually needed, and how success will be measured
+- <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> Mentions writing this down (a short proposal) before committing engineering time
 
 **Red flags in weak answers:**
 - Jumps straight to proposing an architecture or technology stack
@@ -53,10 +53,10 @@
 "Design a GenAI feature that helps new employees find answers in company documentation. Walk me through your approach."
 
 **What a strong answer includes:**
-- ✅ Starts with clarifying questions (who exactly, what documentation, how is this failing today) before describing architecture
-- ✅ Correctly identifies this as a RAG use case and explains why (need for grounding in real, current documents, not general knowledge)
-- ✅ Addresses an eval plan: how would you know if answers are actually correct and helpful
-- ✅ Mentions at least one operational concern: cost, latency, or what happens when the docs change (drift)
+- <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> Starts with clarifying questions (who exactly, what documentation, how is this failing today) before describing architecture
+- <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> Correctly identifies this as a RAG use case and explains why (need for grounding in real, current documents, not general knowledge)
+- <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> Addresses an eval plan: how would you know if answers are actually correct and helpful
+- <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> Mentions at least one operational concern: cost, latency, or what happens when the docs change (drift)
 
 **Red flags in weak answers:**
 - Jumps directly into describing a specific tech stack with no scoping questions
@@ -74,10 +74,10 @@
 "An eval report shows accuracy dropped from 90% to 60% over the past month, with no code changes. Walk me through how you'd diagnose this."
 
 **What a strong answer includes:**
-- ✅ Doesn't guess at a fix immediately — investigates the specific failing examples first to find the pattern
-- ✅ Considers drift explicitly: has the input distribution changed, has an underlying model or document set changed
-- ✅ Checks whether the golden dataset itself is still representative, or whether it needs updating
-- ✅ Proposes a systematic diagnostic process, not a single guess
+- <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> Doesn't guess at a fix immediately — investigates the specific failing examples first to find the pattern
+- <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> Considers drift explicitly: has the input distribution changed, has an underlying model or document set changed
+- <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> Checks whether the golden dataset itself is still representative, or whether it needs updating
+- <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> Proposes a systematic diagnostic process, not a single guess
 
 **Red flags in weak answers:**
 - Proposes a fix (e.g., "just retrain it" or "switch models") before investigating the actual failure pattern
@@ -95,10 +95,10 @@
 "I'm going to describe a system to you that you've never seen before: it's a support-ticket triage tool that classifies tickets and drafts suggested responses, gated by a confidence score. What would you want to know before you trusted this system?"
 
 **What a strong answer includes:**
-- ✅ Asks where evaluation happens and against what dataset
-- ✅ Asks what the fallback/review path is for low-confidence or uncertain cases
-- ✅ Asks how drift would be detected — is the confidence calibration re-validated over time
-- ✅ Asks whether guardrails/review requirements are applied consistently across all risk levels, or unevenly
+- <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> Asks where evaluation happens and against what dataset
+- <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> Asks what the fallback/review path is for low-confidence or uncertain cases
+- <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> Asks how drift would be detected — is the confidence calibration re-validated over time
+- <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> Asks whether guardrails/review requirements are applied consistently across all risk levels, or unevenly
 
 **Red flags in weak answers:**
 - "Looks good to me" with no probing questions
@@ -116,9 +116,9 @@
 "A stakeholder asks: 'Why do we need a human to review every flagged output if the model is usually right?' How do you answer?"
 
 **What a strong answer includes:**
-- ✅ Reframes "usually right" as not the relevant bar — the value of human review is specifically in catching the rare, confidently wrong cases
-- ✅ Explains that in high-stakes domains, the cost of a rare miss can vastly outweigh the cost of routine review time
-- ✅ Can point to a category of failure (e.g., a model treating a small wording difference as insignificant when it's actually legally/factually significant) where confidence alone would have been misleading
+- <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> Reframes "usually right" as not the relevant bar — the value of human review is specifically in catching the rare, confidently wrong cases
+- <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> Explains that in high-stakes domains, the cost of a rare miss can vastly outweigh the cost of routine review time
+- <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> Can point to a category of failure (e.g., a model treating a small wording difference as insignificant when it's actually legally/factually significant) where confidence alone would have been misleading
 
 **Red flags in weak answers:**
 - "If it's usually right, we probably don't need review" (misses the entire point of human-in-the-loop design)
@@ -136,10 +136,10 @@
 "You have a week to build a working demo of a GenAI feature. Walk me through how you'd allocate your time."
 
 **What a strong answer includes:**
-- ✅ Builds the thinnest possible end-to-end pipeline first, however crude, before polishing any individual piece
-- ✅ Treats early milestones as go/no-go checkpoints — if behind schedule, simplifies immediately rather than pushing forward on the original plan
-- ✅ Reserves real time for an actual evaluation pass, not just "does it run"
-- ✅ Mentions getting unblocked quickly (asking for help) rather than silently struggling on a single issue
+- <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> Builds the thinnest possible end-to-end pipeline first, however crude, before polishing any individual piece
+- <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> Treats early milestones as go/no-go checkpoints — if behind schedule, simplifies immediately rather than pushing forward on the original plan
+- <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> Reserves real time for an actual evaluation pass, not just "does it run"
+- <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> Mentions getting unblocked quickly (asking for help) rather than silently struggling on a single issue
 
 **Red flags in weak answers:**
 - Plans to perfect one component (e.g., retrieval quality) fully before ever testing the pipeline end to end
@@ -157,9 +157,9 @@
 "Two candidates have technically similar projects. One's GitHub README is a single line: 'RAG chatbot, run python app.py.' The other has a paragraph on the problem, a screenshot, eval numbers, and run instructions. Does this matter, and why?"
 
 **What a strong answer includes:**
-- ✅ Yes, it matters — a recruiter/hiring manager skimming for under 2 minutes needs the value made instantly visible
-- ✅ The fuller README demonstrates the same judgment/communication skill being assessed in "walk me through your project," just in written form
-- ✅ Notes the README's real audience: a stranger with zero shared context, not someone who already knows the project
+- <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> Yes, it matters — a recruiter/hiring manager skimming for under 2 minutes needs the value made instantly visible
+- <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> The fuller README demonstrates the same judgment/communication skill being assessed in "walk me through your project," just in written form
+- <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> Notes the README's real audience: a stranger with zero shared context, not someone who already knows the project
 
 **Red flags in weak answers:**
 - "The code is what matters, not the README" (misses that unreviewed code has zero signal to a time-constrained reviewer)
@@ -176,9 +176,9 @@
 "A VP says: 'Let's put AI on customer support, it's a mess right now.' List at least three meaningfully different projects this could mean, and the one question you'd ask first."
 
 **What a strong answer includes:**
-- ✅ Names at least 3 distinct possible projects (e.g., drafting reply suggestions, auto-routing tickets, predicting escalation risk, summarizing long threads) with different data/eval requirements
-- ✅ Correctly classifies at least one as predictive vs. generative
-- ✅ The clarifying question surfaces which specific pain point (speed, accuracy, agent workload) the VP actually means
+- <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> Names at least 3 distinct possible projects (e.g., drafting reply suggestions, auto-routing tickets, predicting escalation risk, summarizing long threads) with different data/eval requirements
+- <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> Correctly classifies at least one as predictive vs. generative
+- <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> The clarifying question surfaces which specific pain point (speed, accuracy, agent workload) the VP actually means
 
 **Red flags in weak answers:**
 - Only identifies one possible project, or treats "AI for support" as a single well-defined task

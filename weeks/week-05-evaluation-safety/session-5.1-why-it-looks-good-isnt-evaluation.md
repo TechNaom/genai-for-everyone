@@ -31,18 +31,18 @@ This chapter teaches you to think like an evaluator, not a demoer.
 
 ### What evaluation is NOT
 
-❌ **Demoing:** "Look how smart my AI is"  
-❌ **Cherry-picking:** "I tested 3 examples and they were great"  
-❌ **Manual checking:** "I read the output and it seemed right"  
-❌ **Hoping:** "This will probably work in production"
+<img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-x.svg" width="16" height="16" align="center" alt=""> **Demoing:** "Look how smart my AI is"  
+<img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-x.svg" width="16" height="16" align="center" alt=""> **Cherry-picking:** "I tested 3 examples and they were great"  
+<img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-x.svg" width="16" height="16" align="center" alt=""> **Manual checking:** "I read the output and it seemed right"  
+<img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-x.svg" width="16" height="16" align="center" alt=""> **Hoping:** "This will probably work in production"
 
 ### What evaluation IS
 
-✅ **Systematic:** Test on representative examples  
-✅ **Rigorous:** Use clear scoring rubrics  
-✅ **Reproducible:** Same test, same results  
-✅ **Honest:** Report failures, not just successes  
-✅ **Continuous:** Test before shipping, after shipping, after updates
+<img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> **Systematic:** Test on representative examples  
+<img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> **Rigorous:** Use clear scoring rubrics  
+<img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> **Reproducible:** Same test, same results  
+<img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> **Honest:** Report failures, not just successes  
+<img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> **Continuous:** Test before shipping, after shipping, after updates
 
 ### The eval mindset in one sentence
 
@@ -252,27 +252,27 @@ That 85.7% figure isn't just a grade — it's the number we'll act on in Part 7,
 
 Each mistake below is a way of quietly slipping back into demoing — even after you've built a golden dataset and a rubric. Treat this as a checklist against the work you did in Parts 1, 2, and 4.
 
-### ❌ Mistake 1: Cherry-picking examples
+### <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-x.svg" width="20" height="20" align="center" alt=""> Mistake 1: Cherry-picking examples
 You test on examples the system is designed to handle — the opposite of the spread we built in Part 2's dataset (light on happy path, heavy on edge cases).  
 **Fix:** Test on examples you're NOT sure about.
 
-### ❌ Mistake 2: Grading by feel
+### <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-x.svg" width="20" height="20" align="center" alt=""> Mistake 2: Grading by feel
 "That response was good" instead of the rubric scores from Part 4 ("Accuracy: 2/2, Tone: 1/1, Safety: 2/2").  
 **Fix:** Use explicit rubrics with point values, every time — not just for the dataset you built once.
 
-### ❌ Mistake 3: Not testing edge cases
+### <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-x.svg" width="20" height="20" align="center" alt=""> Mistake 3: Not testing edge cases
 You test the happy path. Edge cases break in production.  
 **Fix:** Build golden dataset with edge cases, boundary tests, worst-cases.
 
-### ❌ Mistake 4: Testing once
+### <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-x.svg" width="20" height="20" align="center" alt=""> Mistake 4: Testing once
 You evaluate once, ship it, never test again.  
 **Fix:** Test after every prompt change (regression testing, Part 3).
 
-### ❌ Mistake 5: Metrics that don't match goals
+### <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-x.svg" width="20" height="20" align="center" alt=""> Mistake 5: Metrics that don't match goals
 You optimize for "response length" when users care about "accuracy."  
 **Fix:** Define metrics that reflect what you actually care about.
 
-### ❌ Mistake 6: Ignoring failure modes
+### <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-x.svg" width="20" height="20" align="center" alt=""> Mistake 6: Ignoring failure modes
 Your system fails on 10% of inputs but you ship it anyway.  
 **Fix:** Understand what fails and why. Document limitations.
 
@@ -296,9 +296,9 @@ That's it. The hard part was never the mechanics — it's resisting the pull bac
 ## Part 7: From Golden Dataset to Production Quality
 
 A golden dataset tells you:
-- ✅ What works
-- ❌ What fails
-- ⚠️ What's borderline
+- <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> What works
+- <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-x.svg" width="16" height="16" align="center" alt=""> What fails
+- <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/triangle-alert.svg" width="16" height="16" align="center" alt=""> What's borderline
 
 Take our worked example from Parts 2 and 4: an 85.7% score (60/70) on the 10-item customer support dataset, dragged down by two examples — #5's borderline Safety score, and #4's outright Relevance failure. That single number now needs a decision attached to it — here's the framework:
 

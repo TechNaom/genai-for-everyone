@@ -34,7 +34,7 @@ That's tokenization. The model has a fixed **vocabulary** of around 100,000 poss
 | "unbelievable" | `un`, `believ`, `able` | 3 |
 | "GenAI" | `Gen`, `AI` | 2 |
 | "antidisestablishmentarianism" | `ant`, `idis`, `establishment`, `arian`, `ism` | 5 |
-| "🎉" | a single emoji token (or sometimes 2–3, depending on the tokenizer) | 1–3 |
+| "<img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/party-popper.svg" width="16" height="16" align="center" alt="">" | a single emoji token (or sometimes 2–3, depending on the tokenizer) | 1–3 |
 
 Notice: common, everyday words tend to be single tokens because they appeared so frequently in training data that the tokenizer "learned" to treat them as one unit. Rare or made-up words get chopped into smaller, more common sub-pieces, because the tokenizer has never seen that exact whole word often enough to deserve its own token. This is also exactly why **non-English languages often use more tokens for the same sentence** — if the tokenizer's vocabulary was built mostly from English text, languages like Hindi, Japanese, or Arabic get split into smaller, less efficient pieces. This has real, practical consequences once you get to Week 6 (Cost & Latency Engineering) — you're billed per token, so the *same idea* expressed in a different language can cost meaningfully more or less.
 

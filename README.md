@@ -7,9 +7,9 @@
 
 Free, job-ready GenAI program for everyone — beginners to working professionals. 7 weeks, 40 live sessions covering LLMs, prompting, RAG, agents, evaluation & safety, and deployment. Includes lesson docs, slide decks, hands-on code, quizzes, exams & interview prep.
 
-🔗 **Live site:** <https://technaom.github.io/genai-for-everyone/>
+<img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/link.svg" width="16" height="16" align="center" alt=""> **Live site:** <https://technaom.github.io/genai-for-everyone/>
 
-⭐ If this course helps you, star the repo so other learners can find it.
+<img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/star.svg" width="16" height="16" align="center" alt=""> If this course helps you, star the repo so other learners can find it.
 
 ---
 

@@ -113,11 +113,11 @@ Safety:
 ## Question 6: Evaluation Mindset
 
 **Answer:**
-- ❌ 5 examples is too small (cherry-picking likely)
-- ❌ All 5 worked well (no edge cases tested)
-- ❌ "Feels good" is subjective; needs objective metrics
-- ✅ Should test on 10-100 examples across happy path, edge cases, boundaries, safety
-- ✅ Should use explicit rubric, not gut feel
+- <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-x.svg" width="16" height="16" align="center" alt=""> 5 examples is too small (cherry-picking likely)
+- <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-x.svg" width="16" height="16" align="center" alt=""> All 5 worked well (no edge cases tested)
+- <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-x.svg" width="16" height="16" align="center" alt=""> "Feels good" is subjective; needs objective metrics
+- <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> Should test on 10-100 examples across happy path, edge cases, boundaries, safety
+- <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> Should use explicit rubric, not gut feel
 
 **Full credit (1 pt):**
 - Identifies: small sample size (cherry-picking) + subjective ("feels good") + no edge cases

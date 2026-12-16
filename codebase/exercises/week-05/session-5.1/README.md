@@ -259,13 +259,13 @@ def llm_score_response(user_input, actual, expected):
 
 Before shipping, ensure:
 
-- ✅ Golden dataset covers happy path + edge cases + boundaries + security
-- ✅ Rubric is explicit (not "good" vs "bad")
-- ✅ Scoring is reproducible (same test, same results)
-- ✅ You've documented what fails and why
-- ✅ Regression tests pass (no degradation from previous version)
-- ✅ Minimum accuracy threshold met (e.g., 85%+ on golden dataset)
-- ✅ Failure modes are understood and documented
+- <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> Golden dataset covers happy path + edge cases + boundaries + security
+- <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> Rubric is explicit (not "good" vs "bad")
+- <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> Scoring is reproducible (same test, same results)
+- <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> You've documented what fails and why
+- <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> Regression tests pass (no degradation from previous version)
+- <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> Minimum accuracy threshold met (e.g., 85%+ on golden dataset)
+- <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> Failure modes are understood and documented
 
 ---
 

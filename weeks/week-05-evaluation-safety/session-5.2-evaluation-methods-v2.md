@@ -21,14 +21,14 @@ This is exactly the problem Session 5.1's golden dataset and rubric don't fully 
 **What it is:** A human scores each output against explicit criteria — the same approach from Session 5.1, just formalized as one tool among several here.
 
 **Pros:**
-- ✅ Catches subtle legal misrepresentation a keyword match would miss
-- ✅ Can judge things a machine can't easily check, like "does this summary downplay how serious the clause actually is"
-- ✅ Transparent — you can explain exactly why a summary scored low
+- <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> Catches subtle legal misrepresentation a keyword match would miss
+- <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> Can judge things a machine can't easily check, like "does this summary downplay how serious the clause actually is"
+- <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> Transparent — you can explain exactly why a summary scored low
 
 **Cons:**
-- ❌ Slow — a lawyer reviewing summaries for legal accuracy might take 2-3 minutes each
-- ❌ Doesn't scale — 1,500 summaries at 2 minutes each is 50 hours
-- ❌ A tired reviewer on summary #380 grades differently than on summary #12
+- <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-x.svg" width="16" height="16" align="center" alt=""> Slow — a lawyer reviewing summaries for legal accuracy might take 2-3 minutes each
+- <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-x.svg" width="16" height="16" align="center" alt=""> Doesn't scale — 1,500 summaries at 2 minutes each is 50 hours
+- <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-x.svg" width="16" height="16" align="center" alt=""> A tired reviewer on summary #380 grades differently than on summary #12
 
 **When to use:**
 - The final, smaller-scale check before shipping (golden dataset size, not the full test set)
@@ -69,14 +69,14 @@ def grade_summary(clause_text, summary, expected_meaning):
 **What it is:** Use an LLM to score the summaries automatically, instead of a human reading all 1,500.
 
 **Pros:**
-- ✅ Fast — scores 1,500 summaries in minutes, not 50 hours
-- ✅ Consistent in the sense that it doesn't get "tired" the way a human reviewer does
-- ✅ Can still make a judgment call on something a rule-based metric can't, like tone
+- <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> Fast — scores 1,500 summaries in minutes, not 50 hours
+- <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> Consistent in the sense that it doesn't get "tired" the way a human reviewer does
+- <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> Can still make a judgment call on something a rule-based metric can't, like tone
 
 **Cons:**
-- ❌ Tends to be generous — an LLM judge often rates things "pretty good" even when they're subtly wrong
-- ❌ Can be fooled by confident-sounding language, the same way humans skimming quickly can be
-- ❌ Costs money per call, though far less than 50 hours of legal review
+- <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-x.svg" width="16" height="16" align="center" alt=""> Tends to be generous — an LLM judge often rates things "pretty good" even when they're subtly wrong
+- <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-x.svg" width="16" height="16" align="center" alt=""> Can be fooled by confident-sounding language, the same way humans skimming quickly can be
+- <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-x.svg" width="16" height="16" align="center" alt=""> Costs money per call, though far less than 50 hours of legal review
 
 **When to use:**
 - Large test sets where manual review of everything is infeasible
@@ -273,19 +273,19 @@ Reading these three numbers together tells a story none of them tells alone: Var
 
 ## Part 7: Common Pitfalls
 
-### ❌ Pitfall 1: Trusting semantic similarity alone for a task where omission is dangerous
+### <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-x.svg" width="20" height="20" align="center" alt=""> Pitfall 1: Trusting semantic similarity alone for a task where omission is dangerous
 As shown in Part 3, a 0.79 similarity score can hide a missing class-action waiver. Always pair it with a method that checks completeness.
 
-### ❌ Pitfall 2: Letting LLM-as-judge's generosity bias go unchecked
+### <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-x.svg" width="20" height="20" align="center" alt=""> Pitfall 2: Letting LLM-as-judge's generosity bias go unchecked
 An ungrounded "is this accurate?" prompt will rate an incomplete-but-true summary too highly. The fix is a judge prompt that explicitly defines what counts as a partial failure (Part 2).
 
-### ❌ Pitfall 3: Routing to human review based only on "low score"
+### <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-x.svg" width="20" height="20" align="center" alt=""> Pitfall 3: Routing to human review based only on "low score"
 The omission problem hides in the *middle* band of semantic similarity, not the bottom. A naive "review anything under 0.5" rule misses exactly the failures this task cares most about.
 
-### ❌ Pitfall 4: Picking the variant with the single highest average score
+### <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-x.svg" width="20" height="20" align="center" alt=""> Pitfall 4: Picking the variant with the single highest average score
 Variant C's lower LLM-judge score, once manually checked, turned out to reflect tone, not accuracy. Without checking the actual flagged cases, the team would have under-rated a perfectly good variant.
 
-### ❌ Pitfall 5: Never validating the automated methods against human judgment at all
+### <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-x.svg" width="20" height="20" align="center" alt=""> Pitfall 5: Never validating the automated methods against human judgment at all
 If you never compare LLM-judge or semantic similarity scores to actual human review on at least a sample, you have no way of knowing which of these pitfalls is actively happening in your own system.
 
 ---

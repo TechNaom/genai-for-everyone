@@ -228,14 +228,14 @@ Used race as proxy for socioeconomic status, denied care to minorities.
 
 ## Production Checklist
 
-- ✅ Define protected attributes (race, gender, age, disability, etc.)
-- ✅ Collect balanced sample (1000+ examples)
-- ✅ Annotate ground truth (humans label)
-- ✅ Calculate metrics per group
-- ✅ Document in model card
-- ✅ Identify mitigations
-- ✅ Monitor in production
-- ✅ Plan for continuous auditing
+- <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> Define protected attributes (race, gender, age, disability, etc.)
+- <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> Collect balanced sample (1000+ examples)
+- <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> Annotate ground truth (humans label)
+- <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> Calculate metrics per group
+- <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> Document in model card
+- <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> Identify mitigations
+- <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> Monitor in production
+- <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> Plan for continuous auditing
 
 ---
 

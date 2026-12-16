@@ -59,7 +59,7 @@ In your fact-checking phase, you can't verify this statistic. What do you do?
 
 A) Delete the claim  
 B) Keep the claim and hope no one notices  
-C) Flag the claim as [⚠️ UNVERIFIED] and note the concern  
+C) Flag the claim as [<img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/triangle-alert.svg" width="16" height="16" align="center" alt=""> UNVERIFIED] and note the concern  
 D) Assume it's true because AI agents are usually right  
 
 **Answer:** C

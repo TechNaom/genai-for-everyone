@@ -12,11 +12,11 @@
 "Explain what an embedding is and why they're useful for AI systems. Give a concrete example of how you'd use embeddings to solve a real-world problem."
 
 **What a strong answer includes:**
-- ✅ Definition: Embeddings convert text/data into numerical vectors that capture semantic meaning
-- ✅ Why: Enable similarity comparisons, clustering, and semantic search (not just keyword matching)
-- ✅ Concrete example: E.g., "I'd embed customer reviews, find similar ones, and cluster by theme" OR "embed search queries and documents to find relevant results"
-- ✅ Mentions distance metrics: Cosine similarity to measure how "close" embeddings are
-- ✅ Notes a limitation: All embeddings from the same model; can't directly compare embeddings from different models
+- <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> Definition: Embeddings convert text/data into numerical vectors that capture semantic meaning
+- <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> Why: Enable similarity comparisons, clustering, and semantic search (not just keyword matching)
+- <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> Concrete example: E.g., "I'd embed customer reviews, find similar ones, and cluster by theme" OR "embed search queries and documents to find relevant results"
+- <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> Mentions distance metrics: Cosine similarity to measure how "close" embeddings are
+- <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> Notes a limitation: All embeddings from the same model; can't directly compare embeddings from different models
 
 **Red flags in weak answers:**
 - "Embeddings are just random numbers"
@@ -35,14 +35,14 @@
 "You're building a RAG system over a 500-page legal document. How would you chunk it, and what trade-offs would you consider?"
 
 **What a strong answer includes:**
-- ✅ Acknowledges the problem: Large documents need splitting for retrieval and context window limits
-- ✅ Mentions strategies: Fixed-size chunks (e.g., 512 tokens), semantic boundaries (paragraphs, sections), or hybrid
-- ✅ Trade-offs:
+- <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> Acknowledges the problem: Large documents need splitting for retrieval and context window limits
+- <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> Mentions strategies: Fixed-size chunks (e.g., 512 tokens), semantic boundaries (paragraphs, sections), or hybrid
+- <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> Trade-offs:
   - Small chunks: More precise retrieval, but lose context
   - Large chunks: Preserve context, but might retrieve irrelevant material
   - Overlapping chunks: Smoother handoff, but redundant storage
-- ✅ Domain-aware thinking: For legal docs, respect sentence/paragraph/section boundaries (don't chunk mid-paragraph)
-- ✅ Mentions metadata: Store source, page number, date for traceability
+- <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> Domain-aware thinking: For legal docs, respect sentence/paragraph/section boundaries (don't chunk mid-paragraph)
+- <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> Mentions metadata: Store source, page number, date for traceability
 
 **Red flags in weak answers:**
 - "Just split every 512 tokens"
@@ -61,18 +61,18 @@
 "You're choosing a vector database for a production RAG system handling 10 million documents. What factors would you evaluate, and would you pick an open-source or managed solution?"
 
 **What a strong answer includes:**
-- ✅ Evaluation criteria:
+- <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> Evaluation criteria:
   - Scale: Does it handle 10M+ vectors?
   - Latency: Query response time (milliseconds matter in prod)
   - Throughput: Concurrent queries per second
   - Cost: Per-query or per-month pricing?
   - Durability: Backups, replication, disaster recovery
   - Ease of updates: Can you re-embed and update vectors in place?
-- ✅ Open vs. managed:
+- <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> Open vs. managed:
   - Open-source (Milvus, FAISS): More control, self-hosted, operational burden
   - Managed (Pinecone, Weaviate Cloud): Easier, but vendor lock-in and cost
-- ✅ Mentions specific trade-offs: Managed = less ops work but higher per-query cost
-- ✅ Practical consideration: Hybrid indexing (both dense + keyword search)
+- <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> Mentions specific trade-offs: Managed = less ops work but higher per-query cost
+- <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> Practical consideration: Hybrid indexing (both dense + keyword search)
 
 **Red flags in weak answers:**
 - "Just pick Pinecone" (no reasoning)
@@ -91,16 +91,16 @@
 "You deployed a RAG system, but it's returning irrelevant documents and the LLM is hallucinating facts not in the retrieved context. Walk me through how you'd debug and fix this."
 
 **What a strong answer includes:**
-- ✅ Diagnoses the problem:
+- <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> Diagnoses the problem:
   - Retrieval failure: Embeddings or chunking not capturing intent
   - Context quality: Retrieved docs are relevant but incomplete
   - LLM failure: Even good context, model still hallucinates
-- ✅ Debugging approach:
+- <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> Debugging approach:
   - Log retrieved documents and scores (is top-1 relevant?)
   - Inspect query embeddings vs. document embeddings (are they in the same space?)
   - Test retrieval in isolation (without LLM) to isolate the problem
   - Check chunking: Are you losing critical context due to chunk boundaries?
-- ✅ Solutions:
+- <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> Solutions:
   - Rerank results (semantic re-ranker after initial retrieval)
   - Re-chunk with larger context windows
   - Improve prompt: "Only cite facts from the retrieved context"
@@ -123,17 +123,17 @@
 "How would you ensure that an LLM's responses in a RAG system are grounded in the retrieved documents and properly cited? What could go wrong?"
 
 **What a strong answer includes:**
-- ✅ Grounding techniques:
+- <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> Grounding techniques:
   - Strict prompt: "Only answer from the provided context. If not in context, say 'I don't know.'"
   - Retrieval quality: Better retrieval = more grounded responses
   - Citation format: Ask LLM to output "Fact X from Document Y, page Z"
   - Validation: Check if cited text actually exists in retrieved docs
-- ✅ What can go wrong:
+- <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> What can go wrong:
   - Hallucinated citations: LLM cites documents that weren't retrieved (citation hallucination)
   - Out-of-context citations: Correct fact, but misapplied
   - Missed citations: LLM uses facts but forgets to cite
   - Context length issues: Can't fit all retrieved context, so model picks and chooses
-- ✅ Measurement: Compute "citation accuracy" = % of facts that are properly cited in retrieved docs
+- <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> Measurement: Compute "citation accuracy" = % of facts that are properly cited in retrieved docs
 
 **Red flags in weak answers:**
 - "Just tell the LLM to cite sources"
@@ -152,16 +152,16 @@
 "You successfully built a RAG system for customer support using our product docs. Now, you need to extend it to handle medical research papers. What changes would you make, and what could break?"
 
 **What a strong answer includes:**
-- ✅ Differences in domain:
+- <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> Differences in domain:
   - Medical papers: Highly technical, structured (abstract/methods/results/conclusion), heavy jargon
   - Product docs: Customer-facing, variable structure, accessible language
-- ✅ What might break:
+- <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> What might break:
   - Same embedding model: May not capture medical terminology as well
   - Chunking strategy: Medical papers benefit from section-aware chunking
   - Metadata: Citations, author, publication date matter more in research
   - Retrieval threshold: Science is more precise—false positives are costly
   - Evaluation: Different metrics (precision > recall for medical facts)
-- ✅ Changes needed:
+- <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> Changes needed:
   - Test embedding model on medical domain (domain-specific models exist)
   - Adapt chunking to paper structure
   - Add metadata indexing (date, citation count, author)
@@ -185,18 +185,18 @@
 "Your RAG system is costing $50k/month in embedding and LLM API calls. The system handles 100k queries/day. How would you optimize costs while maintaining quality?"
 
 **What a strong answer includes:**
-- ✅ Identifies cost drivers:
+- <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> Identifies cost drivers:
   - Embeddings: Each query embeds the search query + retrieval re-embeds docs
   - LLM calls: Each query calls the LLM once
   - Retrieval: Multiple retrievals per query can add up
-- ✅ Optimization strategies:
+- <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> Optimization strategies:
   - Cache embeddings: Pre-embed all docs once, reuse
   - Batch processing: Embed multiple queries together
   - Model selection: Smaller embeddings (e.g., smaller fine-tuned model) for speed/cost
   - Cached retrievals: Common queries get pre-computed results
   - Hybrid search: Keyword search first (free), then semantic search only for top-k
   - Smaller LLM for summary: Use fast model to synthesize, only use GPT-4 if needed
-- ✅ Metrics: Compute cost-per-query, monitor quality (don't sacrifice for cost)
+- <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt=""> Metrics: Compute cost-per-query, monitor quality (don't sacrifice for cost)
 
 **Red flags in weak answers:**
 - "Just use a smaller model" (no cost/quality trade-off analysis)

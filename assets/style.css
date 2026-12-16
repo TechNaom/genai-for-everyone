@@ -297,7 +297,7 @@ pre code {
 }
 
 .diagram-card .diagram-label::before {
-  content: "🖼";
+  content: ""; display: inline-block; width: 1em; height: 1em; vertical-align: -0.15em; background: url("icons/image.svg") center / contain no-repeat;
   font-size: 13px;
 }
 
@@ -500,7 +500,7 @@ pre code {
 }
 
 .hook::before {
-  content: "🎯";
+  content: ""; display: inline-block; width: 1em; height: 1em; vertical-align: -0.15em; background: url("icons/target.svg") center / contain no-repeat;
   font-size: 22px;
   margin-right: 10px;
 }
@@ -531,7 +531,7 @@ pre code {
 }
 
 .what-is .label::before {
-  content: "📘";
+  content: ""; display: inline-block; width: 1em; height: 1em; vertical-align: -0.15em; background: url("icons/book-open.svg") center / contain no-repeat;
   font-size: 16px;
 }
 
@@ -658,7 +658,7 @@ details.go-deeper summary::-webkit-details-marker {
 }
 
 details.go-deeper summary::before {
-  content: "🔬 ";
+  content: ""; display: inline-block; width: 1em; height: 1em; vertical-align: -0.15em; background: url("icons/microscope.svg") center / contain no-repeat; margin-right: 0.35em;
 }
 
 details.go-deeper summary::after {
@@ -693,7 +693,7 @@ details.go-deeper summary:hover {
 }
 
 .points-to-remember h2::before {
-  content: "✅";
+  content: ""; display: inline-block; width: 1em; height: 1em; vertical-align: -0.15em; background: url("icons/circle-check.svg") center / contain no-repeat;
 }
 
 .points-to-remember h2::after {
@@ -1165,7 +1165,7 @@ footer.site-footer a {
 }
 
 .reading-time::before {
-  content: "⏱ ";
+  content: ""; display: inline-block; width: 1em; height: 1em; vertical-align: -0.15em; background: url("icons/timer.svg") center / contain no-repeat; margin-right: 0.35em;
 }
 
 /* ---------- On-this-page table of contents ---------- */
@@ -1249,7 +1249,7 @@ footer.site-footer a {
 }
 
 .download-links a::before {
-  content: "⬇";
+  content: ""; display: inline-block; width: 1em; height: 1em; vertical-align: -0.15em; background: url("icons/download.svg") center / contain no-repeat;
 }
 
 /* ---------- Exercise / project task cards ---------- */
@@ -1623,7 +1623,7 @@ textarea.challenge-code:focus {
 }
 
 .quick-recap .label::before {
-  content: "📌 ";
+  content: ""; display: inline-block; width: 1em; height: 1em; vertical-align: -0.15em; background: url("icons/pin.svg") center / contain no-repeat; margin-right: 0.35em;
 }
 
 .quick-recap ul {
@@ -1832,7 +1832,7 @@ table {
 }
 
 .real-world .label::before {
-  content: "🌍";
+  content: ""; display: inline-block; width: 1em; height: 1em; vertical-align: -0.15em; background: url("icons/globe.svg") center / contain no-repeat;
   font-size: 16px;
 }
 
@@ -2238,3 +2238,45 @@ details.genai-reveal[open] summary::before {
     scroll-behavior: auto !important;
   }
 }
+
+/* ---------- Outline icons (Lucide, ISC) ---------- */
+span.ico { display: inline-block !important; width: 1.1em !important; height: 1.1em !important; vertical-align: -0.18em; padding: 0 !important; margin: 0 0.1em 0 0; border: 0 !important; box-shadow: none !important; background: transparent center / contain no-repeat !important; }
+span.ico.ico-banknote { background-image: url("icons/banknote.svg") !important; }
+span.ico.ico-book-open { background-image: url("icons/book-open.svg") !important; }
+span.ico.ico-bot { background-image: url("icons/bot.svg") !important; }
+span.ico.ico-brain { background-image: url("icons/brain.svg") !important; }
+span.ico.ico-briefcase { background-image: url("icons/briefcase.svg") !important; }
+span.ico.ico-bug { background-image: url("icons/bug.svg") !important; }
+span.ico.ico-calculator { background-image: url("icons/calculator.svg") !important; }
+span.ico.ico-circle-check { background-image: url("icons/circle-check.svg") !important; }
+span.ico.ico-circle-x { background-image: url("icons/circle-x.svg") !important; }
+span.ico.ico-compass { background-image: url("icons/compass.svg") !important; }
+span.ico.ico-database { background-image: url("icons/database.svg") !important; }
+span.ico.ico-download { background-image: url("icons/download.svg") !important; }
+span.ico.ico-drama { background-image: url("icons/drama.svg") !important; }
+span.ico.ico-folder-open { background-image: url("icons/folder-open.svg") !important; }
+span.ico.ico-globe { background-image: url("icons/globe.svg") !important; }
+span.ico.ico-hand { background-image: url("icons/hand.svg") !important; }
+span.ico.ico-image { background-image: url("icons/image.svg") !important; }
+span.ico.ico-link { background-image: url("icons/link.svg") !important; }
+span.ico.ico-map { background-image: url("icons/map.svg") !important; }
+span.ico.ico-menu { background-image: url("icons/menu.svg") !important; }
+span.ico.ico-microscope { background-image: url("icons/microscope.svg") !important; }
+span.ico.ico-network { background-image: url("icons/network.svg") !important; }
+span.ico.ico-notebook-pen { background-image: url("icons/notebook-pen.svg") !important; }
+span.ico.ico-party-popper { background-image: url("icons/party-popper.svg") !important; }
+span.ico.ico-pen-line { background-image: url("icons/pen-line.svg") !important; }
+span.ico.ico-pin { background-image: url("icons/pin.svg") !important; }
+span.ico.ico-repeat { background-image: url("icons/repeat.svg") !important; }
+span.ico.ico-rocket { background-image: url("icons/rocket.svg") !important; }
+span.ico.ico-search { background-image: url("icons/search.svg") !important; }
+span.ico.ico-shuffle { background-image: url("icons/shuffle.svg") !important; }
+span.ico.ico-sparkles { background-image: url("icons/sparkles.svg") !important; }
+span.ico.ico-stethoscope { background-image: url("icons/stethoscope.svg") !important; }
+span.ico.ico-target { background-image: url("icons/target.svg") !important; }
+span.ico.ico-timer { background-image: url("icons/timer.svg") !important; }
+span.ico.ico-trending-up { background-image: url("icons/trending-up.svg") !important; }
+span.ico.ico-triangle-alert { background-image: url("icons/triangle-alert.svg") !important; }
+span.ico.ico-trophy { background-image: url("icons/trophy.svg") !important; }
+span.ico.ico-wrench { background-image: url("icons/wrench.svg") !important; }
+/* ---------- end outline icons ---------- */

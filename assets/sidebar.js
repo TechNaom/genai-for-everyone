@@ -25,7 +25,7 @@
 
   function buildSidebarHtml(root, activeChapter) {
     const modules = window.GFE_MODULES || [];
-    let html = `<a href="${root}index.html" class="sidebar-brand">🤖 GenAI for Everyone</a>`;
+    let html = `<a href="${root}index.html" class="sidebar-brand"><span class="ico ico-bot" aria-hidden="true"></span> GenAI for Everyone</a>`;
     html += `<span class="sidebar-subtitle">Free &amp; interactive, session by session</span>`;
 
     modules.forEach((mod, index) => {
@@ -52,7 +52,7 @@
       });
       html += `</ul>`;
       if (mod.examPath) {
-        html += `<a class="sidebar-exam-link" href="https://github.com/TechNaom/genai-for-everyone/blob/main/${mod.examPath}">📝 Week Written Exam</a>`;
+        html += `<a class="sidebar-exam-link" href="https://github.com/TechNaom/genai-for-everyone/blob/main/${mod.examPath}"><span class="ico ico-notebook-pen" aria-hidden="true"></span> Week Written Exam</a>`;
       }
       html += `</details>`;
     });

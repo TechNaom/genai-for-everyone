@@ -12,13 +12,13 @@
 <link rel="stylesheet" href="../../../assets/style.css">
 </head>
 <body data-active-chapter="session-4-1" data-chapter-id="session-4-1">
-<button id="sidebar-toggle" class="sidebar-toggle" aria-label="Toggle session list" aria-expanded="false">☰ Sessions</button>
+<button id="sidebar-toggle" class="sidebar-toggle" aria-label="Toggle session list" aria-expanded="false"><span class="ico ico-menu" aria-hidden="true"></span> Sessions</button>
 <aside id="chapter-sidebar" class="sidebar" data-root="../../../" aria-label="Session navigation"></aside>
 <div class="sidebar-scrim" id="sidebar-scrim"></div>
 
 <header class="top-bar">
   <div class="page">
-    <a href="../../../index.html" class="brand">🤖 GenAI for Everyone</a>
+    <a href="../../../index.html" class="brand"><span class="ico ico-bot" aria-hidden="true"></span> GenAI for Everyone</a>
     <nav>
       <a href="../../../index.html">All Sessions</a>
       <a href="https://github.com/TechNaom/genai-for-everyone">GitHub</a>
@@ -83,7 +83,7 @@
   </div>
 
   <div class="debug-card">
-    <h3>🐞 Task 4 &mdash; Explain the Crash</h3>
+    <h3><span class="ico ico-bug" aria-hidden="true"></span> Task 4 &mdash; Explain the Crash</h3>
     <p><code>rigid_workflow</code> crashes only when given a city outside <code>WEATHER_DB</code> &mdash; it works fine for Chicago. Explain in your own words why it crashed on the unknown city, and what that tells you about why broken workflows often look correct in demos (they've only ever been run on the "happy path" cases someone thought to test).</p>
     <p>Then answer the harder follow-up: you could "fix" <code>rigid_workflow</code> with a <code>try/except KeyError</code> around that one line. What's the actual difference between that patch and what <code>run_agent_loop</code> does? Think about how many <em>different</em> unanticipated tool failures each approach could handle without a programmer writing a new branch for each one &mdash; a rate limit error, a malformed city name, a value in the wrong units. One catches exactly the case you anticipated; the other reasons over whatever it actually observes.</p>
     <div class="code-window">
@@ -152,7 +152,7 @@ def rigid_workflow(city: str):
 
 <footer class="site-footer">
   <div class="page">
-    <span>🤖 GenAI for Everyone &mdash; free &amp; open source, MIT licensed.</span>
+    <span><span class="ico ico-bot" aria-hidden="true"></span> GenAI for Everyone &mdash; free &amp; open source, MIT licensed.</span>
     <span><a href="https://github.com/TechNaom/genai-for-everyone">github.com/TechNaom/genai-for-everyone</a></span>
     <span class="footer-brand-credit">Built by Manohar Papasani</span>
   </div>

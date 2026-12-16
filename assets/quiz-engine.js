@@ -55,7 +55,7 @@
     input.setAttribute("aria-invalid", correct ? "false" : "true");
 
     if (feedback) {
-      feedback.textContent = correct ? "✅ Correct" : "❌ Try again";
+      feedback.innerHTML = correct ? "<span class=\"ico ico-circle-check\" aria-hidden=\"true\"></span> Correct" : "<span class=\"ico ico-circle-x\" aria-hidden=\"true\"></span> Try again";
       feedback.classList.remove("correct", "incorrect");
       feedback.classList.add(correct ? "correct" : "incorrect");
     }
@@ -81,7 +81,7 @@
     question.classList.add("answered", chosenCorrect ? "correct" : "incorrect");
 
     if (feedback) {
-      feedback.textContent = chosenCorrect ? "✅ Correct" : "❌ Not quite — correct answer highlighted above";
+      feedback.innerHTML = chosenCorrect ? "<span class=\"ico ico-circle-check\" aria-hidden=\"true\"></span> Correct" : "<span class=\"ico ico-circle-x\" aria-hidden=\"true\"></span> Not quite — correct answer highlighted above";
       feedback.classList.add(chosenCorrect ? "correct" : "incorrect");
     }
   }

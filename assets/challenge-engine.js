@@ -90,7 +90,7 @@ def reverse_string(s):
       } else {
         detail += "  &mdash;  Got: " + escapeHtml(JSON.stringify(c.actual)) + " &#10007;";
       }
-      row.innerHTML = "<span class=\"case-icon\">" + (c.pass ? "✅" : "❌") + "</span> <span class=\"case-num\">Test " + (i + 1) + "</span> " + detail;
+      row.innerHTML = "<span class=\"case-icon\">" + (c.pass ? "<span class=\"ico ico-circle-check\" aria-hidden=\"true\"></span>" : "<span class=\"ico ico-circle-x\" aria-hidden=\"true\"></span>") + "</span> <span class=\"case-num\">Test " + (i + 1) + "</span> " + detail;
       resultsEl.appendChild(row);
     });
 

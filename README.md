@@ -1,3 +1,8 @@
+<a href="https://github.com/TechNaom"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/brand/logo-dark.svg">
+  <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/brand/logo-light.svg" alt="TechNaom AI R&amp;D Lab" height="44">
+</picture></a>
+
 # GenAI for Everyone
 
 [![CI Checks](https://github.com/TechNaom/genai-for-everyone/actions/workflows/ci.yml/badge.svg)](https://github.com/TechNaom/genai-for-everyone/actions/workflows/ci.yml)

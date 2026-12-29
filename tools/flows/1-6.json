@@ -1,0 +1,214 @@
+{
+ "page": "chapters/session-1-6-week-1-lab-mini-build-day/lesson.html",
+ "after": {
+  "the-build": [
+   {
+    "flow": {
+     "title": "One topic, two listeners",
+     "stops": [
+      {
+       "art": "question",
+       "name": "What is rain?",
+       "col": 0,
+       "lane": 0.5
+      },
+      {
+       "art": "gear",
+       "name": "Your tool",
+       "col": 1,
+       "lane": 0.5
+      },
+      {
+       "art": "apple",
+       "name": "For a child",
+       "col": 2,
+       "lane": 0
+      },
+      {
+       "art": "computer",
+       "name": "For an expert",
+       "col": 2,
+       "lane": 1
+      }
+     ],
+     "links": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       3
+      ]
+     ],
+     "steps": [
+      {
+       "at": 0,
+       "card": "What is rain?",
+       "say": "Today you build a small tool. You give it a topic."
+      },
+      {
+       "at": 1,
+       "card": "What is rain?",
+       "say": "You also say who is listening. That changes everything."
+      },
+      {
+       "at": 2,
+       "card": "The cloud is crying",
+       "say": "For a child it uses a small picture from daily life."
+      },
+      {
+       "at": null,
+       "card": "",
+       "say": "For an expert it uses the exact words, and no story.",
+       "lit": [
+        3
+       ]
+      },
+      {
+       "at": null,
+       "card": "",
+       "say": "Same topic, same tool. Only the listener is different.",
+       "lit": [
+        2,
+        3
+       ]
+      }
+     ]
+    }
+   }
+  ],
+  "why-this-tool": [
+   {
+    "pick": {
+     "q": "Your tool explains small topics in easy words. Which model do you try?",
+     "options": [
+      "The biggest one",
+      "A small and fast one"
+     ],
+     "right": 1,
+     "yes": "Yes. This is an easy job, so a small one is enough. Test it to be sure.",
+     "no": "It would work. But would you take a truck to buy milk?"
+    }
+   }
+  ],
+  "steps": [
+   {
+    "flow": {
+     "title": "From the empty file to the tool",
+     "stops": [
+      {
+       "art": "person",
+       "name": "Choose listeners",
+       "col": 0,
+       "lane": 0
+      },
+      {
+       "art": "page",
+       "name": "Write the rules",
+       "col": 1,
+       "lane": 0
+      },
+      {
+       "art": "lock",
+       "name": "Check the input",
+       "col": 2,
+       "lane": 0
+      },
+      {
+       "art": "chip",
+       "name": "Ask the AI",
+       "col": 2,
+       "lane": 1
+      },
+      {
+       "art": "question",
+       "name": "Is it risky?",
+       "col": 1,
+       "lane": 1
+      },
+      {
+       "art": "yes",
+       "name": "Show the answer",
+       "col": 0,
+       "lane": 1
+      }
+     ],
+     "links": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       4,
+       5
+      ]
+     ],
+     "steps": [
+      {
+       "at": 0,
+       "card": "Your tool",
+       "say": "First decide who listens: a child, a worker, an expert."
+      },
+      {
+       "at": 1,
+       "card": "Your tool",
+       "say": "For each one write clear rules: how long, which words, which examples."
+      },
+      {
+       "at": 2,
+       "card": "rain, child",
+       "say": "Somebody types a topic and a listener. Is the listener in your list? If not, say it kindly."
+      },
+      {
+       "at": 3,
+       "card": "rules + topic",
+       "say": "Send the rules and the topic to the AI."
+      },
+      {
+       "at": 4,
+       "card": "The answer",
+       "say": "Dates and numbers are risky: AI can make them up. Then add a small warning."
+      },
+      {
+       "at": 5,
+       "card": "Answer + warning",
+       "say": "Show it. Your first complete tool is ready!"
+      }
+     ],
+     "tall": true
+    }
+   }
+  ],
+  "done-well": [
+   {
+    "pick": {
+     "q": "You test your tool: the answer for the child and the answer for the expert look almost the same. Is it done?",
+     "options": [
+      "Yes, it runs",
+      "No, the rules are too weak"
+     ],
+     "right": 1,
+     "yes": "Right. It runs, but it does not do its job yet. Make the rules clearer.",
+     "no": "It runs, that is true. But what did the tool promise?"
+    }
+   }
+  ]
+ }
+}

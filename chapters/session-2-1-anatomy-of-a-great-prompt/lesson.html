@@ -60,6 +60,10 @@
   <div class="subtopic" id="just-ask-nicely">
     <span class="subtopic-label">Sub-topic 1 of 4</span>
     <h2>1. Why "Just Ask Nicely" Isn't a Strategy</h2>
+<!-- moving pictures -->
+<figure class="flow"><script type="application/json">{"title": "The tailor who must guess", "stops": [{"art": "person", "name": "You", "col": 0, "lane": 0.5}, {"art": "shirt", "name": "“Make a shirt”", "col": 1, "lane": 0}, {"art": "page", "name": "A full order", "col": 1, "lane": 1}, {"art": "no", "name": "Not my shirt", "col": 2, "lane": 0}, {"art": "yes", "name": "My shirt!", "col": 2, "lane": 1}], "links": [[0, 1], [1, 3], [0, 2], [2, 4]], "steps": [{"at": 0, "card": "I need a shirt", "say": "You go to a tailor."}, {"at": 1, "card": "Make a shirt", "say": "You say only: make a shirt. Which size? Which colour? You do not say."}, {"at": 3, "card": "A shirt", "say": "So the tailor guesses. It is a shirt, but not the one you wanted."}, {"at": null, "card": "", "say": "Now tell everything: size, colour, for a wedding, ready by Friday.", "lit": [2]}, {"at": null, "card": "", "say": "This time it fits.", "lit": [4]}, {"at": null, "card": "", "say": "AI is like this tailor. What you do not say, it guesses.", "lit": [1, 2]}]}</script></figure>
+<div class="pick"><script type="application/json">{"q": "Which one is a good order for AI?", "options": ["Write something about our product", "Write 100 words about our headphones for people who travel"], "right": 1, "yes": "Yes. It says what, how long and for whom.", "no": "Which product? How long? For whom? AI would have to guess all of it."}</script></div>
+<!-- /moving pictures -->
 
     <p>
       Here's a common, costly habit: treating an LLM prompt like a Google search
@@ -121,6 +125,10 @@ bullet points."</code></pre>
   <div class="subtopic" id="four-pillars">
     <span class="subtopic-label">Sub-topic 2 of 4</span>
     <h2>2. The Four Pillars of a Great Prompt</h2>
+<!-- moving pictures -->
+<figure class="flow"><script type="application/json">{"title": "Four questions for every prompt", "stops": [{"art": "star", "name": "1. What exactly?", "col": 0, "lane": 0}, {"art": "book", "name": "2. What to know?", "col": 1, "lane": 0}, {"art": "lock", "name": "3. Which limits?", "col": 2, "lane": 0}, {"art": "page", "name": "4. Which form?", "col": 3, "lane": 0}], "links": [[0, 1], [1, 2], [2, 3]], "steps": [{"at": 0, "card": "Write a mail", "say": "What exactly do you want? “Write a mail” is a start."}, {"at": 1, "card": "+ to a client", "say": "What must AI know? The client saw our demo last week and did not answer."}, {"at": 2, "card": "+ under 100 words", "say": "Which limits? Short, friendly, no pressure."}, {"at": 3, "card": "+ subject and 3 lines", "say": "How should it look? A subject, then three lines."}, {"at": null, "card": "", "say": "The names of these four: clarity, context, constraints and format.", "lit": [0, 1, 2, 3]}]}</script></figure>
+<div class="pick"><script type="application/json">{"q": "“Write a follow-up mail.” What is missing most?", "options": ["What happened before", "Nice words"], "right": 0, "yes": "Yes. A follow-up to what? AI cannot know that.", "no": "Nice words are easy for AI. But a follow-up to what?"}</script></div>
+<!-- /moving pictures -->
 
     <p>
       Every effective prompt, regardless of task, tends to cover four distinct
@@ -236,6 +244,9 @@ Specified: "Give me the pros and cons as two separate bulleted
   <div class="subtopic" id="worked-rewrite">
     <span class="subtopic-label">Sub-topic 3 of 4</span>
     <h2>3. A Worked Rewrite, Pillar by Pillar</h2>
+<!-- moving pictures -->
+<figure class="flow"><script type="application/json">{"title": "A weak prompt becomes strong", "stops": [{"art": "no", "name": "Weak prompt", "col": 0, "lane": 0}, {"art": "question", "name": "What is missing?", "col": 1, "lane": 0}, {"art": "gear", "name": "Add only that", "col": 2, "lane": 0}, {"art": "yes", "name": "Strong prompt", "col": 3, "lane": 0}], "links": [[0, 1], [1, 2], [2, 3], [3, 1, 1]], "steps": [{"at": 0, "card": "Tell me about dogs", "say": "A weak prompt. The answer will be long and empty."}, {"at": 1, "card": "Tell me about dogs", "say": "Do not write everything new. Ask the four questions: which one has no answer?"}, {"at": 2, "card": "For a child, 5 lines", "say": "Add only the missing part."}, {"at": 3, "card": "Try it", "say": "Run it and look at the answer."}, {"at": 1, "card": "Still too hard?", "say": "Not good yet? Ask again what is missing."}]}</script></figure>
+<!-- /moving pictures -->
 
     <p>
       Let's take a genuinely bad prompt and rebuild it methodically, naming which
@@ -325,6 +336,10 @@ Specified: "Give me the pros and cons as two separate bulleted
   <div class="subtopic" id="when-to-stop">
     <span class="subtopic-label">Sub-topic 4 of 4</span>
     <h2>4. When More Detail Stops Helping</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "Your prompt works well. A friend says: add ten more rules, to be safe. Do you?", "options": ["Yes, more is better", "No, it works"], "right": 1, "yes": "Good. Too many rules begin to fight with each other.", "no": "Think of a cook with thirty rules for one egg. Does the egg get better?"}</script></div>
+<p class="keep">Say what AI cannot guess. Leave out what it already does well.</p>
+<!-- /moving pictures -->
 
     <p>
       A reasonable question at this point: doesn't there come a point where

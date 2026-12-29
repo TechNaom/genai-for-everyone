@@ -61,6 +61,11 @@
   <div class="subtopic" id="chain-of-thought">
     <span class="subtopic-label">Sub-topic 1 of 4</span>
     <h2>1. Chain-of-Thought Prompting &mdash; Show the Work</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "A shop has 20 mangoes. Half are sold, then 3 more. How many are left?", "options": ["7", "10", "17"], "right": 0, "yes": "Yes, 7. Did you do it in two small steps? AI also does better that way.", "no": "Go slowly. First the half, then the 3."}</script></div>
+<figure class="flow"><script type="application/json">{"title": "One jump, or small steps", "stops": [{"art": "mango", "name": "20 mangoes", "col": 0, "lane": 0.5}, {"art": "no", "name": "One jump", "col": 1, "lane": 0}, {"art": "page", "name": "Half: 10 left", "col": 1, "lane": 1}, {"art": "page", "name": "3 more: 7 left", "col": 2, "lane": 1}, {"art": "yes", "name": "7", "col": 3, "lane": 1}], "links": [[0, 1], [0, 2], [2, 3], [3, 4]], "steps": [{"at": 0, "card": "How many are left?", "say": "The same question for AI."}, {"at": null, "card": "", "say": "In one jump it may forget a step, and still sound sure.", "lit": [1]}, {"at": 2, "card": "20 → 10", "say": "So you add: think step by step. First step: half of 20."}, {"at": 3, "card": "10 → 7", "say": "Each step is written down. The next step can use it."}, {"at": 4, "card": "7", "say": "Now the answer is much more often right."}, {"at": null, "card": "", "say": "This is called chain of thought.", "lit": [2, 3]}]}</script></figure>
+<p class="keep">Written steps help. They are still not a proof, so read them.</p>
+<!-- /moving pictures -->
 
     <div class="what-is">
       <span class="label">What is... Chain-of-thought prompting?</span>
@@ -129,6 +134,9 @@ WITH chain-of-thought
   <div class="subtopic" id="step-back">
     <span class="subtopic-label">Sub-topic 2 of 4</span>
     <h2>2. Step-Back Prompting &mdash; Zoom Out Before Zooming In</h2>
+<!-- moving pictures -->
+<figure class="flow"><script type="application/json">{"title": "First the idea, then the question", "stops": [{"art": "question", "name": "Which phone?", "col": 0, "lane": 0}, {"art": "mountain", "name": "One step back", "col": 1, "lane": 0}, {"art": "page", "name": "What matters?", "col": 2, "lane": 0}, {"art": "yes", "name": "Your phone", "col": 3, "lane": 0}], "links": [[0, 1], [1, 2], [2, 3]], "steps": [{"at": 0, "card": "Which phone for my mother?", "say": "You could ask this at once."}, {"at": 1, "card": "Which phone for my mother?", "say": "But first go one step back. From the mountain you see more."}, {"at": 2, "card": "Big letters, long battery", "say": "Ask first: what matters in a phone for an older person?"}, {"at": 3, "card": "This one fits", "say": "Now AI uses this list for your real question."}, {"at": null, "card": "", "say": "This is called step-back prompting.", "lit": [1]}]}</script></figure>
+<!-- /moving pictures -->
 
     <div class="what-is">
       <span class="label">What is... Step-back prompting?</span>
@@ -190,6 +198,10 @@ for storing user session data that expires after 24 hours?"
   <div class="subtopic" id="self-consistency">
     <span class="subtopic-label">Sub-topic 3 of 4</span>
     <h2>3. Self-Consistency &mdash; Don't Trust Just One Attempt</h2>
+<!-- moving pictures -->
+<figure class="flow"><script type="application/json">{"title": "Ask three times", "stops": [{"art": "question", "name": "One question", "col": 0, "lane": 1}, {"art": "page", "name": "First: 7", "col": 1, "lane": 0}, {"art": "page", "name": "Second: 7", "col": 1, "lane": 1}, {"art": "page", "name": "Third: 9", "col": 1, "lane": 2}, {"art": "yes", "name": "7", "col": 2, "lane": 1}], "links": [[0, 1], [0, 2], [0, 3], [1, 4], [2, 4], [3, 4]], "steps": [{"at": 0, "card": "How many are left?", "say": "You are not sure about an answer. So ask the same question three times."}, {"at": null, "card": "", "say": "Two answers say 7. One says 9.", "lit": [1, 2, 3]}, {"at": null, "card": "", "say": "Which one do you take? The one that came most often.", "lit": [4]}, {"at": null, "card": "", "say": "This is called self-consistency. It costs three times as much, so use it only when it matters.", "lit": [1, 2, 3]}]}</script></figure>
+<div class="pick"><script type="application/json">{"q": "For which work is it worth asking three times?", "options": ["A birthday wish", "A sum in an invoice"], "right": 1, "yes": "Yes. A wrong sum costs money.", "no": "Three wishes are nice! But a wish cannot be wrong."}</script></div>
+<!-- /moving pictures -->
 
     <div class="what-is">
       <span class="label">What is... Self-consistency?</span>
@@ -296,6 +308,9 @@ print("is a signal to slow down and verify before trusting either answer.")</tex
   <div class="subtopic" id="choosing-the-right-tool">
     <span class="subtopic-label">Sub-topic 4 of 4</span>
     <h2>4. Choosing the Right Tool for the Job</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "“Should we rent or buy a house?” Which one helps first?", "options": ["One step back: what matters?", "Ask three times"], "right": 0, "yes": "Yes. First the list of what matters, then the choice.", "no": "You would get three opinions. But opinions about what?"}</script></div>
+<!-- /moving pictures -->
 
     <p>
       With five techniques now in your toolkit across Sessions 2.2 and 2.3

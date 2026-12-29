@@ -69,3 +69,10 @@ main li,main p,main td,main h1,main h2,main h3{overflow-wrap:anywhere}
 /* the outside sources at the end of a lesson */
 .sources{margin:36px 0;padding:22px 26px;background:#fff;border:1px solid #cfdcf5;border-radius:24px}.sources h2{margin-top:0}.sources ul{list-style:none;margin:0;padding:0;display:grid;gap:14px}
 .sources li{padding:0 0 0 18px;border-left:4px solid #7a3ff0;line-height:1.6}.sources a{color:#0b569b;font-weight:700}.sources span{color:#4a5f96;font-size:16px}
+/* for all courses: long code words may break, small signs are dark enough to read */
+main :not(pre)>code,main a,main summary{overflow-wrap:anywhere;white-space:normal}
+.what-is .label::before{content:""!important;display:inline-block;width:1em;height:1em;margin-right:.35em;vertical-align:-.15em;background:url("icons/microscope.svg") center/contain no-repeat}
+aside.sidebar.sidebar em,.module-status,.chapter-card-status{color:#146344!important}
+.author-links a{background:#fff!important;color:#0b569b!important;border:2px solid #b9caec!important}
+@media(max-width:640px){main *{min-width:0}main table{display:block;max-width:100%;overflow-x:auto}main pre{max-width:100%}}
+main .what-is,main .hook,main .quick-recap{overflow-wrap:anywhere}

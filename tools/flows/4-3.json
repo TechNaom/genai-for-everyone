@@ -1,0 +1,213 @@
+{
+ "page": "chapters/session-4-3-multi-step-task-agents/lesson.html",
+ "after": {
+  "anatomy-of-a-multi-step-task": [
+   {
+    "flow": {
+     "title": "A big question becomes small ones",
+     "stops": [
+      {
+       "art": "question",
+       "name": "Which cloud is cheap?",
+       "col": 0,
+       "lane": 0
+      },
+      {
+       "art": "page",
+       "name": "A list of steps",
+       "col": 1,
+       "lane": 0
+      },
+      {
+       "art": "gear",
+       "name": "One step",
+       "col": 2,
+       "lane": 0
+      },
+      {
+       "art": "yes",
+       "name": "The answer",
+       "col": 3,
+       "lane": 0
+      }
+     ],
+     "links": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       2,
+       1,
+       1
+      ]
+     ],
+     "steps": [
+      {
+       "at": 0,
+       "card": "Which one is cheap?",
+       "say": "Which company stores my photos for the least money?"
+      },
+      {
+       "at": 1,
+       "card": "3 companies",
+       "say": "Nobody can answer that in one step. So first a list: three companies to look at."
+      },
+      {
+       "at": 2,
+       "card": "Company 1",
+       "say": "Step one: find the price of the first."
+      },
+      {
+       "at": 1,
+       "card": "1 done, 2 left",
+       "say": "Cross it off. What is next?"
+      },
+      {
+       "at": 2,
+       "card": "Company 2, then 3",
+       "say": "Again, until the list is empty."
+      },
+      {
+       "at": 3,
+       "card": "Company 2",
+       "say": "Now it can compare and answer."
+      }
+     ]
+    }
+   }
+  ],
+  "implicit-vs-explicit-planning": [
+   {
+    "pick": {
+     "q": "You go shopping for a big party. What do you do?",
+     "options": [
+      "I write a list",
+      "I remember it on the way"
+     ],
+     "right": 0,
+     "yes": "Yes, for big jobs a written plan is safer. An agent can write one too.",
+     "no": "For milk and bread that works. For thirty guests?"
+    }
+   }
+  ],
+  "stopping-conditions": [
+   {
+    "pick": {
+     "q": "An agent searches and searches. When should it stop?",
+     "options": [
+      "When it is ready, or after 10 tries",
+      "Never, until it is perfect"
+     ],
+     "right": 0,
+     "yes": "Yes. Always give it a highest number of tries. Every try costs money.",
+     "no": "Perfect may never come. And every try costs money!"
+    }
+   },
+   {
+    "keep": "Give every agent two ways to stop: the work is done, or the tries are used up."
+   }
+  ],
+  "debugging-gotchas": [
+   {
+    "pick": {
+     "q": "Your agent looks for the same thing five times. What helps?",
+     "options": [
+      "Tell it what it already found",
+      "Give it more tries"
+     ],
+     "right": 0,
+     "yes": "Yes. Without a list of what is done, it begins again and again.",
+     "no": "More tries means more of the same. Why does it repeat itself?"
+    }
+   }
+  ],
+  "memory-and-safeguards": [
+   {
+    "flow": {
+     "title": "A notebook for the agent",
+     "stops": [
+      {
+       "art": "chip",
+       "name": "The agent",
+       "col": 0,
+       "lane": 0
+      },
+      {
+       "art": "gear",
+       "name": "One step",
+       "col": 1,
+       "lane": 0
+      },
+      {
+       "art": "book",
+       "name": "The notebook",
+       "col": 2,
+       "lane": 0
+      },
+      {
+       "art": "lock",
+       "name": "Tries left?",
+       "col": 1,
+       "lane": 1
+      }
+     ],
+     "links": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       0
+      ]
+     ],
+     "steps": [
+      {
+       "at": 0,
+       "card": "Step 1",
+       "say": "The agent takes a step."
+      },
+      {
+       "at": 1,
+       "card": "Price: 5",
+       "say": "It finds something."
+      },
+      {
+       "at": 2,
+       "card": "Price: 5",
+       "say": "It writes it into a notebook."
+      },
+      {
+       "at": 3,
+       "card": "9 tries left",
+       "say": "Then it looks: how many tries are left?"
+      },
+      {
+       "at": 0,
+       "card": "Step 2",
+       "say": "It reads the notebook and takes the next step. It does not do the same thing twice."
+      }
+     ],
+     "tall": true
+    }
+   }
+  ]
+ }
+}

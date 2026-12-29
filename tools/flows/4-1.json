@@ -1,0 +1,208 @@
+{
+ "page": "chapters/session-4-1-what-ai-agents-actually-means/lesson.html",
+ "after": {
+  "what-agent-actually-means": [
+   {
+    "pick": {
+     "q": "You tell a friend: plan my trip to Goa. What does a good friend do?",
+     "options": [
+      "Says one sentence",
+      "Looks, thinks and looks again"
+     ],
+     "right": 1,
+     "yes": "Yes. After each step the friend decides what comes next. That is the idea of an agent.",
+     "no": "One sentence is quick. But will you have a train and a room?"
+    }
+   },
+   {
+    "keep": "An agent decides the next step by itself, after it has seen what the last step gave."
+   }
+  ],
+  "chatbot-workflow-agent": [
+   {
+    "flow": {
+     "title": "Three helpers in a kitchen",
+     "stops": [
+      {
+       "art": "person",
+       "name": "You",
+       "col": 0,
+       "lane": 1
+      },
+      {
+       "art": "mail",
+       "name": "Chatbot: it tells",
+       "col": 1,
+       "lane": 0
+      },
+      {
+       "art": "wall",
+       "name": "Workflow: fixed steps",
+       "col": 1,
+       "lane": 1
+      },
+      {
+       "art": "pot",
+       "name": "Agent: it tastes",
+       "col": 1,
+       "lane": 2
+      }
+     ],
+     "links": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       3
+      ]
+     ],
+     "steps": [
+      {
+       "at": 0,
+       "card": "I want soup",
+       "say": "You want soup. Three helpers are there."
+      },
+      {
+       "at": 1,
+       "card": "I want soup",
+       "say": "The first one tells you a recipe. You cook. That is a chatbot."
+      },
+      {
+       "at": null,
+       "card": "",
+       "say": "The second one always does the same: cut, boil, salt. Never anything else. That is a workflow.",
+       "lit": [
+        2
+       ]
+      },
+      {
+       "at": null,
+       "card": "",
+       "say": "The third one tastes. Too little salt? It adds some and tastes again. That is an agent.",
+       "lit": [
+        3
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "pick": {
+     "q": "Every Friday at 5 the same report goes to the same people. Do you need an agent?",
+     "options": [
+      "Yes",
+      "No, fixed steps are enough"
+     ],
+     "right": 1,
+     "yes": "Right. Nothing has to be decided here.",
+     "no": "What would the agent have to decide?"
+    }
+   }
+  ],
+  "plan-act-observe-loop": [
+   {
+    "flow": {
+     "title": "Think, do, look",
+     "stops": [
+      {
+       "art": "bulb",
+       "name": "Think",
+       "col": 0,
+       "lane": 0
+      },
+      {
+       "art": "gear",
+       "name": "Do",
+       "col": 1,
+       "lane": 0
+      },
+      {
+       "art": "question",
+       "name": "Look",
+       "col": 2,
+       "lane": 0
+      },
+      {
+       "art": "yes",
+       "name": "Ready",
+       "col": 3,
+       "lane": 0
+      }
+     ],
+     "links": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       2,
+       0,
+       1
+      ]
+     ],
+     "steps": [
+      {
+       "at": 0,
+       "card": "A train to Goa",
+       "say": "What do I need first? A train for Friday."
+      },
+      {
+       "at": 1,
+       "card": "Search: Friday",
+       "say": "It searches."
+      },
+      {
+       "at": 2,
+       "card": "All full!",
+       "say": "It looks at the result: Friday is full."
+      },
+      {
+       "at": 0,
+       "card": "Then Saturday?",
+       "say": "So it thinks again: let me try Saturday."
+      },
+      {
+       "at": 1,
+       "card": "Search: Saturday",
+       "say": "It searches again."
+      },
+      {
+       "at": 2,
+       "card": "One seat left",
+       "say": "There is a seat!"
+      },
+      {
+       "at": 3,
+       "card": "Saturday, 7:15",
+       "say": "Now it is ready."
+      },
+      {
+       "at": null,
+       "card": "",
+       "say": "The names of these steps: plan, act, observe.",
+       "lit": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ }
+}

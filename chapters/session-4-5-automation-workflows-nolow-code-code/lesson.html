@@ -66,6 +66,9 @@
   <div class="subtopic" id="three-types-of-automation">
     <span class="subtopic-label">Sub-topic 1 of 7</span>
     <h2>1. The Three Types of Automation</h2>
+<!-- moving pictures -->
+<figure class="flow"><script type="application/json">{"title": "The clock, the thinker, or both", "stops": [{"art": "clock", "name": "The clock", "col": 0, "lane": 0}, {"art": "chip", "name": "The thinker", "col": 0, "lane": 1}, {"art": "mail", "name": "Always the same", "col": 1, "lane": 0}, {"art": "question", "name": "Always different", "col": 1, "lane": 1}, {"art": "yes", "name": "Both together", "col": 2, "lane": 0.5}], "links": [[0, 2], [1, 3], [2, 4], [3, 4]], "steps": [{"at": 0, "card": "Every day at 6", "say": "A clock starts a small program. It never thinks."}, {"at": 2, "card": "Good morning!", "say": "It always does the same: send the morning mail. Cheap and fast."}, {"at": null, "card": "", "say": "An agent thinks about each case. That is slower and costs more.", "lit": [1, 3]}, {"at": null, "card": "", "say": "Often you want both: the clock starts, and the agent helps only where thinking is needed.", "lit": [4]}, {"at": null, "card": "", "say": "Simple automation, agent, and hybrid: these are the three types.", "lit": [0, 1, 4]}]}</script></figure>
+<!-- /moving pictures -->
 
     <p>
       Every automated workflow you'll build falls into one of three categories.
@@ -172,6 +175,9 @@ def run_trends_agent():
   <div class="subtopic" id="decision-framework">
     <span class="subtopic-label">Sub-topic 2 of 7</span>
     <h2>2. Decision Framework</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "“If the bill is over 100, tell my boss.” What do you need?", "options": ["A simple rule", "An agent"], "right": 0, "yes": "Yes. A number is over 100 or not. Nothing to think about.", "no": "Which part of it needs thinking?"}</script></div>
+<!-- /moving pictures -->
 
     <p>
       With three categories on the table, the actual choice comes down to a short
@@ -216,6 +222,9 @@ def run_trends_agent():
   <div class="subtopic" id="email-triage-example">
     <span class="subtopic-label">Sub-topic 3 of 7</span>
     <h2>3. Real-World Example: Email Triage Workflow</h2>
+<!-- moving pictures -->
+<figure class="flow"><script type="application/json">{"title": "A hundred mails every morning", "stops": [{"art": "clock", "name": "1. Every hour", "col": 0, "lane": 0}, {"art": "mail", "name": "2. New mails", "col": 1, "lane": 0}, {"art": "chip", "name": "3. Is it urgent?", "col": 2, "lane": 0}, {"art": "page", "name": "4. Write a draft", "col": 2, "lane": 1}, {"art": "person", "name": "5. You read it", "col": 1, "lane": 1}, {"art": "yes", "name": "6. Sent", "col": 0, "lane": 1}], "links": [[0, 1], [1, 2], [2, 3], [3, 4], [4, 5]], "steps": [{"at": 0, "card": "9:00", "say": "The clock rings. No AI yet."}, {"at": 1, "card": "12 new mails", "say": "A simple program takes the new mails."}, {"at": 2, "card": "12 new mails", "say": "Now thinking is needed: which ones are urgent?"}, {"at": 3, "card": "2 urgent mails", "say": "Only for these two AI writes a draft."}, {"at": 4, "card": "2 drafts", "say": "You read them and change a word."}, {"at": 5, "card": "2 replies", "say": "Sent. AI worked on what was hard, and the clock did the rest."}], "tall": true}</script></figure>
+<!-- /moving pictures -->
 
     <p>
       Let's build a hybrid workflow end to end: monitor an inbox, flag important
@@ -562,6 +571,9 @@ Action 4: Add to spreadsheet</code></pre>
   <div class="subtopic" id="cost-analysis">
     <span class="subtopic-label">Sub-topic 6 of 7</span>
     <h2>6. Cost Analysis</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "90 of 100 mails are simple. Where do you use AI?", "options": ["For all 100", "For the 10 hard ones"], "right": 1, "yes": "Yes. A simple rule can sort the easy ones for free.", "no": "It works, but you pay 100 times. How many really need it?"}</script></div>
+<!-- /moving pictures -->
 
     <p>
       Numbers make the decision framework concrete. Consider email triage for 100

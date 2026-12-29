@@ -1,0 +1,229 @@
+{
+ "page": "chapters/session-4-5-automation-workflows-nolow-code-code/lesson.html",
+ "after": {
+  "three-types-of-automation": [
+   {
+    "flow": {
+     "title": "The clock, the thinker, or both",
+     "stops": [
+      {
+       "art": "clock",
+       "name": "The clock",
+       "col": 0,
+       "lane": 0
+      },
+      {
+       "art": "chip",
+       "name": "The thinker",
+       "col": 0,
+       "lane": 1
+      },
+      {
+       "art": "mail",
+       "name": "Always the same",
+       "col": 1,
+       "lane": 0
+      },
+      {
+       "art": "question",
+       "name": "Always different",
+       "col": 1,
+       "lane": 1
+      },
+      {
+       "art": "yes",
+       "name": "Both together",
+       "col": 2,
+       "lane": 0.5
+      }
+     ],
+     "links": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       4
+      ],
+      [
+       3,
+       4
+      ]
+     ],
+     "steps": [
+      {
+       "at": 0,
+       "card": "Every day at 6",
+       "say": "A clock starts a small program. It never thinks."
+      },
+      {
+       "at": 2,
+       "card": "Good morning!",
+       "say": "It always does the same: send the morning mail. Cheap and fast."
+      },
+      {
+       "at": null,
+       "card": "",
+       "say": "An agent thinks about each case. That is slower and costs more.",
+       "lit": [
+        1,
+        3
+       ]
+      },
+      {
+       "at": null,
+       "card": "",
+       "say": "Often you want both: the clock starts, and the agent helps only where thinking is needed.",
+       "lit": [
+        4
+       ]
+      },
+      {
+       "at": null,
+       "card": "",
+       "say": "Simple automation, agent, and hybrid: these are the three types.",
+       "lit": [
+        0,
+        1,
+        4
+       ]
+      }
+     ]
+    }
+   }
+  ],
+  "decision-framework": [
+   {
+    "pick": {
+     "q": "“If the bill is over 100, tell my boss.” What do you need?",
+     "options": [
+      "A simple rule",
+      "An agent"
+     ],
+     "right": 0,
+     "yes": "Yes. A number is over 100 or not. Nothing to think about.",
+     "no": "Which part of it needs thinking?"
+    }
+   }
+  ],
+  "email-triage-example": [
+   {
+    "flow": {
+     "title": "A hundred mails every morning",
+     "stops": [
+      {
+       "art": "clock",
+       "name": "1. Every hour",
+       "col": 0,
+       "lane": 0
+      },
+      {
+       "art": "mail",
+       "name": "2. New mails",
+       "col": 1,
+       "lane": 0
+      },
+      {
+       "art": "chip",
+       "name": "3. Is it urgent?",
+       "col": 2,
+       "lane": 0
+      },
+      {
+       "art": "page",
+       "name": "4. Write a draft",
+       "col": 2,
+       "lane": 1
+      },
+      {
+       "art": "person",
+       "name": "5. You read it",
+       "col": 1,
+       "lane": 1
+      },
+      {
+       "art": "yes",
+       "name": "6. Sent",
+       "col": 0,
+       "lane": 1
+      }
+     ],
+     "links": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       4,
+       5
+      ]
+     ],
+     "steps": [
+      {
+       "at": 0,
+       "card": "9:00",
+       "say": "The clock rings. No AI yet."
+      },
+      {
+       "at": 1,
+       "card": "12 new mails",
+       "say": "A simple program takes the new mails."
+      },
+      {
+       "at": 2,
+       "card": "12 new mails",
+       "say": "Now thinking is needed: which ones are urgent?"
+      },
+      {
+       "at": 3,
+       "card": "2 urgent mails",
+       "say": "Only for these two AI writes a draft."
+      },
+      {
+       "at": 4,
+       "card": "2 drafts",
+       "say": "You read them and change a word."
+      },
+      {
+       "at": 5,
+       "card": "2 replies",
+       "say": "Sent. AI worked on what was hard, and the clock did the rest."
+      }
+     ],
+     "tall": true
+    }
+   }
+  ],
+  "cost-analysis": [
+   {
+    "pick": {
+     "q": "90 of 100 mails are simple. Where do you use AI?",
+     "options": [
+      "For all 100",
+      "For the 10 hard ones"
+     ],
+     "right": 1,
+     "yes": "Yes. A simple rule can sort the easy ones for free.",
+     "no": "It works, but you pay 100 times. How many really need it?"
+    }
+   }
+  ]
+ }
+}

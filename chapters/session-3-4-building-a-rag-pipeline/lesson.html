@@ -62,6 +62,9 @@
   <div class="subtopic" id="third-step">
     <span class="subtopic-label">Sub-topic 1 of 4</span>
     <h2>1. The Third Step, Finally Made Real</h2>
+<!-- moving pictures -->
+<figure class="flow"><script type="application/json">{"title": "The page goes into the question", "stops": [{"art": "box", "name": "The shelf", "col": 0, "lane": 0}, {"art": "person", "name": "Your question", "col": 0, "lane": 1}, {"art": "page", "name": "One long prompt", "col": 1, "lane": 0.5}, {"art": "chip", "name": "AI", "col": 2, "lane": 0.5}, {"art": "yes", "name": "The answer", "col": 3, "lane": 0.5}], "links": [[0, 2], [1, 2], [2, 3], [3, 4]], "steps": [{"at": null, "card": "", "say": "You already have a shelf that finds the right pieces.", "lit": [0]}, {"at": 1, "card": "How many days off?", "say": "Somebody asks."}, {"at": 2, "card": "question + 3 pieces", "say": "A small program writes one long prompt: first the pieces, then the question."}, {"at": 3, "card": "question + 3 pieces", "say": "AI reads all of it."}, {"at": 4, "card": "24 days [page 4]", "say": "It answers from the pieces and says where it found them."}]}</script></figure>
+<!-- /moving pictures -->
 
     <p>
       Recall the three-step move from Session 3.1: retrieve, augment,
@@ -109,6 +112,10 @@
   <div class="subtopic" id="prompt-dissected">
     <span class="subtopic-label">Sub-topic 2 of 4</span>
     <h2>2. A RAG Prompt Template, Dissected</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "Which sentence must be in this prompt?", "options": ["Answer only from these pages", "Please be creative"], "right": 0, "yes": "Yes. Without it AI may use its old memory and not your pages.", "no": "Creative is nice for a poem. Is it nice for a rule about days off?"}</script></div>
+<p class="keep">If the pages do not have the answer, AI should say so. Write that into the prompt.</p>
+<!-- /moving pictures -->
 
     <p>
       Here is roughly what a grounded RAG prompt looks like in practice, and
@@ -162,6 +169,9 @@ each part of your answer.</code></pre>
   <div class="subtopic" id="citation-grounding">
     <span class="subtopic-label">Sub-topic 3 of 4</span>
     <h2>3. Why Citation Grounding Matters More Than It Might Seem</h2>
+<!-- moving pictures -->
+<figure class="flow"><script type="application/json">{"title": "Can you check it?", "stops": [{"art": "page", "name": "Two answers", "col": 0, "lane": 0.5}, {"art": "question", "name": "“24 days”", "col": 1, "lane": 0}, {"art": "book", "name": "“24 days, page 4”", "col": 1, "lane": 1}, {"art": "no", "name": "You must believe it", "col": 2, "lane": 0}, {"art": "yes", "name": "You can look", "col": 2, "lane": 1}], "links": [[0, 1], [1, 3], [0, 2], [2, 4]], "steps": [{"at": 0, "card": "How many days off?", "say": "Two answers to the same question."}, {"at": 1, "card": "24 days", "say": "The first says: 24 days. Where does it come from? Nobody knows."}, {"at": 3, "card": "24 days", "say": "You can only believe it."}, {"at": null, "card": "", "say": "The second says: 24 days, page 4.", "lit": [2]}, {"at": null, "card": "", "say": "You open page 4 and look. Now you know.", "lit": [4]}, {"at": null, "card": "", "say": "Naming the source is called a citation.", "lit": [2]}]}</script></figure>
+<!-- /moving pictures -->
 
     <p>
       It's worth pausing on why citation grounding deserves to be treated as a
@@ -235,6 +245,9 @@ print("actually say what the model claims they say?")</textarea>
   <div class="subtopic" id="seams-show">
     <span class="subtopic-label">Sub-topic 4 of 4</span>
     <h2>4. Where the Seams Show &amp; Defensive Thinking</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "The search gives you pieces with points, such as 0.87. Should the points go into the prompt?", "options": ["Yes, more is better", "No, only the text"], "right": 1, "yes": "Yes. The points helped to find the piece. AI needs only the text.", "no": "Does 0.87 help you to answer how many days off you have?"}</script></div>
+<!-- /moving pictures -->
 
     <p>
       There's a small but genuinely important engineering detail worth naming

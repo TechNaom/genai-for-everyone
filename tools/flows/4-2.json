@@ -1,0 +1,219 @@
+{
+ "page": "chapters/session-4-2-function-tool-calling/lesson.html",
+ "after": {
+  "real-hands": [
+   {
+    "pick": {
+     "q": "AI has no hands. How can it look up the weather?",
+     "options": [
+      "It goes to the internet by itself",
+      "It asks your program to do it"
+     ],
+     "right": 1,
+     "yes": "Yes! It writes a small note, and your program does the work.",
+     "no": "It only writes text. So who opens the weather page?"
+    }
+   }
+  ],
+  "three-things": [
+   {
+    "flow": {
+     "title": "A label on the tool",
+     "stops": [
+      {
+       "art": "star",
+       "name": "1. Its name",
+       "col": 0,
+       "lane": 0
+      },
+      {
+       "art": "page",
+       "name": "2. What it does",
+       "col": 1,
+       "lane": 0
+      },
+      {
+       "art": "box",
+       "name": "3. What it needs",
+       "col": 2,
+       "lane": 0
+      },
+      {
+       "art": "chip",
+       "name": "AI can use it",
+       "col": 3,
+       "lane": 0
+      }
+     ],
+     "links": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ]
+     ],
+     "steps": [
+      {
+       "at": 0,
+       "card": "get_weather",
+       "say": "A tool needs a clear name."
+      },
+      {
+       "at": 1,
+       "card": "The weather in a city",
+       "say": "Then one sentence: what does it do, and when should AI use it?"
+      },
+      {
+       "at": 2,
+       "card": "city = ?",
+       "say": "And what does it need? Here: the name of a city."
+      },
+      {
+       "at": 3,
+       "card": "get_weather(city)",
+       "say": "AI sees only this label. It never sees the code inside."
+      }
+     ]
+    }
+   },
+   {
+    "pick": {
+     "q": "Which name is better for a tool?",
+     "options": [
+      "helper2",
+      "find_order"
+     ],
+     "right": 1,
+     "yes": "Yes. AI chooses by the name and the sentence.",
+     "no": "What would you use helper2 for?"
+    }
+   }
+  ],
+  "round-trip": [
+   {
+    "flow": {
+     "title": "A note goes to the kitchen",
+     "stops": [
+      {
+       "art": "person",
+       "name": "You",
+       "col": 0,
+       "lane": 0.5
+      },
+      {
+       "art": "chip",
+       "name": "AI, the waiter",
+       "col": 1,
+       "lane": 0.5
+      },
+      {
+       "art": "computer",
+       "name": "Your program",
+       "col": 2,
+       "lane": 0.5
+      },
+      {
+       "art": "cloud",
+       "name": "Weather service",
+       "col": 3,
+       "lane": 0.5
+      }
+     ],
+     "links": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       2
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "steps": [
+      {
+       "at": 0,
+       "card": "Umbrella today?",
+       "say": "Do I need an umbrella in Pune?"
+      },
+      {
+       "at": 1,
+       "card": "Umbrella today?",
+       "say": "AI does not know the weather. But it knows that there is a tool."
+      },
+      {
+       "at": 2,
+       "card": "get_weather(Pune)",
+       "say": "It writes a note, like a waiter. It does not cook."
+      },
+      {
+       "at": 3,
+       "card": "get_weather(Pune)",
+       "say": "Your program does the real work."
+      },
+      {
+       "at": 2,
+       "card": "Rain at 4",
+       "say": "The result comes back."
+      },
+      {
+       "at": 1,
+       "card": "Rain at 4",
+       "say": "Your program gives it to AI."
+      },
+      {
+       "at": 0,
+       "card": "Yes, take one!",
+       "say": "AI turns it into an answer for you."
+      },
+      {
+       "at": null,
+       "card": "",
+       "say": "This is called tool calling.",
+       "lit": [
+        1,
+        2
+       ]
+      }
+     ]
+    }
+   }
+  ],
+  "when-decide": [
+   {
+    "pick": {
+     "q": "You ask: what is 2 plus 2? There is a weather tool. Does AI use it?",
+     "options": [
+      "Yes, it always uses tools",
+      "No, it does not fit"
+     ],
+     "right": 1,
+     "yes": "Right. It reads the label and sees that it does not help here.",
+     "no": "Does the label “weather in a city” fit to this question?"
+    }
+   }
+  ]
+ }
+}

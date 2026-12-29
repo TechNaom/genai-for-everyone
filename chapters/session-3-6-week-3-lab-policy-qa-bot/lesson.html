@@ -64,6 +64,9 @@
   <div class="subtopic" id="the-build">
     <span class="subtopic-label">Sub-topic 1 of 5</span>
     <h2>1. The build: a bot over four cross-referencing PDFs</h2>
+<!-- moving pictures -->
+<figure class="flow"><script type="application/json">{"title": "One question, four papers", "stops": [{"art": "question", "name": "May I drop a course?", "col": 0, "lane": 1}, {"art": "book", "name": "Courses", "col": 1, "lane": 0}, {"art": "coin", "name": "Money help", "col": 1, "lane": 1}, {"art": "house", "name": "Rooms", "col": 1, "lane": 2}, {"art": "yes", "name": "One full answer", "col": 2, "lane": 1}], "links": [[0, 1], [0, 2], [0, 3], [1, 4], [2, 4]], "steps": [{"at": 0, "card": "May I drop a course?", "say": "A student asks. It sounds like one question."}, {"at": null, "card": "", "say": "The paper about courses says: yes, until Friday.", "lit": [1]}, {"at": null, "card": "", "say": "The paper about money says: with fewer courses you get less money!", "lit": [2]}, {"at": null, "card": "", "say": "The paper about rooms does not matter here.", "lit": [3]}, {"at": 1, "card": "Yes, until Friday", "say": "So one paper alone is not enough."}, {"at": 4, "card": "Yes, but …", "say": "A good bot reads both and tells the student both."}]}</script></figure>
+<!-- /moving pictures -->
 
     <p>
       You're building a Q&amp;A bot that answers student questions by retrieving
@@ -166,6 +169,9 @@
   <div class="subtopic" id="the-bug">
     <span class="subtopic-label">Sub-topic 3 of 5</span>
     <h2>3. The bug you're going to find, and the fix</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "The bot finds only one huge piece in a paper with five chapters. What do you look at first?", "options": ["The model", "How the text was cut"], "right": 1, "yes": "Yes. Look at the raw text. The empty lines between the chapters were lost.", "no": "The model works with what it gets. What did it get?"}</script></div>
+<!-- /moving pictures -->
 
     <p>
       Here are the two questions that break things, and they break in the same
@@ -324,6 +330,9 @@ for c in caps_header_chunks:
   <div class="subtopic" id="done-well">
     <span class="subtopic-label">Sub-topic 4 of 5</span>
     <h2>4. "Done well" vs. "done technically"</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "You copied a repair from the internet and the test is green. Are you done?", "options": ["Yes, green is green", "Only if I can say why it works"], "right": 1, "yes": "Yes. The next paper looks different, and then you must know why.", "no": "Green feels good! But what will you do with the next paper?"}</script></div>
+<!-- /moving pictures -->
 
     <p>
       It's possible to build something that runs without errors and still

@@ -64,6 +64,9 @@
   <div class="subtopic" id="system-design">
     <span class="subtopic-label">Part 1 of 6</span>
     <h2>1. System design: what the agent actually needs to do</h2>
+<!-- moving pictures -->
+<figure class="flow"><script type="application/json">{"title": "Your research helper", "stops": [{"art": "question", "name": "A topic", "col": 0, "lane": 0}, {"art": "bulb", "name": "1. Make a plan", "col": 1, "lane": 0}, {"art": "gear", "name": "2. Search", "col": 2, "lane": 0}, {"art": "page", "name": "3. Write", "col": 3, "lane": 0}, {"art": "yes", "name": "4. Check", "col": 3, "lane": 1}], "links": [[0, 1], [1, 2], [2, 3], [3, 4], [4, 2]], "steps": [{"at": 0, "card": "Rules for AI", "say": "Somebody gives a topic."}, {"at": 1, "card": "Rules for AI", "say": "First a plan: which countries? Which questions?"}, {"at": 2, "card": "5 searches", "say": "Then it searches, one question after the other, and notes every source."}, {"at": 3, "card": "The report", "say": "It writes from the notes."}, {"at": 4, "card": "The report", "say": "It reads its own report. Is every number in the notes?"}, {"at": 2, "card": "One gap", "say": "Something is missing? Then it searches once more."}], "tall": true}</script></figure>
+<!-- /moving pictures -->
 
     <p>
       Start with the job, not the code. Someone types a topic &mdash; say,
@@ -153,6 +156,9 @@ Output: Full research report</code></pre>
   <div class="subtopic" id="tools-required">
     <span class="subtopic-label">Part 2 of 6</span>
     <h2>2. Tools required: what the agent can call</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "The search shows only titles. What does your helper need too?", "options": ["A tool that opens the page", "A longer prompt"], "right": 0, "yes": "Yes. From a title alone it would have to guess.", "no": "Can you retell a book when you only saw its title?"}</script></div>
+<!-- /moving pictures -->
 
     <p>
       Per Session 4.2, an agent's tools are just functions described to the
@@ -526,6 +532,9 @@ if __name__ == "__main__":
   <div class="subtopic" id="what-makes-real">
     <span class="subtopic-label">Part 5 of 6</span>
     <h2>5. What makes this real (not a toy demo)</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "Which report do you trust more?", "options": ["A long text without sources", "A short text with sources"], "right": 1, "yes": "Yes. You can check it.", "no": "It looks like much work! But how do you check it?"}</script></div>
+<!-- /moving pictures -->
 
     <p>
       It would be easy to build something that technically runs and still feels

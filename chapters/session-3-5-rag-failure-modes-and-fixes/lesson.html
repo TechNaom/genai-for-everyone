@@ -68,6 +68,9 @@
   <div class="subtopic" id="chunking-errors">
     <span class="subtopic-label">Sub-topic 1 of 4</span>
     <h2>1. Chunking Errors</h2>
+<!-- moving pictures -->
+<figure class="flow"><script type="application/json">{"title": "The cut went through the answer", "stops": [{"art": "book", "name": "The paper", "col": 0, "lane": 0.5}, {"art": "page", "name": "“If you are ill,”", "col": 1, "lane": 0}, {"art": "page", "name": "“call before 9”", "col": 1, "lane": 1}, {"art": "no", "name": "Half an answer", "col": 2, "lane": 0.5}], "links": [[0, 1], [0, 2], [1, 3], [2, 3]], "steps": [{"at": 0, "card": "If you are ill, call before 9", "say": "One rule in one sentence."}, {"at": null, "card": "", "say": "The cut went right through the middle.", "lit": [1, 2]}, {"at": null, "card": "", "say": "The search finds only the first half.", "lit": [1]}, {"at": null, "card": "", "say": "AI reads: if you are ill. And then? It may guess the rest.", "lit": [3]}, {"at": null, "card": "", "say": "The repair: let neighbour pieces share a sentence, or cut at the headings.", "lit": [1, 2]}]}</script></figure>
+<!-- /moving pictures -->
 
     <p>
       You met this one directly, back in Session 3.3. A <strong>chunking
@@ -133,6 +136,10 @@ by a zero-overlap cut.</code></pre>
   <div class="subtopic" id="misses-and-stuffing">
     <span class="subtopic-label">Sub-topic 2 of 4</span>
     <h2>2. Retrieval Misses and Context Stuffing</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "The right piece is number 6, but you only take 3. What went wrong?", "options": ["The search missed it", "AI got too much to read"], "right": 0, "yes": "Yes. This is a retrieval miss. AI never saw the right piece.", "no": "It read only three pieces. Was the right one among them?"}</script></div>
+<div class="pick"><script type="application/json">{"q": "And now you take 40 pieces. The right one is there, but the answer is still bad. Why?", "options": ["The right piece drowns among the others", "The piece is missing"], "right": 0, "yes": "Yes. This is called context stuffing. More is not always better.", "no": "It is there, number 6 of 40. So what is the problem?"}</script></div>
+<!-- /moving pictures -->
 
     <p>
       These two failure modes are opposites of each other, which is exactly
@@ -253,6 +260,9 @@ considering.</code></pre>
   <div class="subtopic" id="re-ranking">
     <span class="subtopic-label">Sub-topic 3 of 4</span>
     <h2>3. Re-Ranking: The Fix for Both</h2>
+<!-- moving pictures -->
+<figure class="flow"><script type="application/json">{"title": "Look twice", "stops": [{"art": "question", "name": "Your question", "col": 0, "lane": 0}, {"art": "box", "name": "20 quick ones", "col": 1, "lane": 0}, {"art": "person", "name": "A careful look", "col": 2, "lane": 0}, {"art": "yes", "name": "The best 3", "col": 3, "lane": 0}], "links": [[0, 1], [1, 2], [2, 3]], "steps": [{"at": 0, "card": "Ill on a holiday?", "say": "Think of a shop that looks for a new cook."}, {"at": 1, "card": "20 letters", "say": "First you pick 20 letters quickly. That is cheap."}, {"at": 2, "card": "20 letters", "say": "Then you read these 20 slowly. That costs more time, but there are only 20."}, {"at": 3, "card": "3 letters", "say": "The best three are invited."}, {"at": null, "card": "", "say": "The search does the same. The second, careful look is called re-ranking.", "lit": [2]}]}</script></figure>
+<!-- /moving pictures -->
 
     <p>
       You were promised this term back in Session 3.3, and here it is.
@@ -341,6 +351,9 @@ the re-ranked best few reach the model -- not all 20.</code></pre>
   <div class="subtopic" id="diagnosing-in-order">
     <span class="subtopic-label">Sub-topic 4 of 4</span>
     <h2>4. Diagnosing in Order: A Worked Example</h2>
+<!-- moving pictures -->
+<figure class="flow"><script type="application/json">{"title": "Where is the mistake?", "stops": [{"art": "no", "name": "A wrong answer", "col": 0, "lane": 0}, {"art": "wall", "name": "1. Is it cut well?", "col": 1, "lane": 0}, {"art": "box", "name": "2. Was it found?", "col": 2, "lane": 0}, {"art": "page", "name": "3. Too much text?", "col": 3, "lane": 0}, {"art": "chip", "name": "4. Only now: AI", "col": 3, "lane": 1}], "links": [[0, 1], [1, 2], [2, 3], [3, 4]], "steps": [{"at": 0, "card": "24 or 20 days?", "say": "The answer is wrong. Do not change everything at once!"}, {"at": 1, "card": "24 or 20 days?", "say": "Look at the pieces. Is the rule complete in one of them?"}, {"at": 2, "card": "24 or 20 days?", "say": "Was this piece among the ones that came back?"}, {"at": 3, "card": "24 or 20 days?", "say": "Was it alone, or did it drown?"}, {"at": 4, "card": "24 or 20 days?", "say": "Only if all of this is right, look at AI and the prompt."}], "tall": true}</script></figure>
+<!-- /moving pictures -->
 
     <p>
       Step back and notice something about the three failure modes you've

@@ -118,3 +118,9 @@ Every push/PR runs automated checks (`.github/workflows/ci.yml`):
 ## License
 
 Code is under the [MIT License](LICENSE). Lessons, slides and other course content are under [CC BY 4.0](LICENSE-CONTENT): free to use for running your own cohort, with credit.
+
+## Follow me
+
+- Website: https://manoharpapasani.pages.dev
+- LinkedIn: https://www.linkedin.com/in/manohar-papasani-b89916aa/
+- GitHub: https://github.com/TechNaom

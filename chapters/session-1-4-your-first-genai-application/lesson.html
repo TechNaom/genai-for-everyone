@@ -59,6 +59,10 @@
   <div class="subtopic" id="roles">
     <span class="subtopic-label">Sub-topic 1 of 4</span>
     <h2>1. The three roles &mdash; system, user, assistant</h2>
+<!-- moving pictures -->
+<figure class="flow"><script type="application/json">{"title": "Three voices in one chat", "stops": [{"art": "gear", "name": "The rules (system)", "col": 0, "lane": 0}, {"art": "person", "name": "The person (user)", "col": 0, "lane": 1}, {"art": "page", "name": "The whole talk", "col": 1, "lane": 0.5}, {"art": "chip", "name": "The AI (assistant)", "col": 2, "lane": 0.5}], "links": [[0, 2], [1, 2], [2, 3], [3, 2]], "steps": [{"at": 0, "card": "Be short and kind", "say": "You make a small helper for a shop. First you write the rules. The customer never sees them."}, {"at": 2, "card": "Be short and kind", "say": "The rules go to the top of the talk."}, {"at": null, "card": "", "say": "Now a customer writes: are you open today?", "lit": [1]}, {"at": 3, "card": "rules + question", "say": "AI gets the rules and the question together."}, {"at": 2, "card": "Yes, until 8!", "say": "It answers. The answer goes into the talk as well."}, {"at": null, "card": "", "say": "Three voices: system, user and assistant. Each line in the talk says who spoke.", "lit": [0, 1, 3]}]}</script></figure>
+<div class="pick"><script type="application/json">{"q": "Who writes “Always answer in one short sentence”?", "options": ["You, as the system", "The customer, as the user"], "right": 0, "yes": "Yes. You give this rule once, for every talk.", "no": "A customer could ask for that. But who sets a rule for all customers?"}</script></div>
+<!-- /moving pictures -->
     <p>
       Every message you send to a modern LLM API isn't just "text in, text
       out." It's a sequence of labeled turns, each tagged with a
@@ -152,6 +156,11 @@ print("Turns stored:", len(conversation_history))</textarea>
   <div class="subtopic" id="statelessness">
     <span class="subtopic-label">Sub-topic 2 of 4</span>
     <h2>2. The most important mechanical fact &mdash; statelessness</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "You tell AI your name. In the next message you ask: what is my name? Does the AI model remember?", "options": ["Yes, it keeps it", "No, it keeps nothing"], "right": 1, "yes": "Right! But the chat app does know your name. How? Look at the next picture.", "no": "It feels like that. But look at what the app does behind your back."}</script></div>
+<figure class="flow"><script type="application/json">{"title": "The app sends everything again", "stops": [{"art": "person", "name": "You", "col": 0, "lane": 0}, {"art": "phone", "name": "The app", "col": 1, "lane": 0}, {"art": "chip", "name": "AI, empty head", "col": 2, "lane": 0}, {"art": "page", "name": "The list", "col": 1, "lane": 1}], "links": [[0, 1], [1, 2], [2, 1], [1, 3]], "steps": [{"at": 0, "card": "I am Ravi", "say": "You write: I am Ravi."}, {"at": 1, "card": "I am Ravi", "say": "The app writes it on a list.", "lit": [1, 3]}, {"at": 2, "card": "I am Ravi", "say": "AI reads it and answers. Then it forgets everything."}, {"at": 1, "card": "Hello Ravi!", "say": "The answer goes on the list too.", "lit": [1, 3]}, {"at": null, "card": "", "say": "Now you ask: what is my name?", "lit": [0]}, {"at": 2, "card": "The whole list", "say": "The app sends the whole list again, not only your question."}, {"at": 1, "card": "You are Ravi", "say": "So AI can answer. The memory is in the app, not in the AI."}, {"at": null, "card": "", "say": "Keeping nothing is called stateless.", "lit": [2]}], "tall": true}</script></figure>
+<p class="keep">AI forgets after every answer. Your app keeps the list and sends all of it, every time.</p>
+<!-- /moving pictures -->
     <p>
       Here it is, as plainly as possible: <strong>the model does not remember
       your previous messages on its own.</strong> Each API call is
@@ -210,6 +219,10 @@ print("Turns stored:", len(conversation_history))</textarea>
   <div class="subtopic" id="cycle">
     <span class="subtopic-label">Sub-topic 3 of 4</span>
     <h2>3. The request-response cycle, end to end</h2>
+<!-- moving pictures -->
+<figure class="flow"><script type="application/json">{"title": "One round, five steps", "stops": [{"art": "page", "name": "1. Pack the talk", "col": 0, "lane": 0}, {"art": "chip", "name": "2. AI works", "col": 1, "lane": 0}, {"art": "box", "name": "3. A packet back", "col": 2, "lane": 0}, {"art": "computer", "name": "4. Take out the text", "col": 2, "lane": 1}, {"art": "book", "name": "5. Keep both", "col": 0, "lane": 1}], "links": [[0, 1], [1, 2], [2, 3], [3, 4], [4, 0]], "steps": [{"at": 0, "card": "rules + talk", "say": "Your code packs the rules and the whole talk."}, {"at": 1, "card": "rules + talk", "say": "The packet travels to the AI. It writes the next words."}, {"at": 2, "card": "text + facts", "say": "A packet comes back. Inside: the answer, and facts such as how many pieces you pay for."}, {"at": 3, "card": "Hello Ravi!", "say": "Your code takes out the text and shows it."}, {"at": 4, "card": "question + answer", "say": "Then it adds your question and the answer to the list."}, {"at": 0, "card": "a longer talk", "say": "And the next round starts, with a longer list."}], "tall": true}</script></figure>
+<div class="pick"><script type="application/json">{"q": "Which step do beginners forget most often?", "options": ["Show the text", "Add the answer to the list"], "right": 1, "yes": "Yes. Then AI does not know what it said a moment ago.", "no": "That one you would see at once, because the screen stays empty."}</script></div>
+<!-- /moving pictures -->
     <p>
       Let's demystify what otherwise looks like a black box. Here's exactly
       what happens when your code "talks" to an LLM:

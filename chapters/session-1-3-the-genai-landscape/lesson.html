@@ -59,6 +59,10 @@
   <div class="subtopic" id="players">
     <span class="subtopic-label">Sub-topic 1 of 4</span>
     <h2>1. The major players &mdash; a map, not a leaderboard</h2>
+<!-- moving pictures -->
+<figure class="flow"><script type="application/json">{"title": "Eat out, or cook at home?", "stops": [{"art": "person", "name": "You", "col": 0, "lane": 0.5}, {"art": "cloud", "name": "Their computers", "col": 1, "lane": 0}, {"art": "house", "name": "Your computers", "col": 1, "lane": 1}, {"art": "page", "name": "The answer", "col": 2, "lane": 0.5}], "links": [[0, 1], [0, 2], [1, 3], [2, 3]], "steps": [{"at": 0, "card": "My question", "say": "You are hungry. You can eat out, or cook at home. With AI it is the same."}, {"at": 1, "card": "My question", "say": "Eating out: your question goes to the computers of a company, such as OpenAI, Anthropic or Google."}, {"at": 3, "card": "An answer", "say": "The answer comes back. It is easy: they cook, and you pay for each meal."}, {"at": null, "card": "", "say": "But your words left your house. And you cannot look into their kitchen.", "lit": [1]}, {"at": null, "card": "", "say": "Cooking at home: you download a model, such as Llama or Mistral, and run it yourself.", "lit": [2]}, {"at": null, "card": "", "say": "Your words stay with you. But now you buy the stove and wash the dishes.", "lit": [2]}, {"at": null, "card": "", "say": "The first kind is called closed. The second kind is called open-weight.", "lit": [1, 2]}], "tall": false}</script></figure>
+<div class="pick"><script type="application/json">{"q": "A hospital may not send patient papers outside. Which way fits better?", "options": ["Eat out: a closed model", "Cook at home: an open-weight model"], "right": 1, "yes": "Yes. The papers never leave the hospital.", "no": "It would be easier! But where would the patient papers go?"}</script></div>
+<!-- /moving pictures -->
     <p>
       Ranking models goes stale immediately. Understanding the <em>kinds</em>
       of organizations building them does not &mdash; it tells you something
@@ -140,6 +144,10 @@
   <div class="subtopic" id="dimensions">
     <span class="subtopic-label">Sub-topic 2 of 4</span>
     <h2>2. The dimensions that actually matter for choosing</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "You choose a car for the school run. Is the fastest car the best one?", "options": ["Yes, always", "It depends on what I need"], "right": 1, "yes": "Exactly. The same question helps you to choose a model: best for what?", "no": "It is fast, but what about the price and the seats?"}</script></div>
+<figure class="flow"><script type="application/json">{"title": "Six questions before you choose", "stops": [{"art": "person", "name": "Your work", "col": 0, "lane": 0}, {"art": "bulb", "name": "How clever?", "col": 1, "lane": 0}, {"art": "clock", "name": "How fast?", "col": 2, "lane": 0}, {"art": "coin", "name": "How much money?", "col": 3, "lane": 0}, {"art": "lock", "name": "Where is my data?", "col": 3, "lane": 1}, {"art": "star", "name": "Good at this work?", "col": 2, "lane": 1}, {"art": "page", "name": "How much text?", "col": 1, "lane": 1}, {"art": "yes", "name": "Your model", "col": 0, "lane": 1}], "links": [[0, 1], [1, 2], [2, 3], [3, 4], [4, 5], [5, 6], [6, 7]], "steps": [{"at": 0, "card": "A shop chat", "say": "You want a small chat for your shop. Let us ask six questions."}, {"at": 1, "card": "A shop chat", "say": "Must it be very clever? No, the questions are easy."}, {"at": 2, "card": "A shop chat", "say": "Must it be fast? Yes! A customer is waiting."}, {"at": 3, "card": "A shop chat", "say": "The price? You pay for every piece of text, so a small model saves money."}, {"at": 4, "card": "A shop chat", "say": "Where does the data go? For some work this question decides everything."}, {"at": 5, "card": "A shop chat", "say": "Is it good at this work, and in the language of your customers?"}, {"at": 6, "card": "A shop chat", "say": "How much text must it read at once? Here, only a little."}, {"at": 7, "card": "Small and fast", "say": "So a small and fast model fits. You did not need the biggest one."}], "tall": true}</script></figure>
+<!-- /moving pictures -->
     <p>
       Forget "which model is best" &mdash; that question is incomplete. The
       real question is always: <strong>best <em>for what</em>, given
@@ -225,6 +233,10 @@
   <div class="subtopic" id="framework">
     <span class="subtopic-label">Sub-topic 3 of 4</span>
     <h2>3. A practical decision framework</h2>
+<!-- moving pictures -->
+<figure class="flow"><script type="application/json">{"title": "Four steps to choose a model", "stops": [{"art": "star", "name": "1. Start strong", "col": 0, "lane": 0}, {"art": "coin", "name": "2. Try a smaller one", "col": 1, "lane": 0}, {"art": "lock", "name": "3. Check hard rules", "col": 2, "lane": 0}, {"art": "clock", "name": "4. Look again later", "col": 3, "lane": 0}], "links": [[0, 1], [1, 2], [2, 3]], "steps": [{"at": 0, "card": "Your app", "say": "Begin with one good, well-known model. First make your app work."}, {"at": 1, "card": "Your app", "say": "Now try a smaller and cheaper one. Is it still good enough? Test it, do not guess."}, {"at": 2, "card": "Your app", "say": "Is there a hard rule, for example that data must stay in the country? Such a rule goes before everything."}, {"at": 3, "card": "Your app", "say": "Look again every few months, not every week. New models come all the time."}]}</script></figure>
+<div class="pick"><script type="application/json">{"q": "A new model came out this morning. What do you do?", "options": ["Change my app today", "Test it at my next planned check"], "right": 1, "yes": "Yes. Your app works, so there is no hurry.", "no": "It is exciting! But will your app be better, or only newer?"}</script></div>
+<!-- /moving pictures -->
     <p>
       Here's a process you can actually apply, regardless of which specific
       models exist when you read this.

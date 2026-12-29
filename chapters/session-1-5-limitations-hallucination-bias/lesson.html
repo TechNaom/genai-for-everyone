@@ -56,6 +56,11 @@
   <div class="subtopic" id="hallucination">
     <span class="subtopic-label">Sub-topic 1 of 4</span>
     <h2>1. Hallucination — confident, fluent, and wrong</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "AI gives you the name of a book, the writer and the page. Is the book real?", "options": ["Surely, it knows the page", "I must check it"], "right": 1, "yes": "Good. The page number is only a sign that the answer looks real.", "no": "It looks so real! Let us see how AI makes such an answer."}</script></div>
+<figure class="flow"><script type="application/json">{"title": "How a book that does not exist is made", "stops": [{"art": "question", "name": "Your question", "col": 0, "lane": 0}, {"art": "chip", "name": "AI", "col": 1, "lane": 0}, {"art": "page", "name": "The answer", "col": 2, "lane": 0}, {"art": "book", "name": "A real library", "col": 2, "lane": 1}], "links": [[0, 1], [1, 2], [2, 3]], "steps": [{"at": 0, "card": "Which book says this?", "say": "You ask for a book about a rare topic."}, {"at": 1, "card": "Which book says this?", "say": "AI does not walk into a library. It asks itself: how does such an answer usually look?"}, {"at": 2, "card": "Writer, title, page 42", "say": "A writer, a title, a page. It looks perfect."}, {"at": 3, "card": "Writer, title, page 42", "say": "You go to the library and look."}, {"at": null, "card": "", "say": "There is no such book! AI did not lie. It made something that looks right.", "lit": [3], "names": {"3": "Not found"}}, {"at": null, "card": "", "say": "This is called a hallucination.", "lit": [2]}], "tall": true}</script></figure>
+<p class="keep">A sure voice is not a proof. Check what is important.</p>
+<!-- /moving pictures -->
     <p>
       <strong>Hallucination</strong>, in the GenAI sense, means the model
       generates content that is factually incorrect, fabricated, or unsupported
@@ -139,6 +144,10 @@
   <div class="subtopic" id="bias">
     <span class="subtopic-label">Sub-topic 2 of 4</span>
     <h2>2. Where bias enters the pipeline</h2>
+<!-- moving pictures -->
+<figure class="flow"><script type="application/json">{"title": "Four doors where unfairness comes in", "stops": [{"art": "book", "name": "1. What it read", "col": 0, "lane": 0}, {"art": "question", "name": "2. How you ask", "col": 1, "lane": 0}, {"art": "photo", "name": "3. Your examples", "col": 2, "lane": 0}, {"art": "yes", "name": "4. How you judge", "col": 3, "lane": 0}], "links": [[0, 1], [1, 2], [2, 3]], "steps": [{"at": 0, "card": "“A good boss”", "say": "You ask AI to describe a good boss. If it read mostly about men, it may say “he”."}, {"at": 1, "card": "“A good boss”", "say": "The question can push too. “Why are young bosses bad?” already says that they are."}, {"at": 2, "card": "“A good boss”", "say": "You show three examples, and all three are tall men. AI copies that."}, {"at": 3, "card": "“A good boss”", "say": "In the end you judge the answer. Do you like it only because it is like you?"}, {"at": null, "card": "", "say": "Such unfairness is called bias. It has four doors, so look at all four.", "lit": [0, 1, 2, 3]}]}</script></figure>
+<div class="pick"><script type="application/json">{"q": "A team says: our AI is fair, we checked the texts it read. Is that enough?", "options": ["Yes", "No, three doors are left"], "right": 1, "yes": "Right. The question, the examples and the judging can be unfair too.", "no": "That is a good start. But how many doors did we see?"}</script></div>
+<!-- /moving pictures -->
     <p>
       A common misconception is that "AI bias" means one thing: biased training
       data, full stop. The reality is more important to understand —
@@ -196,6 +205,10 @@
   <div class="subtopic" id="limitations">
     <span class="subtopic-label">Sub-topic 3 of 4</span>
     <h2>3. Other real limitations to know cold</h2>
+<!-- moving pictures -->
+<figure class="flow"><script type="application/json">{"title": "It read until one day, and no further", "stops": [{"art": "book", "name": "Old texts", "col": 0, "lane": 0}, {"art": "chip", "name": "AI", "col": 1, "lane": 0.5}, {"art": "question", "name": "About today", "col": 0, "lane": 1}, {"art": "page", "name": "The answer", "col": 2, "lane": 0.5}], "links": [[0, 1], [2, 1], [1, 3]], "steps": [{"at": null, "card": "", "say": "AI read a huge amount of text. On one day the reading stopped.", "lit": [0]}, {"at": null, "card": "", "say": "You ask about something that happened today.", "lit": [2]}, {"at": null, "card": "", "say": "It never read about it. What can it do?", "lit": [1]}, {"at": 3, "card": "I do not know", "say": "A good answer: I do not know."}, {"at": null, "card": "", "say": "Or it makes something up that sounds right. Be careful here!", "lit": [3]}, {"at": null, "card": "", "say": "The day when the reading stopped is called the knowledge cutoff.", "lit": [0]}]}</script></figure>
+<div class="pick"><script type="application/json">{"q": "You ask the same question twice and get two different answers. Is AI broken?", "options": ["Yes", "No, that is normal"], "right": 1, "yes": "Yes, it is normal. AI chooses its words with a little luck each time.", "no": "It feels strange. But AI picks from many likely words, so the answers can differ."}</script></div>
+<!-- /moving pictures -->
     <p>
       Beyond hallucination and bias, a few other limitations come up constantly in
       real GenAI work and in interviews. Knowing these separates someone who has

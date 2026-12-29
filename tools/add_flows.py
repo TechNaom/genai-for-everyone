@@ -19,6 +19,9 @@ def block(b: dict) -> str:
         f = b["flow"]
         stops = range(len(f["stops"]))
         links = {tuple(x[:2]) for x in f.get("links", [])}
+        long = [n for n in [s["name"] for s in f["stops"]] + [n for s in f["steps"] for n in s.get("names", {}).values()] if len(n) > 21]
+        if long:
+            raise ValueError(f"{f['title']}: too long for the small label: {long}")
         last = None
         for s in f["steps"]:  # a card never jumps where there is no road
             at = s.get("at")

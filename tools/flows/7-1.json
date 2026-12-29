@@ -1,0 +1,117 @@
+{
+ "page": "chapters/session-7-1-capstone-kickoff/lesson.html",
+ "after": {
+  "scoping-trap": [
+   {
+    "flow": {
+     "title": "From a big wish to a small plan",
+     "stops": [
+      {
+       "art": "cloud",
+       "name": "A big wish",
+       "col": 0,
+       "lane": 0
+      },
+      {
+       "art": "person",
+       "name": "For whom?",
+       "col": 1,
+       "lane": 0
+      },
+      {
+       "art": "gear",
+       "name": "What does it do?",
+       "col": 2,
+       "lane": 0
+      },
+      {
+       "art": "yes",
+       "name": "How do you know?",
+       "col": 3,
+       "lane": 0
+      },
+      {
+       "art": "page",
+       "name": "A clear plan",
+       "col": 4,
+       "lane": 0
+      }
+     ],
+     "links": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       4
+      ]
+     ],
+     "steps": [
+      {
+       "at": 0,
+       "card": "AI for everything",
+       "say": "\"I will build an AI that helps with everything.\" Where would you start?"
+      },
+      {
+       "at": 1,
+       "card": "For a bookkeeper",
+       "say": "First: who is it for? One person with one problem."
+      },
+      {
+       "at": 2,
+       "card": "Finds urgent mails",
+       "say": "What goes in, what comes out? Mails in, the urgent ones out."
+      },
+      {
+       "at": 3,
+       "card": "9 of 10 right",
+       "say": "How will you know that it works? Choose a number now."
+      },
+      {
+       "at": 4,
+       "card": "One clear plan",
+       "say": "Now anybody can picture it, and you can start today."
+      }
+     ]
+    }
+   }
+  ],
+  "sizing-the-time": [
+   {
+    "pick": {
+     "q": "You have three days. Which project helps you more?",
+     "options": [
+      "A small one that works",
+      "A big one, half finished"
+     ],
+     "right": 0,
+     "yes": "Yes. People can try it, and you can talk about it.",
+     "no": "The idea is great. But what will you show on day three?"
+    }
+   }
+  ],
+  "the-one-pager": [
+   {
+    "pick": {
+     "q": "Your plan has one page. Which part do most people forget?",
+     "options": [
+      "What it does",
+      "What it will not do"
+     ],
+     "right": 1,
+     "yes": "Yes. That line saves you from endless work.",
+     "no": "Nobody forgets this one. What keeps the project small?"
+    }
+   }
+  ]
+ }
+}

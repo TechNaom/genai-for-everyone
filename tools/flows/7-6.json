@@ -1,0 +1,118 @@
+{
+ "page": "chapters/session-7-6-capstone-demo-day-program-wrap/lesson.html",
+ "after": {
+  "the-demo": [
+   {
+    "flow": {
+     "title": "Five minutes, five steps",
+     "stops": [
+      {
+       "art": "person",
+       "name": "1. The problem",
+       "col": 0,
+       "lane": 0
+      },
+      {
+       "art": "robot",
+       "name": "2. Show it live",
+       "col": 1,
+       "lane": 0
+      },
+      {
+       "art": "no",
+       "name": "3. What went wrong",
+       "col": 2,
+       "lane": 0
+      },
+      {
+       "art": "chip",
+       "name": "4. Your numbers",
+       "col": 2,
+       "lane": 1
+      },
+      {
+       "art": "mountain",
+       "name": "5. What is next",
+       "col": 1,
+       "lane": 1
+      }
+     ],
+     "links": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       4
+      ]
+     ],
+     "steps": [
+      {
+       "at": 0,
+       "card": "One real person",
+       "say": "Begin with the person who has the problem."
+      },
+      {
+       "at": 1,
+       "card": "One real question",
+       "say": "Show it. One real question, one real answer."
+      },
+      {
+       "at": 2,
+       "card": "My mistake",
+       "say": "Tell what went wrong and how you fixed it. People remember this."
+      },
+      {
+       "at": 3,
+       "card": "18 of 20 right",
+       "say": "Now your honest number."
+      },
+      {
+       "at": 4,
+       "card": "The next step",
+       "say": "And one thing you will do next. Thank you!"
+      }
+     ],
+     "tall": true
+    }
+   }
+  ],
+  "the-portfolio-readme": [
+   {
+    "pick": {
+     "q": "A stranger has 90 seconds for your project page. What should come first?",
+     "options": [
+      "What it does, and for whom",
+      "How to install it"
+     ],
+     "right": 0,
+     "yes": "Yes. And a picture right after it.",
+     "no": "Would you install something before you know what it is?"
+    }
+   }
+  ],
+  "career-next-steps": [
+   {
+    "pick": {
+     "q": "Which line says more about you?",
+     "options": [
+      "\"I know AI\"",
+      "\"I built it, tested it and fixed it\""
+     ],
+     "right": 1,
+     "yes": "Yes. And you can show it. You did it!",
+     "no": "Many people write this. What have you really done?"
+    }
+   }
+  ]
+ }
+}

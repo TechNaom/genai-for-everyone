@@ -1,0 +1,364 @@
+{
+ "page": "chapters/session-5-1-why-it-looks-good-isnt-evaluation/lesson.html",
+ "after": {
+  "eval-mindset": [
+   {
+    "flow": {
+     "title": "From \"looks good\" to \"I know\"",
+     "stops": [
+      {
+       "art": "person",
+       "name": "You",
+       "col": 0,
+       "lane": 0
+      },
+      {
+       "art": "robot",
+       "name": "Your AI",
+       "col": 1,
+       "lane": 0
+      },
+      {
+       "art": "page",
+       "name": "Fixed questions",
+       "col": 2,
+       "lane": 0
+      },
+      {
+       "art": "chip",
+       "name": "Score each answer",
+       "col": 3,
+       "lane": 0
+      },
+      {
+       "art": "trophy",
+       "name": "A number",
+       "col": 4,
+       "lane": 0
+      }
+     ],
+     "links": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       4
+      ]
+     ],
+     "steps": [
+      {
+       "at": 0,
+       "card": "One nice answer",
+       "say": "You try your AI once. The answer is nice. Is it good?"
+      },
+      {
+       "at": 1,
+       "card": "One nice answer",
+       "say": "One answer proves little. Perhaps you were lucky."
+      },
+      {
+       "at": 2,
+       "card": "10 questions",
+       "say": "So you write down ten questions before you look, hard ones too."
+      },
+      {
+       "at": 3,
+       "card": "10 answers",
+       "say": "Every answer gets points, by the same rules."
+      },
+      {
+       "at": 4,
+       "card": "8 of 10 good",
+       "say": "Now you have a number. Tomorrow you can test again and compare."
+      }
+     ]
+    }
+   }
+  ],
+  "golden-datasets": [
+   {
+    "pick": {
+     "q": "You pick 10 test questions for a shop's helper. Which set teaches you more?",
+     "options": [
+      "10 easy questions",
+      "Some easy, some strange, some angry"
+     ],
+     "right": 1,
+     "yes": "Yes. Real customers are not always easy.",
+     "no": "Easy questions feel good. But where will it fail?"
+    }
+   }
+  ],
+  "regression-testing": [
+   {
+    "flow": {
+     "title": "Did the fix break something?",
+     "stops": [
+      {
+       "art": "page",
+       "name": "Old prompt",
+       "col": 0,
+       "lane": 0
+      },
+      {
+       "art": "gear",
+       "name": "Change one thing",
+       "col": 1,
+       "lane": 0
+      },
+      {
+       "art": "book",
+       "name": "The same 10 tests",
+       "col": 2,
+       "lane": 0
+      },
+      {
+       "art": "question",
+       "name": "Compare",
+       "col": 3,
+       "lane": 0
+      },
+      {
+       "art": "yes",
+       "name": "Use it",
+       "col": 4,
+       "lane": 0
+      },
+      {
+       "art": "no",
+       "name": "Go back",
+       "col": 4,
+       "lane": 1
+      }
+     ],
+     "links": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       3,
+       5
+      ],
+      [
+       5,
+       1
+      ]
+     ],
+     "steps": [
+      {
+       "at": 0,
+       "card": "Prompt 1",
+       "say": "Prompt 1 works, but it guesses when a question is not clear."
+      },
+      {
+       "at": 1,
+       "card": "Prompt 2",
+       "say": "You change the prompt to fix that one thing."
+      },
+      {
+       "at": 2,
+       "card": "Prompt 2",
+       "say": "Now run all ten tests again, not only the one you fixed."
+      },
+      {
+       "at": 3,
+       "card": "Old and new points",
+       "say": "Put the old and the new points side by side."
+      },
+      {
+       "at": 5,
+       "card": "One test got worse",
+       "say": "One answer that was good is now bad. Do not use it yet."
+      },
+      {
+       "at": 1,
+       "card": "Prompt 3",
+       "say": "Change it again, and test again."
+      },
+      {
+       "at": 2,
+       "card": "Prompt 3",
+       "say": "The same ten tests once more."
+      },
+      {
+       "at": 3,
+       "card": "Old and new points",
+       "say": "Compare again."
+      },
+      {
+       "at": 4,
+       "card": "Nothing got worse",
+       "say": "Nothing got worse. Now you can use it."
+      }
+     ],
+     "tall": true
+    }
+   }
+  ],
+  "grading-rubrics": [
+   {
+    "pick": {
+     "q": "Two friends score the same answer. One says 9, one says 4. What is missing?",
+     "options": [
+      "Clear rules for the points",
+      "A better AI"
+     ],
+     "right": 0,
+     "yes": "Yes. With the same rules, their points come close.",
+     "no": "The answer was the same for both. So what was different?"
+    }
+   }
+  ],
+  "common-mistakes": [
+   {
+    "pick": {
+     "q": "You fix your AI until all 10 tests pass. Is it perfect now?",
+     "options": [
+      "Yes, 10 of 10",
+      "Not sure, it needs new questions too"
+     ],
+     "right": 1,
+     "yes": "Yes. It may only know these ten.",
+     "no": "Imagine a student who saw the exam before. Did they learn the subject?"
+    }
+   }
+  ],
+  "building-your-own": [
+   {
+    "flow": {
+     "title": "Build your own test set",
+     "stops": [
+      {
+       "art": "robot",
+       "name": "1. Pick your AI",
+       "col": 0,
+       "lane": 0
+      },
+      {
+       "art": "box",
+       "name": "2. Kinds of questions",
+       "col": 1,
+       "lane": 0
+      },
+      {
+       "art": "page",
+       "name": "3. Write 10",
+       "col": 2,
+       "lane": 0
+      },
+      {
+       "art": "gear",
+       "name": "4. Run them",
+       "col": 2,
+       "lane": 1
+      },
+      {
+       "art": "chip",
+       "name": "5. Give points",
+       "col": 1,
+       "lane": 1
+      },
+      {
+       "art": "bulb",
+       "name": "6. Fix the weakest",
+       "col": 0,
+       "lane": 1
+      }
+     ],
+     "links": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       4,
+       5
+      ]
+     ],
+     "steps": [
+      {
+       "at": 0,
+       "card": "A shop's helper",
+       "say": "Choose one AI that you want to test."
+      },
+      {
+       "at": 1,
+       "card": "4 kinds",
+       "say": "Easy, strange, not its job, and unsafe questions."
+      },
+      {
+       "at": 2,
+       "card": "10 questions",
+       "say": "Write ten, and the right answer beside each."
+      },
+      {
+       "at": 3,
+       "card": "10 questions",
+       "say": "Give all ten to your AI."
+      },
+      {
+       "at": 4,
+       "card": "10 answers",
+       "say": "Score every answer with your rules."
+      },
+      {
+       "at": 5,
+       "card": "The weakest answer",
+       "say": "Start with the weakest one. Then run them all again."
+      }
+     ],
+     "tall": true
+    }
+   }
+  ],
+  "production-quality": [
+   {
+    "pick": {
+     "q": "The score is 60 of 70. Two answers failed. What do you do first?",
+     "options": [
+      "Look at the two that failed",
+      "Ship it, 60 is a lot"
+     ],
+     "right": 0,
+     "yes": "Yes. One of them may be a dangerous mistake.",
+     "no": "The number looks fine. But what if one failure is about safety?"
+    }
+   }
+  ]
+ }
+}

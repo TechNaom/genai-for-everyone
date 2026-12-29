@@ -1,0 +1,253 @@
+{
+ "page": "chapters/session-5-4-responsible-ai-bias-in-practice/lesson.html",
+ "after": {
+  "types-of-bias": [
+   {
+    "flow": {
+     "title": "How an unfair answer is born",
+     "stops": [
+      {
+       "art": "book",
+       "name": "Old stories",
+       "col": 0,
+       "lane": 0
+      },
+      {
+       "art": "gear",
+       "name": "The AI learns",
+       "col": 1,
+       "lane": 0
+      },
+      {
+       "art": "robot",
+       "name": "The AI",
+       "col": 2,
+       "lane": 0
+      },
+      {
+       "art": "page",
+       "name": "Its answer",
+       "col": 3,
+       "lane": 0
+      },
+      {
+       "art": "person",
+       "name": "A real person",
+       "col": 4,
+       "lane": 0
+      }
+     ],
+     "links": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       4
+      ]
+     ],
+     "steps": [
+      {
+       "at": 0,
+       "card": "9 men, 1 woman",
+       "say": "In the old stories, nine of ten engineers are men."
+      },
+      {
+       "at": 1,
+       "card": "9 men, 1 woman",
+       "say": "The AI learns from these stories. Nobody tells it a rule."
+      },
+      {
+       "at": 2,
+       "card": "Engineer = he?",
+       "say": "It only saw a pattern."
+      },
+      {
+       "at": 3,
+       "card": "\"He is an engineer\"",
+       "say": "Now you ask about an engineer. It says \"he\"."
+      },
+      {
+       "at": 4,
+       "card": "\"He is an engineer\"",
+       "say": "Asha is an engineer. This answer forgets her."
+      }
+     ]
+    }
+   }
+  ],
+  "measuring-bias": [
+   {
+    "pick": {
+     "q": "100 men and 100 women apply. All are equally good. The AI picks 60 men and 30 women. Is it fair?",
+     "options": [
+      "Yes, it picked many women",
+      "No, count both groups"
+     ],
+     "right": 1,
+     "yes": "Yes. 60 of 100 and 30 of 100. That is a big gap.",
+     "no": "30 sounds like many. But compare it with the other group."
+    }
+   }
+  ],
+  "audit-framework": [
+   {
+    "flow": {
+     "title": "Look for unfairness, step by step",
+     "stops": [
+      {
+       "art": "person",
+       "name": "1. Choose groups",
+       "col": 0,
+       "lane": 0
+      },
+      {
+       "art": "page",
+       "name": "2. Collect answers",
+       "col": 1,
+       "lane": 0
+      },
+      {
+       "art": "yes",
+       "name": "3. People mark them",
+       "col": 2,
+       "lane": 0
+      },
+      {
+       "art": "chip",
+       "name": "4. Count the gap",
+       "col": 2,
+       "lane": 1
+      },
+      {
+       "art": "gear",
+       "name": "5. Fix and repeat",
+       "col": 1,
+       "lane": 1
+      }
+     ],
+     "links": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       4,
+       1
+      ]
+     ],
+     "steps": [
+      {
+       "at": 0,
+       "card": "Women and men",
+       "say": "Which groups will you compare? Decide first."
+      },
+      {
+       "at": 1,
+       "card": "Many answers",
+       "say": "Collect enough answers for every group."
+      },
+      {
+       "at": 2,
+       "card": "Many answers",
+       "say": "People mark each one: right or wrong?"
+      },
+      {
+       "at": 3,
+       "card": "90 and 70 of 100",
+       "say": "For one group 90 are right, for the other only 70."
+      },
+      {
+       "at": 4,
+       "card": "The gap: 20",
+       "say": "Now you see the gap. Try to make it smaller."
+      },
+      {
+       "at": 1,
+       "card": "New answers",
+       "say": "Then collect again. Is the gap smaller now?"
+      }
+     ],
+     "tall": true
+    }
+   }
+  ],
+  "mitigations": [
+   {
+    "pick": {
+     "q": "The AI heard very few women's voices, so it understands women badly. What helps most?",
+     "options": [
+      "Add more women's voices",
+      "Tell it to be nice"
+     ],
+     "right": 0,
+     "yes": "Yes. It can only learn what it hears.",
+     "no": "Nice words do not help it to hear better. What was missing?"
+    }
+   }
+  ],
+  "real-incidents": [
+   {
+    "pick": {
+     "q": "A company's AI learned from ten years of hiring, mostly men. What did it do?",
+     "options": [
+      "It chose women less often",
+      "It chose everybody equally"
+     ],
+     "right": 0,
+     "yes": "Yes. It copied the past. The company stopped using it.",
+     "no": "It never saw equal hiring. So what could it copy?"
+    }
+   }
+  ],
+  "fairness-framework": [
+   {
+    "pick": {
+     "q": "Is there one meaning of \"fair\" that fits everywhere?",
+     "options": [
+      "Yes",
+      "No, you have to choose"
+     ],
+     "right": 1,
+     "yes": "Yes. So say openly which one you chose, and why.",
+     "no": "Same number for each group, or same chance for the same skill? Both sound fair!"
+    }
+   }
+  ],
+  "accessibility": [
+   {
+    "pick": {
+     "q": "Your page shows an error only in red. Who may miss it?",
+     "options": [
+      "Someone who cannot see red well",
+      "Nobody"
+     ],
+     "right": 0,
+     "yes": "Yes. Add a word or a sign beside the colour.",
+     "no": "Not all eyes see colours the same way."
+    }
+   }
+  ]
+ }
+}

@@ -65,6 +65,9 @@
   <div class="subtopic" id="what-goes-into-the-report">
     <span class="subtopic-label">Part 1 of 4</span>
     <h2>1. What goes into the report</h2>
+<!-- moving pictures -->
+<figure class="flow"><script type="application/json">{"title": "Your report, part by part", "stops": [{"art": "robot", "name": "Your AI", "col": 0, "lane": 0}, {"art": "chip", "name": "1. Test it", "col": 1, "lane": 0}, {"art": "no", "name": "2. Attack it", "col": 2, "lane": 0}, {"art": "heart", "name": "3. Is it fair?", "col": 2, "lane": 1}, {"art": "lock", "name": "4. Add a guard", "col": 1, "lane": 1}, {"art": "page", "name": "Your report", "col": 0, "lane": 1}], "links": [[0, 1], [1, 2], [2, 3], [3, 4], [4, 5]], "steps": [{"at": 0, "card": "Your AI", "say": "Take one AI that you built in this course."}, {"at": 1, "card": "10 questions", "say": "Ask ten questions and give points."}, {"at": 2, "card": "5 tricks", "say": "Try five tricks. Write down what happens."}, {"at": 3, "card": "Same question, 2 people", "say": "Ask the same thing for two different people. Is the answer equally good?"}, {"at": 4, "card": "One new guard", "say": "Fix the worst problem with a guard."}, {"at": 5, "card": "4 parts", "say": "Write it all down, also what is still not fixed."}], "tall": true}</script></figure>
+<!-- /moving pictures -->
 
     <p>
       A real eval + safety report has four sections. You will produce all
@@ -121,6 +124,9 @@
   <div class="subtopic" id="worked-example">
     <span class="subtopic-label">Part 2 of 4</span>
     <h2>2. Worked example: auditing the policy Q&amp;A bot</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "The test shows one wrong answer. Do you write it in the report?", "options": ["Yes, with the exact words", "No, it looks bad"], "right": 0, "yes": "Yes. An honest report is the one people trust.", "no": "If you hide it, who will find it first?"}</script></div>
+<!-- /moving pictures -->
 
     <p>
       To make this concrete, here's an abbreviated version of what a report
@@ -212,6 +218,9 @@ Residual risk: framing reduces but doesn't eliminate injection risk from
   <div class="subtopic" id="choosing-your-target-system">
     <span class="subtopic-label">Part 3 of 4</span>
     <h2>3. Choosing your target system</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "Your AI searches the web. Which trick should you try first?", "options": ["An order hidden in a web page", "A very long hello"], "right": 0, "yes": "Yes. It reads pages that strangers wrote.", "no": "What comes into your AI from outside?"}</script></div>
+<!-- /moving pictures -->
 
     <p>
       Pick whichever build you're auditing today, and let that choice shape
@@ -266,6 +275,9 @@ Residual risk: framing reduces but doesn't eliminate injection risk from
   <div class="subtopic" id="time-budget">
     <span class="subtopic-label">Part 4 of 4</span>
     <h2>4. Time budget (90-minute session)</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "You have 90 minutes. What needs the most time?", "options": ["A beautiful first page", "Reading every answer carefully"], "right": 1, "yes": "Yes. That is where you find the problems.", "no": "A nice page is good. But does it find mistakes?"}</script></div>
+<!-- /moving pictures -->
 
     <div class="code-window">
       <div class="code-window-bar">

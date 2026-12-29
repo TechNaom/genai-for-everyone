@@ -1,0 +1,165 @@
+{
+ "page": "chapters/session-6-6-week-6-lab-mini-build-day/lesson.html",
+ "after": {
+  "the-build": [
+   {
+    "flow": {
+     "title": "Everything of this week in one service",
+     "stops": [
+      {
+       "art": "phone",
+       "name": "A question comes",
+       "col": 0,
+       "lane": 0
+      },
+      {
+       "art": "lock",
+       "name": "Read the settings",
+       "col": 1,
+       "lane": 0
+      },
+      {
+       "art": "robot",
+       "name": "Ask AI 1",
+       "col": 2,
+       "lane": 0
+      },
+      {
+       "art": "chip",
+       "name": "Or AI 2",
+       "col": 2,
+       "lane": 1
+      },
+      {
+       "art": "page",
+       "name": "Write a note",
+       "col": 3,
+       "lane": 0
+      },
+      {
+       "art": "cup",
+       "name": "Answer",
+       "col": 4,
+       "lane": 0
+      }
+     ],
+     "links": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       2,
+       4
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       4,
+       5
+      ]
+     ],
+     "steps": [
+      {
+       "at": 0,
+       "card": "A question",
+       "say": "A question arrives at your service."
+      },
+      {
+       "at": 1,
+       "card": "A question",
+       "say": "It reads its settings. No secret in the code!"
+      },
+      {
+       "at": 2,
+       "card": "A question",
+       "say": "It asks AI 1."
+      },
+      {
+       "at": 3,
+       "card": "A question",
+       "say": "AI 1 is down today? Then AI 2."
+      },
+      {
+       "at": 4,
+       "card": "Time, cost, answer",
+       "say": "It writes a note: how long, how much, what answer."
+      },
+      {
+       "at": 5,
+       "card": "The answer",
+       "say": "And the user gets the answer."
+      }
+     ],
+     "tall": true
+    }
+   }
+  ],
+  "what-deployable-means": [
+   {
+    "pick": {
+     "q": "A friend wants to start your service on another laptop. What should be enough?",
+     "options": [
+      "One command and a short guide",
+      "A long call with you"
+     ],
+     "right": 0,
+     "yes": "Yes. That is what \"ready to use\" means.",
+     "no": "And if you are on holiday?"
+    }
+   }
+  ],
+  "the-gate": [
+   {
+    "pick": {
+     "q": "The tests fail when the service starts. What should it do?",
+     "options": [
+      "Start and hope",
+      "Not start, and say why"
+     ],
+     "right": 1,
+     "yes": "Yes. Better closed than serving bad food.",
+     "no": "Would you open the kitchen when the milk is bad?"
+    }
+   }
+  ],
+  "done-well": [
+   {
+    "pick": {
+     "q": "The code runs. The guide says only \"run the file\". Is it finished?",
+     "options": [
+      "Yes",
+      "No, the guide needs more"
+     ],
+     "right": 1,
+     "yes": "Yes. Another person must be able to start it.",
+     "no": "Try it as a stranger. Do you know which settings it needs?"
+    }
+   }
+  ],
+  "reflection": [
+   {
+    "pick": {
+     "q": "What is the best way to see if you understood this week?",
+     "options": [
+      "Explain it to a friend",
+      "Read it again quickly"
+     ],
+     "right": 0,
+     "yes": "Yes. Where you stop talking, look once more.",
+     "no": "Reading feels easy. But can you say it without the page?"
+    }
+   }
+  ]
+ }
+}

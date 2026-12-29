@@ -1,0 +1,223 @@
+{
+ "page": "chapters/session-6-3-choosing-switching-models/lesson.html",
+ "after": {
+  "closed-vs-open": [
+   {
+    "pick": {
+     "q": "An AI over the internet, or an AI on your own computers. Which one is always better?",
+     "options": [
+      "The one over the internet",
+      "None is always better"
+     ],
+     "right": 1,
+     "yes": "Yes. It is like a taxi and your own car. It depends on the trip.",
+     "no": "It is easy to start with. But what if your papers may not leave the house?"
+    }
+   }
+  ],
+  "adapter-pattern": [
+   {
+    "flow": {
+     "title": "One plug for every AI",
+     "stops": [
+      {
+       "art": "house",
+       "name": "Your app",
+       "col": 0,
+       "lane": 0
+      },
+      {
+       "art": "gear",
+       "name": "One plug",
+       "col": 1,
+       "lane": 0
+      },
+      {
+       "art": "robot",
+       "name": "AI number 1",
+       "col": 2,
+       "lane": 0
+      },
+      {
+       "art": "chip",
+       "name": "AI number 2",
+       "col": 2,
+       "lane": 1
+      }
+     ],
+     "links": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       3,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "steps": [
+      {
+       "at": 0,
+       "card": "A question",
+       "say": "Your app has a question for the AI."
+      },
+      {
+       "at": 1,
+       "card": "A question",
+       "say": "It does not call the AI itself. It uses one plug."
+      },
+      {
+       "at": 2,
+       "card": "A question",
+       "say": "The plug is connected to AI number 1."
+      },
+      {
+       "at": 1,
+       "card": "The answer",
+       "say": "The answer comes back through the plug."
+      },
+      {
+       "at": 0,
+       "card": "The answer",
+       "say": "Your app has its answer."
+      },
+      {
+       "at": null,
+       "card": "",
+       "say": "Number 1 gets too costly? Change only the plug. Your app does not even notice.",
+       "lit": [
+        1,
+        3
+       ]
+      }
+     ],
+     "tall": true
+    }
+   }
+  ],
+  "fallback-strategies": [
+   {
+    "flow": {
+     "title": "When the first AI is down",
+     "stops": [
+      {
+       "art": "person",
+       "name": "A question",
+       "col": 0,
+       "lane": 0
+      },
+      {
+       "art": "gear",
+       "name": "Your service",
+       "col": 1,
+       "lane": 0
+      },
+      {
+       "art": "no",
+       "name": "AI 1 is down",
+       "col": 2,
+       "lane": 0
+      },
+      {
+       "art": "robot",
+       "name": "AI 2 helps",
+       "col": 2,
+       "lane": 1
+      },
+      {
+       "art": "cup",
+       "name": "The answer",
+       "col": 3,
+       "lane": 0
+      }
+     ],
+     "links": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       3,
+       4
+      ]
+     ],
+     "steps": [
+      {
+       "at": 0,
+       "card": "A question",
+       "say": "Somebody asks something."
+      },
+      {
+       "at": 1,
+       "card": "A question",
+       "say": "Your service sends it to AI 1, as always."
+      },
+      {
+       "at": 2,
+       "card": "A question",
+       "say": "But AI 1 does not answer today."
+      },
+      {
+       "at": 1,
+       "card": "A question",
+       "say": "No panic. The question comes back."
+      },
+      {
+       "at": 3,
+       "card": "A question",
+       "say": "AI 2 takes over."
+      },
+      {
+       "at": 4,
+       "card": "The answer",
+       "say": "The user gets an answer and never knew."
+      }
+     ],
+     "tall": true
+    }
+   }
+  ],
+  "worked-scenario": [
+   {
+    "pick": {
+     "q": "The AI is called in 40 places of your code. You want another AI. How many places do you change?",
+     "options": [
+      "1",
+      "40"
+     ],
+     "right": 1,
+     "yes": "Yes, all 40. With one plug it would be one place.",
+     "no": "That is only true with one plug. Here we have none."
+    }
+   }
+  ]
+ }
+}

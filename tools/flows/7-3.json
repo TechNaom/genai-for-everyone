@@ -1,0 +1,137 @@
+{
+ "page": "chapters/session-7-3-capstone-build-day-i/lesson.html",
+ "after": {
+  "mvp-first": [
+   {
+    "flow": {
+     "title": "Thin first, then better",
+     "stops": [
+      {
+       "art": "page",
+       "name": "3 pages",
+       "col": 0,
+       "lane": 0
+      },
+      {
+       "art": "book",
+       "name": "A simple search",
+       "col": 1,
+       "lane": 0
+      },
+      {
+       "art": "robot",
+       "name": "A simple prompt",
+       "col": 2,
+       "lane": 0
+      },
+      {
+       "art": "cup",
+       "name": "An answer!",
+       "col": 3,
+       "lane": 0
+      },
+      {
+       "art": "gear",
+       "name": "One thing better",
+       "col": 2,
+       "lane": 1
+      }
+     ],
+     "links": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       4,
+       1
+      ]
+     ],
+     "steps": [
+      {
+       "at": 0,
+       "card": "Only 3 pages",
+       "say": "Do not start with a thousand pages. Take three."
+      },
+      {
+       "at": 1,
+       "card": "Only 3 pages",
+       "say": "The simplest search."
+      },
+      {
+       "at": 2,
+       "card": "Only 3 pages",
+       "say": "The simplest prompt."
+      },
+      {
+       "at": 3,
+       "card": "A plain answer",
+       "say": "It is not pretty, but it works from start to end."
+      },
+      {
+       "at": 4,
+       "card": "A better search",
+       "say": "Now make one thing better."
+      },
+      {
+       "at": 1,
+       "card": "A better search",
+       "say": "Put it in, and run everything again."
+      },
+      {
+       "at": 2,
+       "card": "A better search",
+       "say": "Same way as before."
+      },
+      {
+       "at": 3,
+       "card": "A better answer",
+       "say": "It always works, and each round it gets better."
+      }
+     ],
+     "tall": true
+    }
+   }
+  ],
+  "milestone-checkpoints": [
+   {
+    "pick": {
+     "q": "A quarter of your time is gone, and nothing works yet. What now?",
+     "options": [
+      "Work faster on the same plan",
+      "Make the plan smaller"
+     ],
+     "right": 1,
+     "yes": "Yes. Cut one thing now, while there is time.",
+     "no": "You can run faster. But is the road too long?"
+    }
+   }
+  ],
+  "asking-for-help": [
+   {
+    "pick": {
+     "q": "The same error for 15 minutes, and nothing new. What do you do?",
+     "options": [
+      "Ask somebody",
+      "Try one more hour alone"
+     ],
+     "right": 0,
+     "yes": "Yes. Asking in time is a skill, not a weakness.",
+     "no": "What will be different in the next hour?"
+    }
+   }
+  ]
+ }
+}

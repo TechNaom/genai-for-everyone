@@ -1,0 +1,369 @@
+{
+ "page": "chapters/session-5-2-evaluation-methods/lesson.html",
+ "after": {
+  "rubric-grading": [
+   {
+    "pick": {
+     "q": "A person needs 2 minutes to check one summary. How long for 1,500?",
+     "options": [
+      "About 5 hours",
+      "About 50 hours"
+     ],
+     "right": 1,
+     "yes": "Yes. 3,000 minutes. Good checking, but slow.",
+     "no": "1,500 times 2 minutes is 3,000 minutes. Divide by 60."
+    }
+   }
+  ],
+  "llm-as-judge": [
+   {
+    "flow": {
+     "title": "One AI checks another",
+     "stops": [
+      {
+       "art": "page",
+       "name": "A contract",
+       "col": 0,
+       "lane": 0
+      },
+      {
+       "art": "robot",
+       "name": "AI 1 writes",
+       "col": 1,
+       "lane": 0
+      },
+      {
+       "art": "photo",
+       "name": "The summary",
+       "col": 2,
+       "lane": 0
+      },
+      {
+       "art": "robot",
+       "name": "AI 2 checks",
+       "col": 3,
+       "lane": 0
+      },
+      {
+       "art": "chip",
+       "name": "Points and why",
+       "col": 4,
+       "lane": 0
+      }
+     ],
+     "links": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       0,
+       3
+      ]
+     ],
+     "steps": [
+      {
+       "at": 0,
+       "card": "A long contract",
+       "say": "Here is a long contract."
+      },
+      {
+       "at": 1,
+       "card": "A long contract",
+       "say": "The first AI reads it and writes a short summary."
+      },
+      {
+       "at": 2,
+       "card": "Short summary",
+       "say": "The summary looks fine. Is anything missing?"
+      },
+      {
+       "at": 3,
+       "card": "Short summary",
+       "say": "A second AI reads the summary."
+      },
+      {
+       "at": null,
+       "card": "",
+       "say": "It gets the contract too. Without it, it cannot see what is missing.",
+       "lit": [
+        0,
+        3
+       ]
+      },
+      {
+       "at": 4,
+       "card": "4 of 10",
+       "say": "It gives points, and it must say why: \"One important rule is missing.\""
+      }
+     ]
+    }
+   }
+  ],
+  "automatic-metrics": [
+   {
+    "pick": {
+     "q": "Summary: \"You can cancel.\" Contract: \"You can cancel, but you pay a fee.\" The words are close. Is the summary good?",
+     "options": [
+      "Yes, it is close",
+      "No, the fee is missing"
+     ],
+     "right": 1,
+     "yes": "Yes. Close words can still hide a big gap.",
+     "no": "Would you be happy to find the fee later?"
+    }
+   }
+  ],
+  "human-in-the-loop": [
+   {
+    "flow": {
+     "title": "Who checks what?",
+     "stops": [
+      {
+       "art": "page",
+       "name": "1,500 summaries",
+       "col": 0,
+       "lane": 0
+      },
+      {
+       "art": "robot",
+       "name": "AI gives points",
+       "col": 1,
+       "lane": 0
+      },
+      {
+       "art": "question",
+       "name": "Is it sure?",
+       "col": 2,
+       "lane": 0
+      },
+      {
+       "art": "yes",
+       "name": "Done",
+       "col": 3,
+       "lane": 0
+      },
+      {
+       "art": "person",
+       "name": "A lawyer looks",
+       "col": 3,
+       "lane": 1
+      }
+     ],
+     "links": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       2,
+       4
+      ],
+      [
+       4,
+       3
+      ]
+     ],
+     "steps": [
+      {
+       "at": 0,
+       "card": "All summaries",
+       "say": "1,500 summaries are waiting. Too many for one person."
+      },
+      {
+       "at": 1,
+       "card": "All summaries",
+       "say": "The AI gives points to every one."
+      },
+      {
+       "at": 2,
+       "card": "One summary",
+       "say": "Is the AI sure about its points?"
+      },
+      {
+       "at": null,
+       "card": "",
+       "say": "A clearly good one goes straight to done.",
+       "lit": [
+        2,
+        3
+       ]
+      },
+      {
+       "at": 2,
+       "card": "A middle one",
+       "say": "But this one is in the middle. Good or bad? The AI is not sure."
+      },
+      {
+       "at": 4,
+       "card": "A middle one",
+       "say": "So a person looks. Only at these."
+      },
+      {
+       "at": 3,
+       "card": "Checked",
+       "say": "Fast where it is easy, careful where it is hard."
+      }
+     ],
+     "tall": true
+    }
+   }
+  ],
+  "building-a-harness": [
+   {
+    "flow": {
+     "title": "One button, all checks",
+     "stops": [
+      {
+       "art": "page",
+       "name": "50 test texts",
+       "col": 0,
+       "lane": 0
+      },
+      {
+       "art": "robot",
+       "name": "AI writes",
+       "col": 1,
+       "lane": 0
+      },
+      {
+       "art": "chip",
+       "name": "Check by AI",
+       "col": 2,
+       "lane": 0
+      },
+      {
+       "art": "gear",
+       "name": "Check by numbers",
+       "col": 2,
+       "lane": 1
+      },
+      {
+       "art": "box",
+       "name": "Put together",
+       "col": 3,
+       "lane": 0
+      },
+      {
+       "art": "trophy",
+       "name": "One report",
+       "col": 4,
+       "lane": 0
+      }
+     ],
+     "links": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       4
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       4,
+       5
+      ]
+     ],
+     "steps": [
+      {
+       "at": 0,
+       "card": "50 texts",
+       "say": "The same fifty texts every time."
+      },
+      {
+       "at": 1,
+       "card": "50 summaries",
+       "say": "Your AI writes fifty summaries."
+      },
+      {
+       "at": 2,
+       "card": "50 summaries",
+       "say": "One check: another AI gives points."
+      },
+      {
+       "at": null,
+       "card": "",
+       "say": "At the same time, a second check compares the meaning.",
+       "lit": [
+        1,
+        3
+       ]
+      },
+      {
+       "at": 4,
+       "card": "All points",
+       "say": "All points come together."
+      },
+      {
+       "at": 5,
+       "card": "One page",
+       "say": "One page tells you: how good, and how many a person must see."
+      }
+     ],
+     "tall": true
+    }
+   }
+  ],
+  "combining-methods": [
+   {
+    "pick": {
+     "q": "Prompt A: 8.4 points, a person must check 30 of 100. Prompt B: 8.2 points, a person must check 9 of 100. Which is cheaper to use?",
+     "options": [
+      "Prompt A",
+      "Prompt B"
+     ],
+     "right": 1,
+     "yes": "Yes. Almost the same points, much less work.",
+     "no": "Look at the second number. Who does that work?"
+    }
+   }
+  ],
+  "common-pitfalls": [
+   {
+    "pick": {
+     "q": "Who should check the AI that gives the points?",
+     "options": [
+      "Nobody, it is the judge",
+      "A person, now and then"
+     ],
+     "right": 1,
+     "yes": "Yes. Compare some of its points with a person's points.",
+     "no": "A judge can be wrong too. How would you notice?"
+    }
+   }
+  ]
+ }
+}

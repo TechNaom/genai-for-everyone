@@ -62,6 +62,9 @@
   <div class="subtopic" id="why-versioning">
     <span class="subtopic-label">Sub-topic 1 of 4</span>
     <h2>1. Why Prompts Need Version-Control Discipline</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "You changed one word in the prompt. Must you test it again?", "options": ["Yes", "No, only one word"], "right": 0, "yes": "Yes. \"Short\" or \"long\" is only one word too!", "no": "Change \"short\" to \"long\". What happens to every answer?"}</script></div>
+<!-- /moving pictures -->
 
     <p>
       It's tempting to treat a prompt as "just text" &mdash; something you can tweak
@@ -123,6 +126,9 @@
   <div class="subtopic" id="the-regression-gate">
     <span class="subtopic-label">Sub-topic 2 of 4</span>
     <h2>2. The CI Regression Gate</h2>
+<!-- moving pictures -->
+<figure class="flow"><script type="application/json">{"title": "The gate for a new prompt", "stops": [{"art": "person", "name": "You change it", "col": 0, "lane": 0}, {"art": "page", "name": "New prompt", "col": 1, "lane": 0}, {"art": "gear", "name": "All tests run", "col": 2, "lane": 0}, {"art": "lock", "name": "As good as before?", "col": 3, "lane": 0}, {"art": "yes", "name": "Users get it", "col": 4, "lane": 0}, {"art": "no", "name": "Back to you", "col": 3, "lane": 1}], "links": [[0, 1], [1, 2], [2, 3], [3, 4], [3, 5], [5, 1]], "steps": [{"at": 0, "card": "Prompt 4", "say": "You have an idea for a better prompt."}, {"at": 1, "card": "Prompt 4", "say": "You save it as a new version."}, {"at": 2, "card": "Prompt 4", "say": "All tests run by themselves."}, {"at": 3, "card": "Old 92, new 85", "say": "The old one had 92 points, the new one 85. The gate stays shut."}, {"at": 5, "card": "Old 92, new 85", "say": "It comes back to you. No user ever saw it."}, {"at": 1, "card": "Prompt 5", "say": "You try again."}, {"at": 2, "card": "Prompt 5", "say": "The tests run again."}, {"at": 3, "card": "Old 92, new 94", "say": "94 points. Better than before!"}, {"at": 4, "card": "Prompt 5", "say": "The gate opens."}], "tall": true}</script></figure>
+<!-- /moving pictures -->
 
     <p>
       Session 5.1's <code>RegressionTestSuite</code> compared prompt v1 against
@@ -235,6 +241,9 @@ print("Safe to merge." if result else "CI should block this merge.")</textarea>
   <div class="subtopic" id="versioning-strategy">
     <span class="subtopic-label">Sub-topic 3 of 4</span>
     <h2>3. Versioning Strategy: Files, Tags, and the Golden Dataset</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "The new prompt got 90 points. The old one got 92, but on other questions. Which is better?", "options": ["The old one", "We cannot say"], "right": 1, "yes": "Yes. Compare only with the same questions.", "no": "92 is more. But was the exam the same?"}</script></div>
+<!-- /moving pictures -->
 
     <p>
       A regression gate is only as good as the versioning discipline underneath
@@ -312,6 +321,9 @@ ci/
   <div class="subtopic" id="rollback">
     <span class="subtopic-label">Sub-topic 4 of 4</span>
     <h2>4. Rollback: The Fastest Safe Response</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "Users see wrong answers since this morning's change. What comes first?", "options": ["Go back to yesterday's prompt", "Look for the reason all day"], "right": 0, "yes": "Yes. First help the users, then look for the reason in peace.", "no": "You will find it. But what do the users see until then?"}</script></div>
+<!-- /moving pictures -->
 
     <p>
       A regression gate catches most problems before they ship. It doesn't catch

@@ -1,0 +1,206 @@
+{
+ "page": "chapters/session-6-4-monitoring-observability/lesson.html",
+ "after": {
+  "minimum-bar": [
+   {
+    "pick": {
+     "q": "A friend says: \"The bot got worse.\" What do you need to check it?",
+     "options": [
+      "Notes of every question and answer",
+      "A good feeling"
+     ],
+     "right": 0,
+     "yes": "Yes. Then \"I think\" becomes \"I looked\".",
+     "no": "Your friend has a feeling too. Who is right?"
+    }
+   }
+  ],
+  "drift": [
+   {
+    "pick": {
+     "q": "Nobody changed the AI. Can its answers still become wrong?",
+     "options": [
+      "No",
+      "Yes, the world changes"
+     ],
+     "right": 1,
+     "yes": "Yes. New prices, new rules, new questions.",
+     "no": "Think of an old map. Nobody changed it. But the roads?"
+    }
+   }
+  ],
+  "feedback-loop": [
+   {
+    "flow": {
+     "title": "Users make your AI better",
+     "stops": [
+      {
+       "art": "robot",
+       "name": "AI answers",
+       "col": 0,
+       "lane": 0
+      },
+      {
+       "art": "person",
+       "name": "The user",
+       "col": 1,
+       "lane": 0
+      },
+      {
+       "art": "no",
+       "name": "Thumbs down",
+       "col": 2,
+       "lane": 0
+      },
+      {
+       "art": "page",
+       "name": "Your test list",
+       "col": 2,
+       "lane": 1
+      },
+      {
+       "art": "gear",
+       "name": "You fix it",
+       "col": 1,
+       "lane": 1
+      }
+     ],
+     "links": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       4,
+       0
+      ]
+     ],
+     "steps": [
+      {
+       "at": 0,
+       "card": "An answer",
+       "say": "The AI gives an answer."
+      },
+      {
+       "at": 1,
+       "card": "An answer",
+       "say": "The user reads it. Hmm, that is wrong."
+      },
+      {
+       "at": 2,
+       "card": "Not good",
+       "say": "One tap: thumbs down."
+      },
+      {
+       "at": 3,
+       "card": "A new test",
+       "say": "This question goes into your test list."
+      },
+      {
+       "at": 4,
+       "card": "A new test",
+       "say": "You find the reason and fix it."
+      },
+      {
+       "at": 0,
+       "card": "A better answer",
+       "say": "The next user gets a better answer."
+      }
+     ],
+     "tall": true
+    }
+   }
+  ],
+  "worked-scenario": [
+   {
+    "flow": {
+     "title": "The old rule that stayed",
+     "stops": [
+      {
+       "art": "page",
+       "name": "The new rule",
+       "col": 0,
+       "lane": 0
+      },
+      {
+       "art": "book",
+       "name": "The AI's shelf",
+       "col": 1,
+       "lane": 0
+      },
+      {
+       "art": "robot",
+       "name": "The AI",
+       "col": 2,
+       "lane": 0
+      },
+      {
+       "art": "person",
+       "name": "A colleague",
+       "col": 3,
+       "lane": 0
+      }
+     ],
+     "links": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ]
+     ],
+     "steps": [
+      {
+       "at": 0,
+       "card": "30 days, not 60",
+       "say": "The company changes a rule: 30 days, not 60."
+      },
+      {
+       "at": null,
+       "card": "",
+       "say": "But nobody puts the new page on the AI's shelf. So it still says 60, and it sounds very sure.",
+       "lit": [
+        1,
+        2,
+        3
+       ]
+      },
+      {
+       "at": 1,
+       "card": "30 days, not 60",
+       "say": "The fix: put the new page on the shelf."
+      },
+      {
+       "at": 2,
+       "card": "30 days, not 60",
+       "say": "Now the AI reads the new page."
+      },
+      {
+       "at": 3,
+       "card": "30 days",
+       "say": "And the answer is right again. The AI itself was never broken."
+      }
+     ]
+    }
+   }
+  ]
+ }
+}

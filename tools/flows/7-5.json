@@ -1,0 +1,116 @@
+{
+ "page": "chapters/session-7-5-mock-technical-interviews/lesson.html",
+ "after": {
+  "walk-me-through-your-project": [
+   {
+    "flow": {
+     "title": "Tell your project like a story",
+     "stops": [
+      {
+       "art": "person",
+       "name": "1. The problem",
+       "col": 0,
+       "lane": 0
+      },
+      {
+       "art": "bulb",
+       "name": "2. Your way",
+       "col": 1,
+       "lane": 0
+      },
+      {
+       "art": "mountain",
+       "name": "3. A hard choice",
+       "col": 2,
+       "lane": 0
+      },
+      {
+       "art": "chip",
+       "name": "4. The proof",
+       "col": 3,
+       "lane": 0
+      }
+     ],
+     "links": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ]
+     ],
+     "steps": [
+      {
+       "at": 0,
+       "card": "Too many mails",
+       "say": "Who had which problem? Start there, not with the technology."
+      },
+      {
+       "at": 1,
+       "card": "Sort the urgent ones",
+       "say": "What did you build, and why this way?"
+      },
+      {
+       "at": 2,
+       "card": "Fast or careful?",
+       "say": "Tell one hard choice. This is what they want to hear!"
+      },
+      {
+       "at": 3,
+       "card": "18 of 20 right",
+       "say": "How do you know it works? Say the number."
+      }
+     ]
+    }
+   }
+  ],
+  "system-design": [
+   {
+    "pick": {
+     "q": "\"Design an AI for a hospital.\" What do you say first?",
+     "options": [
+      "I would use the newest AI",
+      "Who will use it, and for what?"
+     ],
+     "right": 1,
+     "yes": "Yes. Good questions come before good answers.",
+     "no": "Perhaps. But do you know yet what they need?"
+    }
+   }
+  ],
+  "live-problem-solving": [
+   {
+    "pick": {
+     "q": "The AI is right only 6 times out of 10. What do you do first?",
+     "options": [
+      "Read the 4 wrong ones",
+      "Try another AI"
+     ],
+     "right": 0,
+     "yes": "Yes. Do they have something in common?",
+     "no": "Will the other AI not make the same mistake? First find out which one it is."
+    }
+   }
+  ],
+  "giving-and-receiving-feedback": [
+   {
+    "pick": {
+     "q": "Which words help your friend more?",
+     "options": [
+      "That was good!",
+      "You forgot to say who it is for."
+     ],
+     "right": 1,
+     "yes": "Yes. Your friend knows what to change.",
+     "no": "It feels nice. But what can your friend do better tomorrow?"
+    }
+   }
+  ]
+ }
+}

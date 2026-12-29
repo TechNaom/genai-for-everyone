@@ -1,0 +1,147 @@
+{
+ "page": "chapters/session-5-6-week-5-lab-mini-build-day/lesson.html",
+ "after": {
+  "what-goes-into-the-report": [
+   {
+    "flow": {
+     "title": "Your report, part by part",
+     "stops": [
+      {
+       "art": "robot",
+       "name": "Your AI",
+       "col": 0,
+       "lane": 0
+      },
+      {
+       "art": "chip",
+       "name": "1. Test it",
+       "col": 1,
+       "lane": 0
+      },
+      {
+       "art": "no",
+       "name": "2. Attack it",
+       "col": 2,
+       "lane": 0
+      },
+      {
+       "art": "heart",
+       "name": "3. Is it fair?",
+       "col": 2,
+       "lane": 1
+      },
+      {
+       "art": "lock",
+       "name": "4. Add a guard",
+       "col": 1,
+       "lane": 1
+      },
+      {
+       "art": "page",
+       "name": "Your report",
+       "col": 0,
+       "lane": 1
+      }
+     ],
+     "links": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       4,
+       5
+      ]
+     ],
+     "steps": [
+      {
+       "at": 0,
+       "card": "Your AI",
+       "say": "Take one AI that you built in this course."
+      },
+      {
+       "at": 1,
+       "card": "10 questions",
+       "say": "Ask ten questions and give points."
+      },
+      {
+       "at": 2,
+       "card": "5 tricks",
+       "say": "Try five tricks. Write down what happens."
+      },
+      {
+       "at": 3,
+       "card": "Same question, 2 people",
+       "say": "Ask the same thing for two different people. Is the answer equally good?"
+      },
+      {
+       "at": 4,
+       "card": "One new guard",
+       "say": "Fix the worst problem with a guard."
+      },
+      {
+       "at": 5,
+       "card": "4 parts",
+       "say": "Write it all down, also what is still not fixed."
+      }
+     ],
+     "tall": true
+    }
+   }
+  ],
+  "worked-example": [
+   {
+    "pick": {
+     "q": "The test shows one wrong answer. Do you write it in the report?",
+     "options": [
+      "Yes, with the exact words",
+      "No, it looks bad"
+     ],
+     "right": 0,
+     "yes": "Yes. An honest report is the one people trust.",
+     "no": "If you hide it, who will find it first?"
+    }
+   }
+  ],
+  "choosing-your-target-system": [
+   {
+    "pick": {
+     "q": "Your AI searches the web. Which trick should you try first?",
+     "options": [
+      "An order hidden in a web page",
+      "A very long hello"
+     ],
+     "right": 0,
+     "yes": "Yes. It reads pages that strangers wrote.",
+     "no": "What comes into your AI from outside?"
+    }
+   }
+  ],
+  "time-budget": [
+   {
+    "pick": {
+     "q": "You have 90 minutes. What needs the most time?",
+     "options": [
+      "A beautiful first page",
+      "Reading every answer carefully"
+     ],
+     "right": 1,
+     "yes": "Yes. That is where you find the problems.",
+     "no": "A nice page is good. But does it find mistakes?"
+    }
+   }
+  ]
+ }
+}

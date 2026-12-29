@@ -9,11 +9,13 @@
   A question for the learner:
     <div class="pick"><script type="application/json">{"q":"...","options":["...","..."],"right":0,"yes":"...","no":"..."}</script></div>
 
-  On a wide screen a flow goes from left to right, on a phone from top to bottom. The learner presses Next; nothing runs by itself.
+  On a wide screen a flow goes from left to right, on a phone from top to bottom. 
+  It plays once when the learner reaches it, with a Pause button. The road in use lights up and its dots run from one stop to the next.
+  Back and Next stop the playing. A learner who asked the computer for less movement gets still pictures and presses Next.
 */
 (function () {
   const { box, PAL, DEFS, robot, THINGS, esc } = window.Iso;
-  const phone = matchMedia("(max-width: 640px)");
+  const phone = matchMedia("(max-width: 640px)"), calm = matchMedia("(prefers-reduced-motion: reduce)");
   let serial = 0;
   const make = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
   const read = (holder) => JSON.parse(holder.querySelector('script[type="application/json"]').textContent);
@@ -23,28 +25,32 @@
 
   function flow(holder) {
     const f = read(holder), n = ++serial, last = f.steps.length - 1;
-    const cols = Math.max(...f.stops.map((s) => s.col || 0)) + 1, step = cols > 3 ? 375 : 410;
-    let now = 0;
-    const head = make("figcaption", "flow-title", f.title), stage = make("div", "flow-stage"), say = make("p", "flow-say"), bar = make("div", "flow-bar"),
-      back = make("button", "flow-back", "Back"), next = make("button", "flow-next", "Next"), count = make("span", "flow-count");
-    back.type = next.type = "button"; say.setAttribute("aria-live", "polite");
-    bar.append(back, count, next); holder.append(head, stage, say, bar);
+    const cols = Math.max(...f.stops.map((s) => s.col || 0)) + 1, step = cols > 3 ? 390 : 455;
+    let now = 0, timer = 0, playing = false, seen = false;
+    const head = make("figcaption", "flow-title", f.title), stage = make("div", "flow-stage"), way = make("p", "flow-way"), say = make("p", "flow-say"), bar = make("div", "flow-bar"),
+      back = make("button", "flow-back", "Back"), next = make("button", "flow-next", "Next"), play = make("button", "flow-play", "Play"), count = make("span", "flow-count");
+    back.type = next.type = play.type = "button"; say.setAttribute("aria-live", "polite");
+    bar.append(back, play, count, next); holder.append(head, stage, way, say, bar);
+    // the move that brought the card here: the last step that stood at another stop
+    const from = (i) => { const to = f.steps[i].at; if (to == null) return null; for (let k = i - 1; k >= 0; k--) { const a = f.steps[k].at; if (a != null && a !== to) return a; } return null; };
+    const name = (i, s) => (s.names || {})[i] || f.stops[i].name;
     const place = (s) => { const c = s.col || 0, l = s.lane || 0; return phone.matches ? [l * 340, c * 400] : [c * step, l * 310]; };
 
     function draw() {
       const at = f.stops.map(place), xs = at.map((p) => p[0]), ys = at.map((p) => p[1]);
       const real = Math.max(...xs) - Math.min(...xs) + 350, wide = Math.max(real, phone.matches ? 620 : 0), left = Math.min(...xs) - 175 - (wide - real) / 2, top = Math.min(...ys) - 265, high = Math.max(...ys) - top + 135;
+      const road = (a, b, d) => `<g class="road" data-road="${a}-${b}"><path class="link" marker-end="url(#tip)" d="${d}"/><path class="glow" d="${d}"/><path class="run" marker-end="url(#tip-on)" d="${d}"/></g>`;
       const line = ([a, b, bend]) => {
         const [x1, y1] = at[a], [x2, y2] = at[b], d = Math.hypot(x2 - x1, y2 - y1), ux = (x2 - x1) / d, uy = (y2 - y1) / d, down = phone.matches;
         const p = down ? [x1 + ux * 60, y1 + 132] : [x1 + 172, y1 - 10 + uy * 60], q = down ? [x2 - ux * 60, y2 - 176] : [x2 - 176, y2 - 10 - uy * 60];
         if (bend) { // the way back of a loop
           const r = phone.matches ? 172 : 0, h = phone.matches ? 0 : 232;
-          return `<path class="link" marker-end="url(#tip)" d="M${x1 + r} ${y1 - h * .9} C${x1 + r * 1.1} ${y1 - h * 1.12} ${x2 + r * 1.1} ${y2 - h * 1.12} ${x2 + r} ${y2 - h * .86}"/>`;
+          return road(a, b, `M${x1 + r} ${y1 - h * .9} C${x1 + r * 1.1} ${y1 - h * 1.12} ${x2 + r * 1.1} ${y2 - h * 1.12} ${x2 + r} ${y2 - h * .86}`);
         }
-        return `<path class="link" marker-end="url(#tip)" d="M${p} L${q}"/>`;
+        return road(a, b, `M${p} L${q}`);
       };
       stage.innerHTML = own(`<svg viewBox="${left} ${top} ${wide} ${high}" role="img" aria-label="${esc(f.title)}">${DEFS}
-        <defs><marker id="tip" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4.500" markerHeight="4.500" orient="auto"><path d="M1 1L8 5L1 9" fill="none" stroke="#7a9ae0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+        <defs><marker id="tip" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4.500" markerHeight="4.500" orient="auto"><path d="M1 1L8 5L1 9" fill="none" stroke="#7a9ae0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="tip-on" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4.500" markerHeight="4.500" orient="auto"><path d="M1 1L8 5L1 9" fill="none" stroke="#7a3ff0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
         ${(f.links || []).map(line).join("")}
         ${f.stops.map((s, i) => `<g transform="translate(${at[i]})"><g class="stop" data-stop="${i}">${box(100, 0, 0, -.22, 1.9, 1.9, .22, PAL.floor)}${art(s.art)}</g>
           <g class="name" data-name="${i}" transform="translate(0 100)"><rect rx="24" height="48" y="-24"/><text text-anchor="middle" y="9">${esc(s.name)}</text></g></g>`).join("")}
@@ -57,6 +63,9 @@
       const s = f.steps[now], lit = s.lit || (s.at == null ? [] : [s.at]), svg = stage.querySelector("svg");
       svg.querySelectorAll(".stop").forEach((g, i) => { g.classList.toggle("on", lit.includes(i)); g.classList.toggle("off", (s.off || []).includes(i)); });
       svg.querySelectorAll(".name").forEach((g, i) => { g.querySelector("text").textContent = (s.names || {})[i] || f.stops[i].name; g.classList.toggle("on", lit.includes(i)); fitBox(g, 36); });
+      const a = from(now), moved = a != null && f.steps[now].at != null;
+      svg.querySelectorAll(".road").forEach((g) => g.classList.toggle("live", moved && g.dataset.road === `${a}-${s.at}`));
+      way.replaceChildren(...(moved ? [make("b", "", name(a, s)), make("span", "", " → "), make("b", "", name(s.at, s))] : s.at != null ? [make("span", "", "Start: "), make("b", "", name(s.at, s))] : [make("span", "", "Look at the whole picture")]));
       const p = svg.querySelector(".packet"); p.classList.toggle("hidden", s.at == null || !s.card);
       if (s.at != null) {
         const [x, y] = place(f.stops[s.at]);
@@ -65,10 +74,20 @@
         p.style.transform = `translate(${inside}px, ${y - (phone.matches ? 205 : 222)}px)`;
       }
       say.textContent = s.say; count.textContent = `Step ${now + 1} of ${f.steps.length}`;
-      back.disabled = now === 0; next.textContent = now === last ? "Watch again" : "Next";
+      back.disabled = now === 0; next.textContent = now === last ? "Start again" : "Next";
     }
-    next.onclick = () => { now = now === last ? 0 : now + 1; show(); };
-    back.onclick = () => { if (now) { now--; show(); } if (!now) next.focus(); };
+    const label = () => { play.textContent = playing ? "Pause" : now === last ? "Play again" : "Play"; };
+    const stop = () => { clearTimeout(timer); playing = false; say.setAttribute("aria-live", "polite"); label(); };
+    const wait = () => 2200 + f.steps[now].say.length * 55; // time to look, and time to read
+    const tick = () => { if (now === last) return stop(); now++; show(); label(); timer = setTimeout(tick, wait()); };
+    const run = () => { if (now === last) { now = 0; show(); } playing = true; say.setAttribute("aria-live", "off"); label(); timer = setTimeout(tick, wait()); };
+    play.onclick = () => { seen = true; if (playing) stop(); else run(); };
+    next.onclick = () => { seen = true; stop(); now = now === last ? 0 : now + 1; show(); label(); };
+    back.onclick = () => { seen = true; stop(); if (now) { now--; show(); label(); } if (!now) next.focus(); };
+    if (window.IntersectionObserver) new IntersectionObserver((e) => { // plays once when it comes into view, rests when it leaves
+      const here = e[e.length - 1].isIntersecting;
+      if (here && !seen && !calm.matches) { seen = true; run(); } else if (!here && playing) stop();
+    }, { threshold: .55 }).observe(stage);
     phone.addEventListener("change", draw);
     draw(); if (document.fonts) document.fonts.ready.then(draw);
   }

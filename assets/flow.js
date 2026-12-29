@@ -34,15 +34,16 @@
     // the move that brought the card here: the last step that stood at another stop
     const from = (i) => { const to = f.steps[i].at; if (to == null) return null; for (let k = i - 1; k >= 0; k--) { const a = f.steps[k].at; if (a != null && a !== to) return a; } return null; };
     const name = (i, s) => (s.names || {})[i] || f.stops[i].name;
-    const place = (s) => { const c = s.col || 0, l = s.lane || 0; return phone.matches ? [l * 340, c * 400] : [c * step, l * 310]; };
+    const place = (s) => { const c = s.col || 0, l = s.lane || 0; return phone.matches ? [l * (f.tall ? 440 : 340), c * 400] : [c * step, l * (f.tall ? 400 : 310)]; };
 
     function draw() {
       const at = f.stops.map(place), xs = at.map((p) => p[0]), ys = at.map((p) => p[1]);
       const real = Math.max(...xs) - Math.min(...xs) + 350, wide = Math.max(real, phone.matches ? 620 : 0), left = Math.min(...xs) - 175 - (wide - real) / 2, top = Math.min(...ys) - 265, high = Math.max(...ys) - top + 135;
       const road = (a, b, d) => `<g class="road" data-road="${a}-${b}"><path class="link" marker-end="url(#tip)" d="${d}"/><path class="glow" d="${d}"/><path class="run" marker-end="url(#tip-on)" d="${d}"/></g>`;
       const line = ([a, b, bend]) => {
-        const [x1, y1] = at[a], [x2, y2] = at[b], d = Math.hypot(x2 - x1, y2 - y1), ux = (x2 - x1) / d, uy = (y2 - y1) / d, down = phone.matches;
-        const p = down ? [x1 + ux * 60, y1 + 132] : [x1 + 172, y1 - 10 + uy * 60], q = down ? [x2 - ux * 60, y2 - 176] : [x2 - 176, y2 - 10 - uy * 60];
+        const [x1, y1] = at[a], [x2, y2] = at[b], d = Math.hypot(x2 - x1, y2 - y1), ux = (x2 - x1) / d, uy = (y2 - y1) / d;
+        const dx = x2 - x1, dy = y2 - y1, sx = Math.sign(dx), sy = Math.sign(dy), down = Math.abs(dy) > Math.abs(dx);
+        const p = down ? [x1 + ux * 60, y1 + (sy > 0 ? 132 : -190)] : [x1 + sx * 172, y1 - 10 + uy * 60], q = down ? [x2 - ux * 60, y2 + (sy > 0 ? -176 : 142)] : [x2 - sx * 176, y2 - 10 - uy * 60];
         if (bend) { // the way back of a loop
           const r = phone.matches ? 172 : 0, h = phone.matches ? 0 : 232;
           return road(a, b, `M${x1 + r} ${y1 - h * .9} C${x1 + r * 1.1} ${y1 - h * 1.12} ${x2 + r * 1.1} ${y2 - h * 1.12} ${x2 + r} ${y2 - h * .86}`);

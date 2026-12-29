@@ -1,0 +1,408 @@
+{
+ "page": "chapters/session-1-2-how-llms-work-without-the-math-fear/lesson.html",
+ "after": {
+  "tokens": [
+   {
+    "pick": {
+     "q": "First a small guess. How does AI read the word “unbelievable”?",
+     "options": [
+      "Letter by letter",
+      "As one word",
+      "In a few pieces"
+     ],
+     "right": 2,
+     "yes": "Yes! Let us watch how it is cut.",
+     "no": "Many people think so. But it is something in between. Try once more."
+    }
+   },
+   {
+    "flow": {
+     "title": "From a word to pieces",
+     "stops": [
+      {
+       "art": "page",
+       "name": "Your word",
+       "col": 0,
+       "lane": 0
+      },
+      {
+       "art": "box",
+       "name": "The cutter",
+       "col": 1,
+       "lane": 0
+      },
+      {
+       "art": "wall",
+       "name": "The pieces",
+       "col": 2,
+       "lane": 0
+      },
+      {
+       "art": "chip",
+       "name": "AI",
+       "col": 3,
+       "lane": 0
+      }
+     ],
+     "links": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ]
+     ],
+     "steps": [
+      {
+       "at": 0,
+       "card": "unbelievable",
+       "say": "You write one long word."
+      },
+      {
+       "at": 1,
+       "card": "unbelievable",
+       "say": "The cutter has a fixed list of pieces. Is the whole word in the list? In this example, no."
+      },
+      {
+       "at": 2,
+       "card": "un | believ | able",
+       "say": "So it takes pieces that are in the list. One word became three pieces."
+      },
+      {
+       "at": 3,
+       "card": "3 pieces",
+       "say": "AI gets the three pieces. It never sees the single letters. That is why counting letters is hard for it."
+      },
+      {
+       "at": null,
+       "card": "",
+       "say": "Such a piece is called a token.",
+       "lit": [
+        2
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "pick": {
+     "q": "Which one needs fewer pieces?",
+     "options": [
+      "the cat sat",
+      "antidisestablishmentarianism"
+     ],
+     "right": 0,
+     "yes": "Right. Three everyday words, three pieces. The one long word needs five.",
+     "no": "It is only one word, but a very rare one. Is it in the list as a whole?"
+    }
+   }
+  ],
+  "embeddings": [
+   {
+    "flow": {
+     "title": "A word gets its place on a map",
+     "stops": [
+      {
+       "art": "page",
+       "name": "A word",
+       "col": 0,
+       "lane": 0.5
+      },
+      {
+       "art": "chip",
+       "name": "AI",
+       "col": 1,
+       "lane": 0.5
+      },
+      {
+       "art": "map",
+       "name": "The map of meaning",
+       "col": 2,
+       "lane": 0.5
+      },
+      {
+       "art": "cat",
+       "name": "Near: kitten",
+       "col": 3,
+       "lane": 0
+      },
+      {
+       "art": "house",
+       "name": "Far: mortgage",
+       "col": 3,
+       "lane": 1
+      }
+     ],
+     "links": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       2,
+       4
+      ]
+     ],
+     "steps": [
+      {
+       "at": 0,
+       "card": "cat",
+       "say": "AI cannot count with the word “cat”. It needs numbers."
+      },
+      {
+       "at": 1,
+       "card": "cat → numbers",
+       "say": "So it turns the word into a long row of numbers."
+      },
+      {
+       "at": 2,
+       "card": "cat",
+       "say": "The numbers work like an address on a map."
+      },
+      {
+       "at": 3,
+       "card": "cat",
+       "say": "Who lives near “cat”? Kitten. The meanings are close, so the places are close."
+      },
+      {
+       "at": null,
+       "card": "",
+       "say": "And “mortgage”? It lives far away.",
+       "lit": [
+        4
+       ]
+      },
+      {
+       "at": null,
+       "card": "",
+       "say": "This row of numbers is called an embedding.",
+       "lit": [
+        2
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "pick": {
+     "q": "Which word lives next to “tea” on this map?",
+     "options": [
+      "coffee",
+      "carburetor"
+     ],
+     "right": 0,
+     "yes": "Yes. We use both words in similar sentences, so they moved close together.",
+     "no": "Think of the sentences you say with “tea”. Does this word fit into them?"
+    }
+   }
+  ],
+  "context-window": [
+   {
+    "flow": {
+     "title": "A desk with little space",
+     "stops": [
+      {
+       "art": "person",
+       "name": "Your messages",
+       "col": 0,
+       "lane": 0
+      },
+      {
+       "art": "page",
+       "name": "The desk",
+       "col": 1,
+       "lane": 0
+      },
+      {
+       "art": "chip",
+       "name": "AI",
+       "col": 2,
+       "lane": 0
+      },
+      {
+       "art": "box",
+       "name": "Not on the desk",
+       "col": 1,
+       "lane": 1
+      }
+     ],
+     "tall": true,
+     "links": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       3
+      ]
+     ],
+     "steps": [
+      {
+       "at": 0,
+       "card": "My name is Ravi",
+       "say": "You start a chat and say your name."
+      },
+      {
+       "at": 1,
+       "card": "My name is Ravi",
+       "say": "Your message lies on the desk. AI can read everything on the desk."
+      },
+      {
+       "at": 2,
+       "card": "Hello Ravi!",
+       "say": "So AI knows your name."
+      },
+      {
+       "at": null,
+       "card": "",
+       "say": "You write more and more. The desk is full. What now?",
+       "lit": [
+        1
+       ]
+      },
+      {
+       "at": null,
+       "card": "",
+       "say": "Many apps take the oldest page away. Your name is not on the desk any more.",
+       "lit": [
+        3
+       ],
+       "names": {
+        "3": "My name is Ravi"
+       }
+      },
+      {
+       "at": null,
+       "card": "",
+       "say": "Now AI cannot know your name. It did not forget: it cannot see the page.",
+       "lit": [
+        2
+       ]
+      },
+      {
+       "at": null,
+       "card": "",
+       "say": "The size of this desk is called the context window.",
+       "lit": [
+        1
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "pick": {
+     "q": "In a long chat, AI does not know your first message any more. What helps?",
+     "options": [
+      "Say the important thing again",
+      "Write in capital letters"
+     ],
+     "right": 0,
+     "yes": "Yes. Now it is on the desk again.",
+     "no": "Louder letters do not bring the page back to the desk."
+    }
+   }
+  ],
+  "putting-together": [
+   {
+    "flow": {
+     "title": "All three together",
+     "stops": [
+      {
+       "art": "person",
+       "name": "You",
+       "col": 0,
+       "lane": 0
+      },
+      {
+       "art": "wall",
+       "name": "Pieces",
+       "col": 1,
+       "lane": 0
+      },
+      {
+       "art": "map",
+       "name": "Places on the map",
+       "col": 2,
+       "lane": 0
+      },
+      {
+       "art": "chip",
+       "name": "AI",
+       "col": 3,
+       "lane": 0
+      }
+     ],
+     "links": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       1,
+       1
+      ]
+     ],
+     "steps": [
+      {
+       "at": 0,
+       "card": "The sky is",
+       "say": "You write three words."
+      },
+      {
+       "at": 1,
+       "card": "The | sky | is",
+       "say": "They are cut into tokens."
+      },
+      {
+       "at": 2,
+       "card": "3 places",
+       "say": "Each token gets its numbers: its embedding."
+      },
+      {
+       "at": 3,
+       "card": "blue",
+       "say": "AI looks at all that is on the desk and picks a likely next piece."
+      },
+      {
+       "at": 1,
+       "card": "The | sky | is | blue",
+       "say": "The new piece lies on the desk too. Then it all starts again."
+      }
+     ]
+    }
+   },
+   {
+    "keep": "Your text is cut into tokens, each token gets a place on the map, and AI sees only what fits on the desk."
+   }
+  ]
+ }
+}

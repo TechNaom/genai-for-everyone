@@ -61,3 +61,7 @@ aside.sidebar.sidebar .sidebar-subtopic-list a{color:#3a4f8c!important}aside.sid
 @media(prefers-reduced-motion:reduce){.flow *{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
 @media(max-width:900px){header.top-bar .page{padding-left:132px;min-height:44px}header.top-bar nav a{margin-left:0;margin-right:16px}}
 aside.sidebar.sidebar .sidebar-subtopic-list,aside.sidebar.sidebar .sidebar-subtopic-list li,aside.sidebar.sidebar .sidebar-subtopic-list a{background:transparent!important;border-color:#b9caec!important}
+/* the home page: light, like the lessons */
+.hero{background:radial-gradient(circle at 30% 20%,#fff,#e6eeff)!important;color:#1b2a57}.hero h1,.hero-stats strong{color:#1b2a57!important}.hero p.lede,.hero-stats span,.hero-badges span{color:#3d5189!important}
+.hero-eyebrow{background:#fff!important;color:#9a3412!important;border-color:#f0c7a8!important}.hero-badges span{background:#fff;border-color:#cfdcf5}.hero-badges span .ico{background-color:#0b569b;border:0}
+.hero .btn-secondary{background:#fff;color:#0b569b!important;border:2px solid #b9caec}.hero-stats{border-color:#cfdcf5!important}

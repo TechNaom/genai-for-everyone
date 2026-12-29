@@ -6,10 +6,8 @@
 <title>1.1 What GenAI Actually Is (and Isn't) — GenAI for Everyone</title>
 <meta name="description" content="Build a correct mental model of generative AI: predictive vs. generative, how LLMs actually work, three costly myths, and a real-world scoping scenario.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🤖</text></svg>">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../assets/style.css">
+<link rel="stylesheet" href="../../assets/soft.css">
 </head>
 <body data-active-chapter="session-1-1">
 <button id="sidebar-toggle" class="sidebar-toggle" aria-label="Toggle session list" aria-expanded="false"><span class="ico ico-menu" aria-hidden="true"></span> Sessions</button>
@@ -33,36 +31,32 @@
   <div class="page-meta">
     <span class="chapter-badge">Session 1.1</span>
     <span class="badge-difficulty">Beginner</span>
-    <span class="reading-time">25&ndash;30 min read</span>
+    <span class="reading-time">10 minutes, 30 with “Read more”</span>
   </div>
   <h1>What GenAI Actually Is (and Isn't)</h1>
-  <p><em>Your first real chapter &mdash; take your time with it. No prompts, no API, no code yet: just the mental model everything else rests on.</em></p>
+  <p>Your phone uses two very different kinds of AI every day. Most people never notice. In a few minutes you will see both, and you will never mix them up again.</p>
 
   <nav class="page-toc" aria-label="On this page">
     <span class="toc-label">On this page</span>
-    <a href="#the-big-split">1. The Big Split: Predictive vs. Generative</a>
-    <a href="#how-llms-work">2. How LLMs Actually Work</a>
-    <a href="#three-myths">3. Three Myths That Cause Real Problems</a>
-    <a href="#worked-scenario">4. A Real-World Scenario, Worked Through</a>
+    <a href="#the-big-split">1. Picking or making</a>
+    <a href="#how-llms-work">2. One word, then the next</a>
+    <a href="#three-myths">3. Three wrong ideas</a>
+    <a href="#worked-scenario">4. “Put AI on this!”</a>
   </nav>
 
-  <div class="hook">
-    Before you write a single prompt, before you touch an API, before you build
-    anything &mdash; you need a model in your head that's actually <strong>correct</strong>.
-    Not "AI is smart computers." Not "AI is going to replace everyone." Almost every
-    bad GenAI project &mdash; the ones that get cancelled, embarrass companies, or
-    waste six months of engineering time &mdash; traces back to someone having the
-    <em>wrong mental model</em> of what these systems do. They expected a database;
-    they got an improviser. They expected a calculator; they got a poet who's
-    sometimes right about math. This chapter has one job: give you a mental model so
-    solid that three weeks from now you'll catch yourself thinking "wait, that's not
-    how this actually works" when someone else gets it wrong.
-  </div>
-
-  <!-- ============ SUB-TOPIC 1 ============ -->
   <div class="subtopic" id="the-big-split">
-    <span class="subtopic-label">Sub-topic 1 of 4</span>
-    <h2>1. The Big Split: Predictive AI vs. Generative AI</h2>
+    <span class="subtopic-label">Part 1 of 4</span>
+    <h2>Picking or making?</h2>
+<p>A new mail comes to your phone. Is it spam, or is it from a friend? Your phone decides before you even look. Press <strong>Next</strong> and follow the mail.</p>
+<figure class="flow"><script type="application/json">{"title": "Work 1: AI picks", "stops": [{"art": "mail", "name": "A new mail", "col": 0, "lane": 0.5}, {"art": "chip", "name": "AI", "col": 1, "lane": 0.5}, {"art": "no", "name": "Spam", "col": 2, "lane": 0}, {"art": "yes", "name": "Not spam", "col": 2, "lane": 1}], "links": [[0, 1], [1, 2], [1, 3]], "steps": [{"at": 0, "card": "You won a car!", "say": "A mail comes. It says: you won a car!"}, {"at": 1, "card": "You won a car!", "say": "AI looks at the words. It has seen many mails like this one."}, {"at": 2, "card": "You won a car!", "say": "It picks one box: spam."}, {"at": null, "lit": [2, 3], "say": "Look at the two boxes. They were there before the mail came. AI only picked one."}]}</script></figure>
+<p>This work has a name: <strong>Predictive AI</strong>. It picks from a list that is ready.</p>
+<p>But what if you ask for something that is on no list?</p>
+<figure class="flow"><script type="application/json">{"title": "Work 2: AI makes", "stops": [{"art": "person", "name": "You ask", "col": 0, "lane": 0}, {"art": "chip", "name": "AI", "col": 1, "lane": 0}, {"art": "page", "name": "A new mail", "col": 2, "lane": 0}], "links": [[0, 1], [1, 2]], "steps": [{"at": 0, "card": "Write a kind mail", "names": {"2": "Empty page"}, "say": "You ask: write a kind mail to Ravi."}, {"at": 1, "card": "Write a kind mail", "names": {"2": "Empty page"}, "say": "There is no ready mail to pick. So what does AI do?"}, {"at": 2, "card": "Dear", "names": {"2": "1 word"}, "say": "It writes one small piece."}, {"at": 2, "card": "Dear Ravi, I hope", "names": {"2": "4 words"}, "say": "Then the next piece, and the next."}, {"at": 2, "card": "Dear Ravi, I hope you are well.", "say": "Now there is a mail that nobody had written for you before."}]}</script></figure>
+<p>This is <strong>Generative AI</strong>. It makes something new: text, a picture, music or code.</p>
+<div class="pick"><script type="application/json">{"q": "Your turn. A film app shows ten films that you may like. What did AI do?", "options": ["It picked", "It made something new"], "right": 0, "yes": "Yes! The films were all there before. AI only put the best ones for you on top.", "no": "A good guess, because your list looks new. But were the films there before? Try once more."}</script></div>
+<div class="pick"><script type="application/json">{"q": "And here: you ask for a birthday poem for your mother.", "options": ["It picked", "It made something new"], "right": 1, "yes": "Right. No list has a poem with your mother's name in it. AI made it, piece by piece.", "no": "Think of the list. Is there a ready list with this poem in it?"}</script></div>
+<p class="keep">Predictive AI picks. Generative AI makes.</p>
+<details class="more"><summary>Read more: more examples, and the words that professionals use</summary><div class="full">
 
     <p>
       If you asked ten people on the street "what is AI?", you'd get ten unhelpful
@@ -143,13 +137,44 @@ Translation      a paragraph in English                  ->  the same meaning, g
         <li>Generative AI = creating <strong>new</strong> content that didn't exist beforehand (drafted emails, generated code, new images).</li>
         <li>The tell: could the output have been listed in advance? If yes, it's predictive. If it's composed fresh, it's generative.</li>
       </ul>
-    </div>
+    </div></div></details>
   </div>
 
-  <!-- ============ SUB-TOPIC 2 ============ -->
   <div class="subtopic" id="how-llms-work">
-    <span class="subtopic-label">Sub-topic 2 of 4</span>
-    <h2>2. How Generative AI (Specifically LLMs) Actually Works</h2>
+    <span class="subtopic-label">Part 2 of 4</span>
+    <h2>One word, then the next</h2>
+<p>So AI writes one piece, then the next. But how does it know what comes next?</p>
+<div class="pick"><script type="application/json">{"q": "You type on your phone: “Good morning, how are …” What does the keyboard offer?", "options": ["you", "banana", "seven"], "right": 0, "yes": "Of course! You did not look that up. You have seen it so many times. AI learned in the same way, from a huge amount of text.", "no": "You could say that, but have you ever heard it? Pick the word you hear every day."}</script></div>
+<figure class="flow"><script type="application/json">{"title": "One word, then the next", "stops": [{"art": "page", "name": "The words so far", "col": 0, "lane": 0}, {"art": "chip", "name": "AI", "col": 1, "lane": 0}, {"art": "star", "name": "The next word", "col": 2, "lane": 0}], "links": [[0, 1], [1, 2], [2, 0, 1]], "steps": [{"at": 0, "card": "the cafe", "say": "These are the words so far."}, {"at": 1, "card": "the cafe", "say": "AI reads all of them. What usually comes after them?"}, {"at": 2, "card": "serves", "say": "It chooses a likely next word: serves."}, {"at": 0, "card": "the cafe serves", "say": "The new word joins the others. Now AI reads all of them again."}, {"at": 2, "card": "great", "say": "The next word: great."}, {"at": 0, "card": "the cafe serves great coffee", "say": "Round and round, until the answer is complete. That is all it does, very fast."}]}</script></figure>
+<p>A small piece of text is called a <strong>token</strong>. It is often a word, and sometimes only a part of a word. A program that works like this is called a <strong>large language model</strong>, or LLM.</p>
+<p>Here is a tiny one that you can run. It knows only five rules. Change a rule, run it again, and see what happens to the sentence.</p>
+    <div class="playground">
+      <div class="playground-bar">
+        <span class="filename">tiny_autocomplete.py</span>
+        <button class="playground-run-btn" data-playground-run>&#9654; Run Code</button>
+      </div>
+      <textarea class="playground-code" data-playground-code rows="16"># A toy of the LLM mechanism: predict the next word, append, repeat.
+# (A real LLM has ~100,000 tokens and vast training -- this has 5 rules.)
+next_word = {
+    "the": "cafe",
+    "cafe": "serves",
+    "serves": "great",
+    "great": "coffee",
+    "coffee": ".",
+}
+
+word = "the"
+sentence = [word]
+for _ in range(5):                 # generate one token at a time
+    word = next_word.get(word, ".")
+    sentence.append(word)
+
+print(" ".join(sentence))
+print("Notice: it never 'looked up' a fact -- it just continued a pattern.")</textarea>
+      <div class="playground-output" data-playground-output>Click "Run Code" &mdash; then change a rule in the table and watch the whole "sentence" change.</div>
+    </div>
+<p class="keep">AI writes the likely next piece, again and again.</p>
+<details class="more"><summary>Read more: phone keyboard and LLM side by side, and does it understand?</summary><div class="full">
 
     <p>
       You don't need the underlying math to use these tools well &mdash; we're
@@ -197,31 +222,7 @@ How it decides   simple pattern matching         the SAME idea -- predict the ne
       append, repeat.
     </p>
 
-    <div class="playground">
-      <div class="playground-bar">
-        <span class="filename">tiny_autocomplete.py</span>
-        <button class="playground-run-btn" data-playground-run>&#9654; Run Code</button>
-      </div>
-      <textarea class="playground-code" data-playground-code rows="16"># A toy of the LLM mechanism: predict the next word, append, repeat.
-# (A real LLM has ~100,000 tokens and vast training -- this has 5 rules.)
-next_word = {
-    "the": "cafe",
-    "cafe": "serves",
-    "serves": "great",
-    "great": "coffee",
-    "coffee": ".",
-}
-
-word = "the"
-sentence = [word]
-for _ in range(5):                 # generate one token at a time
-    word = next_word.get(word, ".")
-    sentence.append(word)
-
-print(" ".join(sentence))
-print("Notice: it never 'looked up' a fact -- it just continued a pattern.")</textarea>
-      <div class="playground-output" data-playground-output>Click "Run Code" &mdash; then change a rule in the table and watch the whole "sentence" change.</div>
-    </div>
+    
 
     <div class="what-is">
       <span class="label">Why this one fact explains almost everything else</span>
@@ -256,13 +257,20 @@ print("Notice: it never 'looked up' a fact -- it just continued a pattern.")</te
         <li>Same core idea as phone autocomplete &mdash; just vastly scaled in context length, vocabulary, and training data.</li>
         <li>Behavioral rule to keep: confident tone tells you nothing reliable about correctness.</li>
       </ul>
-    </div>
+    </div></div></details>
   </div>
 
-  <!-- ============ SUB-TOPIC 3 ============ -->
   <div class="subtopic" id="three-myths">
-    <span class="subtopic-label">Sub-topic 3 of 4</span>
-    <h2>3. Three Myths That Cause Real Problems</h2>
+    <span class="subtopic-label">Part 3 of 4</span>
+    <h2>Three wrong ideas</h2>
+<p>Somebody asks AI a question, and the answer comes at once. So it must have looked in a big book, right? Watch the book.</p>
+<figure class="flow"><script type="application/json">{"title": "Does it look in a book?", "stops": [{"art": "question", "name": "Your question", "col": 0, "lane": 0}, {"art": "chip", "name": "AI", "col": 1, "lane": 0}, {"art": "page", "name": "The answer", "col": 2, "lane": 0}, {"art": "book", "name": "Book of facts", "col": 1, "lane": 1}], "links": [[0, 1], [1, 2]], "steps": [{"at": 0, "card": "Who built this bridge?", "off": [3], "say": "You ask a question."}, {"at": 1, "card": "Who built this bridge?", "off": [3], "say": "AI does not open the book. It continues the text with likely words."}, {"at": 2, "card": "It was built by …", "off": [3], "say": "The answer sounds very sure. It can be right, and it can be wrong."}, {"at": null, "lit": [3], "say": "Only when we give AI a tool, such as a search, can it open a book. We do that in week 4."}]}</script></figure>
+<p>When AI says something wrong in a very sure voice, we call it a <strong>hallucination</strong>.</p>
+<p>Three wrong ideas are very common. You may have had one too, and that is fine.</p>
+<div class="cards"><div><span class="art" data-art="book"></span><h3>“It looked it up.”</h3><p>No. Without a tool it only continues the text.</p></div><div><span class="art" data-art="bulb"></span><h3>“It sounds sure, so it is right.”</h3><p>No. A sure voice is not a proof. Check it.</p></div><div><span class="art" data-art="box"></span><h3>“AI is one thing.”</h3><p>No. Picking and making are different kinds of AI, with different work to build them.</p></div></div>
+<div class="pick"><script type="application/json">{"q": "AI gives you the opening time of a shop, and it sounds very sure. What do you do?", "options": ["I go there at once", "I check it first"], "right": 1, "yes": "Good habit. A sure voice costs AI nothing.", "no": "You may be lucky! But how would you know that the time is right?"}</script></div>
+<p class="keep">Sounding sure is not the same as being right.</p>
+<details class="more"><summary>Read more: the three myths in full</summary><div class="full">
 
     <p>
       These aren't abstract misunderstandings &mdash; each one has caused actual,
@@ -315,13 +323,21 @@ print("Notice: it never 'looked up' a fact -- it just continued a pattern.")</te
         <li>Myth 2 &mdash; text that <em>looks</em> like reasoning isn't proof of correct reasoning; verify, don't trust the tone.</li>
         <li>Myth 3 &mdash; "AI" is an umbrella term; always identify the specific kind of AI problem before building.</li>
       </ul>
-    </div>
+    </div></div></details>
   </div>
 
-  <!-- ============ SUB-TOPIC 4 ============ -->
   <div class="subtopic" id="worked-scenario">
-    <span class="subtopic-label">Sub-topic 4 of 4</span>
-    <h2>4. A Real-World Scenario, Worked Through</h2>
+    <span class="subtopic-label">Part 4 of 4</span>
+    <h2>“Put AI on this!”</h2>
+<p>You work in a big shop. Too many customers write for help. Your boss says: “Put AI on this!” What do you do first?</p>
+<figure class="flow"><script type="application/json">{"title": "From one sentence to the right work", "stops": [{"art": "person", "name": "Your boss", "col": 0, "lane": 0}, {"art": "question", "name": "You ask back", "col": 1, "lane": 0}, {"art": "box", "name": "Pick or make?", "col": 2, "lane": 0}, {"art": "trophy", "name": "The right work", "col": 3, "lane": 0}], "links": [[0, 1], [1, 2], [2, 3]], "steps": [{"at": 0, "card": "Put AI on this!", "say": "One short sentence. But it can mean four different kinds of work."}, {"at": 1, "card": "Which work?", "say": "So first you ask: what should become better? Faster answers? Fewer angry customers?"}, {"at": 2, "card": "Answer the mails", "say": "Now you know the work. Does AI pick from a list, or make something new?"}, {"at": 3, "card": "Answer the mails: make", "say": "Now you can build the right thing. One good question saved weeks."}]}</script></figure>
+<p>Now you are the expert. Here are the four kinds of work. Pick or make?</p>
+<div class="pick"><script type="application/json">{"q": "1. Write a first answer that a colleague can check.", "options": ["Pick", "Make"], "right": 1, "yes": "Yes, a new text.", "no": "Is there a ready list of answers here, or does AI write a new one?"}</script></div>
+<div class="pick"><script type="application/json">{"q": "2. Send each mail to the right team.", "options": ["Pick", "Make"], "right": 0, "yes": "Yes. The teams are a ready list.", "no": "How many teams are there? They are there before the mail comes."}</script></div>
+<div class="pick"><script type="application/json">{"q": "3. Say which customer may leave us.", "options": ["Pick", "Make"], "right": 0, "yes": "Yes. The result is a number: a low or a high risk.", "no": "The result is only a number on a scale. Is that something new?"}</script></div>
+<div class="pick"><script type="application/json">{"q": "4. Make a long talk with a customer short.", "options": ["Pick", "Make"], "right": 1, "yes": "Yes, a new and shorter text.", "no": "The short text was not there before. So?"}</script></div>
+<p class="keep">First ask which work it is. Then build.</p>
+<details class="more"><summary>Read more: the scenario in full, with the code and a prompt to try</summary><div class="full">
 
     <p>
       <strong>The setup:</strong> You work at a mid-size retail company. Customer
@@ -410,9 +426,21 @@ for item in scenarios:
         <li>Classifying each candidate (input&rarr;output, predictive vs. generative) is the exact habit the Capability Map exercise trains.</li>
         <li>The highest-leverage move is often the clarifying question, not the code.</li>
       </ul>
-    </div>
+    </div></div></details>
   </div>
 
+<details class="more"><summary>Read more: why this matters in real companies</summary><div class="full">  <div class="hook">
+    Before you write a single prompt, before you touch an API, before you build
+    anything &mdash; you need a model in your head that's actually <strong>correct</strong>.
+    Not "AI is smart computers." Not "AI is going to replace everyone." Almost every
+    bad GenAI project &mdash; the ones that get cancelled, embarrass companies, or
+    waste six months of engineering time &mdash; traces back to someone having the
+    <em>wrong mental model</em> of what these systems do. They expected a database;
+    they got an improviser. They expected a calculator; they got a poet who's
+    sometimes right about math. This chapter has one job: give you a mental model so
+    solid that three weeks from now you'll catch yourself thinking "wait, that's not
+    how this actually works" when someone else gets it wrong.
+  </div>
   <div class="real-world">
     <span class="label">In the Real World</span>
     <ul>
@@ -420,7 +448,7 @@ for item in scenarios:
       <li>The costliest GenAI project failures usually trace back to a wrong mental model: someone expected a database (fact retrieval) and got an improviser (pattern continuation).</li>
       <li>In real meetings, "let's use AI for this" is the sentence to slow down on &mdash; the practitioner who asks "which specific kind of AI problem is this?" saves teams from building the wrong thing.</li>
     </ul>
-  </div>
+  </div></div></details>
 
   <div class="points-to-remember">
     <h2>Points to Remember</h2>
@@ -432,6 +460,8 @@ for item in scenarios:
       <li><strong>The most valuable habit this week:</strong> when someone says "let's use AI," pause and ask which specific job &mdash; predictive or generative, doing exactly what &mdash; they actually mean.</li>
     </ul>
   </div>
+
+  <p><strong>But a computer only knows numbers. How can it read our words at all?</strong> That is the next lesson.</p>
 
   <p>
     Ready to check what stuck? Head to the quiz next &mdash; every blank has a Check
@@ -454,6 +484,8 @@ for item in scenarios:
   </div>
 </footer>
 
+<script src="../../assets/iso.js"></script>
+<script src="../../assets/flow.js"></script>
 <script src="../../assets/playground.js"></script>
 <script src="../../assets/progress.js"></script>
 <script src="../../assets/chapters-data.js"></script>

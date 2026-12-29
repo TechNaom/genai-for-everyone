@@ -21,10 +21,10 @@ window.GFE_MODULES = [
     examPath: "assessments/written-exams/week-01-exam.md",
     chapters: [
       { id: "session-1-1", num: "1.1", title: "What GenAI Actually Is (and Isn't)", path: "chapters/session-1-1-what-genai-actually-is-and-isnt/lesson.html", subtopics: [
-        { id: "the-big-split", title: "The Big Split: Predictive AI vs. Generative AI" },
-        { id: "how-llms-work", title: "How Generative AI (Specifically LLMs) Actually Works" },
-        { id: "three-myths", title: "Three Myths That Cause Real Problems" },
-        { id: "worked-scenario", title: "A Real-World Scenario, Worked Through" }
+        { id: "the-big-split", title: "Picking or making?" },
+        { id: "how-llms-work", title: "One word, then the next" },
+        { id: "three-myths", title: "Three wrong ideas" },
+        { id: "worked-scenario", title: "“Put AI on this!”" }
       ] },
       { id: "session-1-2", num: "1.2", title: "How LLMs Work, Without the Math Fear", path: "chapters/session-1-2-how-llms-work-without-the-math-fear/lesson.html", subtopics: [
         { id: "tokens", title: "Tokens — the actual unit an LLM \"reads\"" },

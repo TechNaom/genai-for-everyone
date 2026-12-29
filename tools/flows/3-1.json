@@ -1,0 +1,223 @@
+{
+ "page": "chapters/session-3-1-why-llms-need-external-knowledge/lesson.html",
+ "after": {
+  "knowledge-cutoff": [
+   {
+    "flow": {
+     "title": "A photo of the world",
+     "stops": [
+      {
+       "art": "mountain",
+       "name": "The world",
+       "col": 0,
+       "lane": 0.5
+      },
+      {
+       "art": "photo",
+       "name": "The photo",
+       "col": 1,
+       "lane": 0
+      },
+      {
+       "art": "chip",
+       "name": "AI",
+       "col": 2,
+       "lane": 0
+      },
+      {
+       "art": "clock",
+       "name": "The world moves on",
+       "col": 1,
+       "lane": 1
+      }
+     ],
+     "links": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       3
+      ]
+     ],
+     "steps": [
+      {
+       "at": 0,
+       "card": "All these texts",
+       "say": "Think of a photo. It shows one moment."
+      },
+      {
+       "at": 1,
+       "card": "One day",
+       "say": "AI learned from such a photo: all the texts up to one day."
+      },
+      {
+       "at": 2,
+       "card": "One day",
+       "say": "It knows that photo very well."
+      },
+      {
+       "at": null,
+       "card": "",
+       "say": "But the world moves on. New prices, new laws, new people.",
+       "lit": [
+        3
+       ]
+      },
+      {
+       "at": null,
+       "card": "",
+       "say": "The photo stays the same. Its last day is the knowledge cutoff.",
+       "lit": [
+        1
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "pick": {
+     "q": "Which question can AI answer without help?",
+     "options": [
+      "Who wrote Romeo and Juliet?",
+      "What is the price of rice today?"
+     ],
+     "right": 0,
+     "yes": "Yes. That is old and does not change.",
+     "no": "The price changes every day. Is it in the old photo?"
+    }
+   }
+  ],
+  "hallucination-on-facts": [
+   {
+    "pick": {
+     "q": "You ask AI: how many days off does my company give? It says “20 days”, very sure. Where does the 20 come from?",
+     "options": [
+      "From the papers of my company",
+      "From what is usual in many texts"
+     ],
+     "right": 1,
+     "yes": "Yes. It never saw your papers. 20 is only a usual number.",
+     "no": "Did you ever show it these papers?"
+    }
+   }
+  ],
+  "enter-rag": [
+   {
+    "flow": {
+     "title": "Look it up first, then answer",
+     "stops": [
+      {
+       "art": "person",
+       "name": "Your question",
+       "col": 0,
+       "lane": 0.5
+      },
+      {
+       "art": "book",
+       "name": "Your papers",
+       "col": 1,
+       "lane": 0
+      },
+      {
+       "art": "page",
+       "name": "Question + page",
+       "col": 1,
+       "lane": 1
+      },
+      {
+       "art": "chip",
+       "name": "AI",
+       "col": 2,
+       "lane": 0.5
+      },
+      {
+       "art": "yes",
+       "name": "Answer with a source",
+       "col": 3,
+       "lane": 0.5
+      }
+     ],
+     "links": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       4
+      ]
+     ],
+     "steps": [
+      {
+       "at": 0,
+       "card": "How many days off?",
+       "say": "You ask about your company."
+      },
+      {
+       "at": 1,
+       "card": "How many days off?",
+       "say": "A small program looks into your papers first and finds the right page."
+      },
+      {
+       "at": 2,
+       "card": "question + page 4",
+       "say": "It puts the question and the page together."
+      },
+      {
+       "at": 3,
+       "card": "question + page 4",
+       "say": "AI reads both."
+      },
+      {
+       "at": 4,
+       "card": "24 days, see page 4",
+       "say": "Now the answer comes from your paper, and you can check it."
+      },
+      {
+       "at": null,
+       "card": "",
+       "say": "Find, add, answer. In English: retrieve, augment, generate. That is RAG.",
+       "lit": [
+        1,
+        2,
+        3
+       ]
+      }
+     ],
+     "tall": true
+    }
+   }
+  ],
+  "rag-or-not": [
+   {
+    "pick": {
+     "q": "Which work needs RAG?",
+     "options": [
+      "Answer from our 200 company papers",
+      "Make this text shorter"
+     ],
+     "right": 0,
+     "yes": "Yes. The answer is in papers that AI never saw.",
+     "no": "The text is already there. What should it look up?"
+    }
+   },
+   {
+    "keep": "Does the answer live in your papers? Then look it up. If not, keep it simple."
+   }
+  ]
+ }
+}

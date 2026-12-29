@@ -64,6 +64,9 @@
   <div class="subtopic" id="from-words-to-numbers">
     <span class="subtopic-label">Sub-topic 1 of 5</span>
     <h2>1. From Words to Numbers: What a Vector Actually Is</h2>
+<!-- moving pictures -->
+<figure class="flow"><script type="application/json">{"title": "Every sentence gets an address", "stops": [{"art": "page", "name": "A sentence", "col": 0, "lane": 0}, {"art": "chip", "name": "The number maker", "col": 1, "lane": 0}, {"art": "map", "name": "The map", "col": 2, "lane": 0}], "links": [[0, 1], [1, 2]], "steps": [{"at": 0, "card": "I have a puppy", "say": "You know a map: two numbers show where a house is."}, {"at": 1, "card": "I have a puppy", "say": "Now give a whole sentence to a small model."}, {"at": 2, "card": "0.2, 0.9, 0.4 …", "say": "It returns a row of numbers. That is the address of the sentence."}, {"at": null, "card": "", "say": "Sentences with a similar meaning get addresses close together.", "lit": [2]}, {"at": null, "card": "", "say": "The row of numbers is called a vector, or an embedding.", "lit": [2]}]}</script></figure>
+<!-- /moving pictures -->
 
     <p>
       Strip away the jargon for a second. A vector, in this context, is just
@@ -138,6 +141,10 @@ Axes are labeled (x, y)                  no single position has a human label,
   <div class="subtopic" id="beyond-keywords">
     <span class="subtopic-label">Sub-topic 2 of 5</span>
     <h2>2. Why This Is a Leap Beyond Matching Keywords</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "You search “money back for travel”. The paper is called “Expense rules”. Does a search for the same words find it?", "options": ["Yes", "No, no word is the same"], "right": 1, "yes": "Right. The meaning is the same, but the words are not.", "no": "Read both again. Is there one word that is the same?"}</script></div>
+<figure class="flow"><script type="application/json">{"title": "Same words, or same meaning", "stops": [{"art": "question", "name": "Money back for travel", "col": 0, "lane": 0.5}, {"art": "page", "name": "Search by words", "col": 1, "lane": 0}, {"art": "map", "name": "Search by meaning", "col": 1, "lane": 1}, {"art": "no", "name": "Nothing found", "col": 2, "lane": 0}, {"art": "book", "name": "“Expense rules”", "col": 2, "lane": 1}], "links": [[0, 1], [1, 3], [0, 2], [2, 4]], "steps": [{"at": 0, "card": "Money back for travel", "say": "You need the rules for a work trip."}, {"at": 1, "card": "money? travel?", "say": "The old search looks for exactly these words."}, {"at": 3, "card": "0 papers", "say": "It finds nothing. The paper uses other words."}, {"at": null, "card": "", "say": "The new search looks at the place on the map.", "lit": [2]}, {"at": null, "card": "", "say": "The right paper lives next door. Found!", "lit": [4]}]}</script></figure>
+<!-- /moving pictures -->
 
     <p>
       It's worth pausing on why this matters, because the alternative &mdash;
@@ -194,6 +201,9 @@ Semantic search:  closely related concepts, nearby vectors  ->  MATCH (succeeds)
   <div class="subtopic" id="cosine-similarity">
     <span class="subtopic-label">Sub-topic 3 of 5</span>
     <h2>3. Measuring "Closeness": Introducing Cosine Similarity</h2>
+<!-- moving pictures -->
+<figure class="flow"><script type="application/json">{"title": "Two arrows", "stops": [{"art": "person", "name": "You stand here", "col": 0, "lane": 0.5}, {"art": "dog", "name": "puppy", "col": 1, "lane": 0}, {"art": "house", "name": "mortgage", "col": 1, "lane": 1}, {"art": "yes", "name": "Close to 1", "col": 2, "lane": 0}, {"art": "no", "name": "Close to 0", "col": 2, "lane": 1}], "links": [[0, 1], [1, 3], [0, 2], [2, 4]], "steps": [{"at": 0, "card": "dog", "say": "You stand in the middle of the map and point at the word dog."}, {"at": 1, "card": "dog", "say": "Now somebody points at puppy. Both arms point almost the same way."}, {"at": 3, "card": "almost 1", "say": "The same way gives a number close to 1: a very similar meaning."}, {"at": null, "card": "", "say": "Somebody points at mortgage. That arm points to another side.", "lit": [2]}, {"at": null, "card": "", "say": "So the number is close to 0: the meanings have little in common.", "lit": [4]}, {"at": null, "card": "", "say": "This number is called cosine similarity.", "lit": [3, 4]}]}</script></figure>
+<!-- /moving pictures -->
 
     <p>
       So embeddings turn text into points in space, and similar meaning
@@ -265,6 +275,9 @@ Semantic search:  closely related concepts, nearby vectors  ->  MATCH (succeeds)
   <div class="subtopic" id="hand-walkthrough">
     <span class="subtopic-label">Sub-topic 4 of 5</span>
     <h2>4. A Concrete Walk-Through, by Hand</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "Three sentences: “I adopted a puppy”, “I got a dog”, “The bank called”. Which two have the highest number?", "options": ["Puppy and dog", "Dog and bank"], "right": 0, "yes": "Yes. Now look below how the computer finds the same with numbers.", "no": "Which two would you put on the same shelf?"}</script></div>
+<!-- /moving pictures -->
 
     <p>
       Let's make this fully concrete with numbers small enough to actually
@@ -384,6 +397,9 @@ Cosine similarity: 4 / (5 x 4.47) ~= 4 / 22.36 ~= 0.18   <- near zero</code></pr
   <div class="subtopic" id="twenty-sentences">
     <span class="subtopic-label">Sub-topic 5 of 5</span>
     <h2>5. What "20 Sentences in 2D" Is Actually Showing You</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "On your picture two sentences lie on almost the same spot. What does it mean?", "options": ["They have the same length", "They mean almost the same"], "right": 1, "yes": "Yes. Close on the map means close in meaning.", "no": "A short and a long sentence can mean the same. So length is not it."}</script></div>
+<!-- /moving pictures -->
 
     <p>
       Today's exercise asks you to take 20 real sentences, turn them into

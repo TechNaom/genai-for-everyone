@@ -63,6 +63,9 @@
   <div class="subtopic" id="prompt-vs-system">
     <span class="subtopic-label">Sub-topic 1 of 4</span>
     <h2>1. A Prompt vs. A Prompt System</h2>
+<!-- moving pictures -->
+<figure class="flow"><script type="application/json">{"title": "One card, or a recipe book", "stops": [{"art": "person", "name": "Your team", "col": 0, "lane": 0.5}, {"art": "page", "name": "A loose note", "col": 1, "lane": 0}, {"art": "book", "name": "A recipe book", "col": 1, "lane": 1}, {"art": "no", "name": "Everyone cooks new", "col": 2, "lane": 0}, {"art": "yes", "name": "The same good taste", "col": 2, "lane": 1}], "links": [[0, 1], [1, 3], [0, 2], [2, 4]], "steps": [{"at": 0, "card": "A good prompt", "say": "You found a prompt that works very well."}, {"at": 1, "card": "A good prompt", "say": "You leave it on a loose note. Next month nobody finds it."}, {"at": 3, "card": "Five new prompts", "say": "So everybody writes a new one. Some are good, some are bad."}, {"at": null, "card": "", "say": "Now put it into a book: with a name, a date and a test.", "lit": [2]}, {"at": null, "card": "", "say": "Everyone uses the same good one, and you can see what was changed.", "lit": [4]}, {"at": null, "card": "", "say": "This is a prompt system.", "lit": [2]}]}</script></figure>
+<!-- /moving pictures -->
 
     <p>
       A single good prompt solves one specific case, written for one specific
@@ -128,6 +131,10 @@ Engineer B's approach (template + version + tests):
   <div class="subtopic" id="templates-and-variables">
     <span class="subtopic-label">Sub-topic 2 of 4</span>
     <h2>2. Prompt Templates and Variables</h2>
+<!-- moving pictures -->
+<figure class="flow"><script type="application/json">{"title": "One letter, many names", "stops": [{"art": "page", "name": "Dear ____", "col": 0, "lane": 0}, {"art": "box", "name": "The names", "col": 0, "lane": 1}, {"art": "gear", "name": "Fill it in", "col": 1, "lane": 0.5}, {"art": "mail", "name": "Dear Asha", "col": 2, "lane": 0.5}], "links": [[0, 2], [1, 2], [2, 3]], "steps": [{"at": 0, "card": "Dear ____", "say": "You write the letter once, with an empty place."}, {"at": 2, "card": "Dear ____", "say": "The program takes the first name from the list."}, {"at": 3, "card": "Dear Asha", "say": "The letter is ready."}, {"at": null, "card": "", "say": "Next name, next letter. The letter itself stays the same.", "lit": [1, 2, 3]}, {"at": null, "card": "", "say": "The letter is called a template. The empty place is a variable.", "lit": [0, 1]}]}</script></figure>
+<div class="pick"><script type="application/json">{"q": "In “Write a thank-you to {name} for buying {product}”, what changes each time?", "options": ["The whole sentence", "Only name and product"], "right": 1, "yes": "Yes. The tested part stays the same.", "no": "Look at the two words in the curly brackets."}</script></div>
+<!-- /moving pictures -->
 
     <div class="what-is">
       <span class="label">What is... a prompt template?</span>
@@ -226,6 +233,9 @@ print("Same structure, different data -- that's the whole idea of a template.")<
   <div class="subtopic" id="organizing-a-library">
     <span class="subtopic-label">Sub-topic 3 of 4</span>
     <h2>3. Organizing a Prompt Library</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "You need the prompt for angry customers again, after six months. Which name helps you?", "options": ["prompt_final_2_new", "reply_to_angry_customer"], "right": 1, "yes": "Of course. The name says what it does.", "no": "We all have such files! But which angry customer is inside?"}</script></div>
+<!-- /moving pictures -->
 
     <p>
       A meaningful practice, even for a solo developer: don't bury prompt strings
@@ -320,6 +330,10 @@ RESUME_PARSER_TEMPLATE = """..."""  # expects: resume_text</code></pre>
   <div class="subtopic" id="chaining-prompts">
     <span class="subtopic-label">Sub-topic 4 of 4</span>
     <h2>4. Chaining Prompts Together</h2>
+<!-- moving pictures -->
+<figure class="flow"><script type="application/json">{"title": "Three small jobs, one after another", "stops": [{"art": "mail", "name": "A customer mail", "col": 0, "lane": 0}, {"art": "box", "name": "1. What is it about?", "col": 1, "lane": 0}, {"art": "page", "name": "2. Which order?", "col": 2, "lane": 0}, {"art": "person", "name": "3. Write the reply", "col": 3, "lane": 0}], "links": [[0, 1], [1, 2], [2, 3]], "steps": [{"at": 0, "card": "My shoes did not come", "say": "A mail comes in."}, {"at": 1, "card": "Delivery problem", "say": "The first small prompt only sorts it."}, {"at": 2, "card": "Order 512", "say": "The second one only looks for the order number."}, {"at": 3, "card": "Dear Asha, …", "say": "The third one writes the reply, with all that we know now."}, {"at": null, "card": "", "say": "Is the reply wrong? You can look at each step and find the mistake.", "lit": [1, 2, 3]}, {"at": null, "card": "", "say": "This is called prompt chaining.", "lit": [1, 2, 3]}]}</script></figure>
+<p class="keep">A big job is easier as a few small jobs. Each one can be tested alone.</p>
+<!-- /moving pictures -->
 
     <div class="what-is">
       <span class="label">What is... prompt chaining?</span>

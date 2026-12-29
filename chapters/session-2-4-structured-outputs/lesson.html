@@ -60,6 +60,10 @@
   <div class="subtopic" id="harder-than-it-sounds">
     <span class="subtopic-label">Sub-topic 1 of 4</span>
     <h2>1. Why Reliable JSON Is Harder Than It Sounds</h2>
+<!-- moving pictures -->
+<figure class="flow"><script type="application/json">{"title": "A machine cannot read politeness", "stops": [{"art": "chip", "name": "AI", "col": 0, "lane": 0.5}, {"art": "mail", "name": "“Sure! Here it is:”", "col": 1, "lane": 0}, {"art": "page", "name": "Only the form", "col": 1, "lane": 1}, {"art": "no", "name": "The program stops", "col": 2, "lane": 0}, {"art": "yes", "name": "The program runs", "col": 2, "lane": 1}], "links": [[0, 1], [1, 3], [0, 2], [2, 4]], "steps": [{"at": 0, "card": "Name: Ravi, age: 30", "say": "Your program needs a form: a name and an age. Nothing else."}, {"at": 1, "card": "Sure! Here it is:", "say": "AI is polite. It adds a friendly line first."}, {"at": 3, "card": "Sure! Here it is:", "say": "You would smile. But the program finds a word where the form should begin, and stops."}, {"at": null, "card": "", "say": "Without the friendly line, it runs.", "lit": [2, 4]}, {"at": null, "card": "", "say": "A form that a program can read is called structured output. The usual kind is JSON.", "lit": [2]}]}</script></figure>
+<div class="pick"><script type="application/json">{"q": "Who reads the answer in this lesson?", "options": ["A person", "A program"], "right": 1, "yes": "Yes. And a program needs exactly the same form every time.", "no": "A person can skip a friendly line. Who cannot?"}</script></div>
+<!-- /moving pictures -->
 
     <p>
       It's tempting to assume that asking a model "return this as JSON" is
@@ -121,6 +125,9 @@
   <div class="subtopic" id="techniques">
     <span class="subtopic-label">Sub-topic 2 of 4</span>
     <h2>2. Four Techniques That Actually Improve Reliability</h2>
+<!-- moving pictures -->
+<figure class="flow"><script type="application/json">{"title": "Four things that help", "stops": [{"art": "page", "name": "1. Show the form", "col": 0, "lane": 0}, {"art": "lock", "name": "2. Say: only this", "col": 1, "lane": 0}, {"art": "photo", "name": "3. Show an example", "col": 2, "lane": 0}, {"art": "yes", "name": "4. Check it", "col": 3, "lane": 0}], "links": [[0, 1], [1, 2], [2, 3]], "steps": [{"at": 0, "card": "Name, age", "say": "Show the empty form. Say what goes into each field."}, {"at": 1, "card": "Name, age", "say": "Say it clearly: only the form, no other words."}, {"at": 2, "card": "Ravi, 30", "say": "Show one form that is already filled in."}, {"at": 3, "card": "Ravi, 30", "say": "And then check every answer. AI follows the rules often, not always."}]}</script></figure>
+<!-- /moving pictures -->
 
     <div class="what-is">
       <span class="label">Technique 1: Explicit schema definition in the prompt</span>
@@ -242,6 +249,10 @@ for raw in samples:
   <div class="subtopic" id="worked-example">
     <span class="subtopic-label">Sub-topic 3 of 4</span>
     <h2>3. A Worked Example: The Resume Parser</h2>
+<!-- moving pictures -->
+<figure class="flow"><script type="application/json">{"title": "From a CV to a form", "stops": [{"art": "page", "name": "A CV", "col": 0, "lane": 0}, {"art": "chip", "name": "AI", "col": 1, "lane": 0}, {"art": "box", "name": "The form", "col": 2, "lane": 0}, {"art": "question", "name": "No phone number?", "col": 2, "lane": 1}], "links": [[0, 1], [1, 2], [2, 3]], "steps": [{"at": 0, "card": "Ravi, cook, 5 years", "say": "Somebody sends a CV."}, {"at": 1, "card": "CV + empty form", "say": "AI gets the CV and the empty form."}, {"at": 2, "card": "Ravi | cook | 5", "say": "It fills the fields."}, {"at": 3, "card": "Phone: ?", "say": "The CV has no phone number. What should AI write?"}, {"at": null, "card": "", "say": "“Empty”. Your prompt must say so, or AI may invent a number.", "lit": [3]}], "tall": true}</script></figure>
+<div class="pick"><script type="application/json">{"q": "A field is missing in the CV. What is better?", "options": ["An empty field", "A good guess"], "right": 0, "yes": "Yes. You can see an empty field. You cannot see a wrong guess.", "no": "It looks complete! But would you call that number?"}</script></div>
+<!-- /moving pictures -->
 
     <p>
       Let's combine every technique from Sub-topic 2 into something realistic:
@@ -310,6 +321,9 @@ Resume text:
   <div class="subtopic" id="still-goes-wrong">
     <span class="subtopic-label">Sub-topic 4 of 4</span>
     <h2>4. When Structured Output Still Goes Wrong</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "You asked for a number. AI writes “5 years”. Is that all right for the program?", "options": ["Yes, the meaning is clear", "No, it is text and not a number"], "right": 1, "yes": "Right. The program cannot count with “5 years”. So check the kind of each field too.", "no": "For you it is clear. But can a program add “5 years” and 2?"}</script></div>
+<!-- /moving pictures -->
 
     <p>
       Even with every technique applied, a few realistic failure modes remain

@@ -62,6 +62,9 @@
   <div class="subtopic" id="the-build">
     <span class="subtopic-label">Sub-topic 1 of 5</span>
     <h2>1. The build: a support reply generator with tone control</h2>
+<!-- moving pictures -->
+<figure class="flow"><script type="application/json">{"title": "A helper that writes the first draft", "stops": [{"art": "mail", "name": "A customer writes", "col": 0, "lane": 0}, {"art": "chip", "name": "AI writes a draft", "col": 1, "lane": 0}, {"art": "person", "name": "A person reads it", "col": 2, "lane": 0}, {"art": "yes", "name": "Sent", "col": 3, "lane": 0}], "links": [[0, 1], [1, 2], [2, 3], [2, 1, 1]], "steps": [{"at": 0, "card": "I paid twice!", "say": "A customer is angry."}, {"at": 1, "card": "We are sorry …", "say": "AI writes a first reply in a kind tone."}, {"at": 2, "card": "We are sorry …", "say": "A person reads it. Is it right? Is it kind enough?"}, {"at": 3, "card": "We are sorry …", "say": "Then the person sends it. AI saves time, and the person decides."}]}</script></figure>
+<!-- /moving pictures -->
 
     <p>
       Picture a small software company: twelve hundred support tickets a week,
@@ -105,6 +108,9 @@
   <div class="subtopic" id="why-this-tool">
     <span class="subtopic-label">Sub-topic 2 of 5</span>
     <h2>2. Why this build needs every technique from the week</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "How do you show AI the tone “kind”?", "options": ["I write: be kind", "I show it one kind reply"], "right": 1, "yes": "Yes. Everyone has another idea of “kind”. An example shows yours.", "no": "It helps a little. But what is kind for you?"}</script></div>
+<!-- /moving pictures -->
 
     <p>
       This project was chosen specifically because building it well requires
@@ -166,6 +172,9 @@
   <div class="subtopic" id="steps">
     <span class="subtopic-label">Sub-topic 3 of 5</span>
     <h2>3. The build, step by step</h2>
+<!-- moving pictures -->
+<figure class="flow"><script type="application/json">{"title": "Begin at the end", "stops": [{"art": "page", "name": "1. The empty form", "col": 0, "lane": 0}, {"art": "photo", "name": "2. Kind examples", "col": 1, "lane": 0}, {"art": "star", "name": "3. The prompt", "col": 2, "lane": 0}, {"art": "chip", "name": "4. Ask the AI", "col": 2, "lane": 1}, {"art": "lock", "name": "5. Check the form", "col": 1, "lane": 1}, {"art": "person", "name": "6. Show it", "col": 0, "lane": 1}], "links": [[0, 1], [1, 2], [2, 3], [3, 4], [4, 5]], "steps": [{"at": 0, "card": "reply, tone, sure?", "say": "First decide what must come out: the reply, the tone, and how sure AI is."}, {"at": 1, "card": "3 replies", "say": "For each tone write one or two example replies."}, {"at": 2, "card": "The prompt", "say": "Now the prompt is easy: the task, the examples, the form."}, {"at": 3, "card": "I paid twice!", "say": "Send a real customer mail."}, {"at": 4, "card": "The answer", "say": "Is every field there? Is the tone one from your list?"}, {"at": 5, "card": "The draft", "say": "A person sees the draft. A mail about a lawyer goes to a person at once."}], "tall": true}</script></figure>
+<!-- /moving pictures -->
 
     <p>
       A natural instinct is to start by writing the prompt and see what comes
@@ -348,6 +357,9 @@ for r in replies:
   <div class="subtopic" id="done-well">
     <span class="subtopic-label">Sub-topic 4 of 5</span>
     <h2>4. "Done well" vs. "done technically"</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "The form is correct, but the tone field says “funny”. You never allowed “funny”. What should your tool do?", "options": ["Send it", "Stop it and tell a person"], "right": 1, "yes": "Yes. A correct form can still have a wrong inside.", "no": "The form is fine. But would you send a joke to an angry customer?"}</script></div>
+<!-- /moving pictures -->
 
     <p>
       It's possible to build something that runs without errors and still misses

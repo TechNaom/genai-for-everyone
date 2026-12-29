@@ -68,6 +68,10 @@
   <div class="subtopic" id="chunking">
     <span class="subtopic-label">Sub-topic 1 of 4</span>
     <h2>1. Chunking: The Decision Nobody Tells You Is Hard Until You've Made It Badly</h2>
+<!-- moving pictures -->
+<figure class="flow"><script type="application/json">{"title": "How big should a piece be?", "stops": [{"art": "book", "name": "40 pages", "col": 0, "lane": 1}, {"art": "box", "name": "All in one piece", "col": 1, "lane": 0}, {"art": "page", "name": "One idea each", "col": 1, "lane": 1}, {"art": "wall", "name": "Every sentence", "col": 1, "lane": 2}, {"art": "yes", "name": "Easy to find", "col": 2, "lane": 1}], "links": [[0, 1], [0, 2], [0, 3], [2, 4]], "steps": [{"at": 0, "card": "40 pages", "say": "You have a long paper. AI should find the right place in it."}, {"at": 1, "card": "40 pages", "say": "One big piece? It is about everything, so it fits no question well."}, {"at": null, "card": "", "say": "Every sentence alone? Then “it costs 5” is there, but nobody knows what “it” is.", "lit": [3]}, {"at": null, "card": "", "say": "One idea for each piece: that is a good size.", "lit": [2]}, {"at": null, "card": "", "say": "Such a piece fits a question, and you can still understand it.", "lit": [4]}, {"at": null, "card": "", "say": "Cutting papers like this is called chunking.", "lit": [2]}]}</script></figure>
+<div class="pick"><script type="application/json">{"q": "Neighbour pieces share one or two sentences. Why?", "options": ["So that no idea is cut in half", "To make more pieces"], "right": 0, "yes": "Yes. What stands at the edge is then complete in one of the two.", "no": "There are more pieces, but that is only the price. What do we win?"}</script></div>
+<!-- /moving pictures -->
 
     <p>
       Here's a question that sounds almost too basic to need an answer: when
@@ -199,6 +203,9 @@ for i, c in enumerate(chunk_text(words, chunk_size=10, overlap=3), 1):
   <div class="subtopic" id="vector-stores">
     <span class="subtopic-label">Sub-topic 2 of 4</span>
     <h2>2. Vector Stores: A Library Card Catalog for Meaning</h2>
+<!-- moving pictures -->
+<figure class="flow"><script type="application/json">{"title": "A shelf sorted by meaning", "stops": [{"art": "page", "name": "The pieces", "col": 0, "lane": 0}, {"art": "chip", "name": "Numbers for each", "col": 1, "lane": 0}, {"art": "box", "name": "The shelf", "col": 2, "lane": 0}, {"art": "question", "name": "A question", "col": 2, "lane": 1}], "links": [[0, 1], [1, 2], [3, 2]], "steps": [{"at": 0, "card": "Many pieces", "say": "Your papers are cut now."}, {"at": 1, "card": "Many pieces", "say": "Every piece gets its row of numbers."}, {"at": 2, "card": "Text + numbers", "say": "Both go on the shelf together: the numbers to find it, the text to read it."}, {"at": null, "card": "", "say": "A question comes. It gets numbers too.", "lit": [3]}, {"at": null, "card": "", "say": "The shelf quickly gives the pieces that lie closest.", "lit": [2]}, {"at": null, "card": "", "say": "Such a shelf is called a vector store, or a vector database.", "lit": [2]}], "tall": true}</script></figure>
+<!-- /moving pictures -->
 
     <p>
       Once you've chunked your documents and embedded each chunk, you have a
@@ -280,6 +287,10 @@ in exchange for an enormous gain in speed.</code></pre>
   <div class="subtopic" id="top-k">
     <span class="subtopic-label">Sub-topic 3 of 4</span>
     <h2>3. Top-k Retrieval: Choosing How Much Is Enough</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "The shelf can give 1, 4 or 50 pieces. What do you try first?", "options": ["1", "4", "50"], "right": 1, "yes": "A good start. Enough to see the whole answer, and not too much to read.", "no": "With 1 you may miss a part. With 50 the answer drowns. What is between them?"}</script></div>
+<p class="keep">The number of pieces you take is called k. Begin small, test, and change it.</p>
+<!-- /moving pictures -->
 
     <p>
       So you have your chunks embedded and stored, and a system that can find
@@ -361,6 +372,9 @@ k=50   maximal "coverage"       ->  dilutes context, raises cost/latency, can hu
   <div class="subtopic" id="pipeline">
     <span class="subtopic-label">Sub-topic 4 of 4</span>
     <h2>4. Putting the Three Pieces Together, End to End</h2>
+<!-- moving pictures -->
+<figure class="flow"><script type="application/json">{"title": "The whole way", "stops": [{"art": "book", "name": "1. Your papers", "col": 0, "lane": 0}, {"art": "page", "name": "2. Cut them", "col": 1, "lane": 0}, {"art": "map", "name": "3. Give numbers", "col": 2, "lane": 0}, {"art": "box", "name": "4. Put on the shelf", "col": 2, "lane": 1}, {"art": "question", "name": "5. Ask", "col": 1, "lane": 1}, {"art": "yes", "name": "6. The best pieces", "col": 0, "lane": 1}], "links": [[0, 1], [1, 2], [2, 3], [3, 4], [4, 5]], "steps": [{"at": 0, "card": "Your papers", "say": "Take the papers."}, {"at": 1, "card": "Pieces", "say": "Cut them, one idea for each piece."}, {"at": 2, "card": "Pieces + numbers", "say": "Each piece gets its place on the map."}, {"at": 3, "card": "Pieces + numbers", "say": "Put all of it on the shelf. You do this only once."}, {"at": 4, "card": "How many days off?", "say": "Now somebody asks. The question gets numbers too."}, {"at": 5, "card": "4 pieces", "say": "The four closest pieces come back. In the next lesson AI writes the answer from them."}], "tall": true}</script></figure>
+<!-- /moving pictures -->
 
     <p>
       Step back and look at the full pipeline you're building today, because
